@@ -3,804 +3,823 @@
  "published": "2026-12-19",
  "questions": [
   {
-   "id": "2026-W51-g51",
-   "type": "algemeen",
-   "cat": "Wereld",
-   "level": 3,
-   "q": "Op de grens van welke twee landen ligt de top van de Mount Everest?",
-   "opts": [
-    "Nepal en China",
-    "Nepal en India",
-    "India en China",
-    "Bhutan en Nepal"
-   ],
-   "a": 0,
-   "why": "De grens loopt precies over de top, op bijna 8.849 meter. Je kunt de berg vanaf beide kanten beklimmen.",
-   "hint": "De ene kant ligt in Tibet."
-  },
-  {
-   "id": "2026-W51-g52",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 3,
-   "q": "Uit welk gas bestaat de lucht die je inademt vooral?",
-   "opts": [
-    "Zuurstof",
-    "Stikstof",
-    "Koolstofdioxide",
-    "Waterstof"
-   ],
-   "a": 1,
-   "why": "Ongeveer 78 procent van de lucht is stikstof. Zuurstof is maar zo’n 21 procent.",
-   "hint": "Het is niet het gas dat je lichaam nodig heeft."
-  },
-  {
-   "id": "2026-W51-g53",
-   "type": "algemeen",
-   "cat": "Geschiedenis",
-   "level": 3,
-   "q": "Welke Nederlandse stad werd op 14 mei 1940 zwaar gebombardeerd?",
-   "opts": [
-    "Amsterdam",
-    "Eindhoven",
-    "Rotterdam",
-    "Groningen"
-   ],
-   "a": 2,
-   "why": "Een groot deel van de binnenstad werd verwoest. Nederland gaf zich daarna over, op Zeeland na.",
-   "hint": "Daarom heeft deze stad nu zoveel moderne gebouwen."
-  },
-  {
-   "id": "2026-W51-g54",
-   "type": "algemeen",
-   "cat": "Geld & maatschappij",
-   "level": 3,
-   "q": "Wat betekent het als een land een begrotingstekort heeft?",
-   "opts": [
-    "Het heeft te weinig inwoners",
-    "Het verkoopt te weinig aan het buitenland",
-    "Het heeft te weinig geld gedrukt",
-    "Het geeft meer uit dan het binnenkrijgt"
-   ],
-   "a": 3,
-   "why": "Een land leent dan geld om het verschil te betalen. Daardoor groeit de staatsschuld.",
-   "hint": "Vergelijk het met je eigen geld als de maand te lang duurt."
-  },
-  {
-   "id": "2026-W51-g55",
-   "type": "algemeen",
-   "cat": "Natuur & dieren",
-   "level": 3,
-   "q": "Welk zoogdier legt eieren?",
-   "opts": [
-    "Egel",
-    "Vogelbekdier",
-    "Vleermuis",
-    "Miereneter"
-   ],
-   "a": 1,
-   "why": "Het dier leeft in Australië. Alleen mierenegels zijn ook zoogdieren die eieren leggen.",
-   "hint": "Zijn snuit lijkt op die van een eend."
-  },
-  {
-   "id": "2026-W51-g56",
-   "type": "algemeen",
-   "cat": "Wereld",
-   "level": 4,
-   "q": "Wat is de hoofdstad van Kazachstan?",
-   "opts": [
-    "Almaty",
-    "Tasjkent",
-    "Astana",
-    "Bisjkek"
-   ],
-   "a": 2,
-   "why": "De stad heette van 2019 tot 2022 Nur-Sultan, naar een oud-president. Almaty is groter en was vroeger de hoofdstad.",
-   "hint": "De naam betekent in het Kazachs gewoon “hoofdstad”."
-  },
-  {
-   "id": "2026-W51-g57",
-   "type": "algemeen",
-   "cat": "Wereld",
-   "level": 4,
-   "q": "Welk land heeft de meeste tijdzones als je overzeese gebieden meetelt?",
-   "opts": [
-    "Rusland",
-    "Verenigde Staten",
-    "China",
-    "Frankrijk"
-   ],
-   "a": 3,
-   "why": "Dat komt door gebieden als Frans-Polynesië en Réunion. China gebruikt juist maar één tijdzone.",
-   "hint": "Het land zelf is niet zo groot, maar het heeft eilanden over de hele wereld."
-  },
-  {
-   "id": "2026-W51-g58",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 4,
-   "q": "Welk deeltje in een atoom heeft geen elektrische lading?",
-   "opts": [
-    "Neutron",
-    "Proton",
-    "Elektron",
-    "Geen enkel deeltje"
-   ],
-   "a": 0,
-   "why": "Protonen zijn positief en elektronen negatief. Neutronen zitten samen met protonen in de kern.",
-   "hint": "De naam lijkt op een woord voor onpartijdig."
-  },
-  {
-   "id": "2026-W51-g59",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 4,
-   "q": "Hoe heet de grens rond een zwart gat waar zelfs licht niet meer uit kan ontsnappen?",
-   "opts": [
-    "Singulariteit",
-    "Corona",
-    "Waarnemingshorizon",
-    "Evenaar"
-   ],
-   "a": 2,
-   "why": "Alles wat over deze grens gaat, komt niet meer terug. De singulariteit is het punt in het midden.",
-   "hint": "Je kunt er niet voorbij kijken, net als bij de zee in de verte."
-  },
-  {
-   "id": "2026-W51-g60",
+   "id": "2026-W51-g68",
    "type": "algemeen",
    "cat": "Geschiedenis",
    "level": 4,
-   "q": "In welke Nederlandse stad werd in 1992 het verdrag getekend dat de Europese Unie oprichtte?",
+   "vorm": "Waar of niet waar?",
+   "q": "Cleopatra leefde dichter bij de bouw van de grote piramide dan bij de maanlanding.",
    "opts": [
-    "Den Haag",
-    "Amsterdam",
-    "Utrecht",
-    "Maastricht"
-   ],
-   "a": 3,
-   "why": "Het Verdrag van Maastricht legde ook de basis voor de euro.",
-   "hint": "De stad ligt in Limburg."
-  },
-  {
-   "id": "2026-W51-g61",
-   "type": "algemeen",
-   "cat": "Geschiedenis",
-   "level": 4,
-   "q": "Welke Romeinse leider werd op 15 maart in het jaar 44 voor Christus vermoord?",
-   "opts": [
-    "Julius Caesar",
-    "Nero",
-    "Augustus",
-    "Caligula"
-   ],
-   "a": 0,
-   "why": "Een groep senatoren stak hem neer, onder wie Brutus. Ze waren bang dat hij te veel macht kreeg.",
-   "hint": "De maand juli is naar hem genoemd."
-  },
-  {
-   "id": "2026-W51-g62",
-   "type": "algemeen",
-   "cat": "Kunst & cultuur",
-   "level": 4,
-   "q": "Wie schilderde Guernica, een beroemd werk over de gruwelen van oorlog?",
-   "opts": [
-    "Salvador Dalí",
-    "Pablo Picasso",
-    "Joan Miró",
-    "Francisco Goya"
+    "Waar",
+    "Niet waar"
    ],
    "a": 1,
-   "why": "Het gaat over het bombardement op de stad Guernica in 1937. Het schilderij is bijna 8 meter breed en hangt in Madrid.",
-   "hint": "Hij is ook bekend van het kubisme."
+   "why": "De piramide stond er al ruim 2.400 jaar toen zij werd geboren. De maanlanding was ongeveer 2.000 jaar na haar dood."
   },
   {
-   "id": "2026-W51-g63",
-   "type": "algemeen",
-   "cat": "Kunst & cultuur",
-   "level": 4,
-   "q": "Wie schreef Max Havelaar, over misstanden in Nederlands-Indië?",
-   "opts": [
-    "Harry Mulisch",
-    "Louis Couperus",
-    "Anne Frank",
-    "Multatuli"
-   ],
-   "a": 3,
-   "why": "Dit was de schuilnaam van Eduard Douwes Dekker. Het boek verscheen in 1860. Het keurmerk Max Havelaar is ernaar genoemd.",
-   "hint": "Het is een schuilnaam in het Latijn: “ik heb veel gedragen”."
-  },
-  {
-   "id": "2026-W51-g64",
+   "id": "2026-W51-g69",
    "type": "algemeen",
    "cat": "Natuur & dieren",
    "level": 4,
-   "q": "Wat is de diepste plek in de oceaan?",
+   "vorm": "Waar of niet waar?",
+   "q": "De T. rex en de stegosaurus leefden in dezelfde tijd.",
    "opts": [
-    "Marianentrog",
-    "Javatrog",
-    "Noordzee",
-    "Bermudadriehoek"
+    "Waar",
+    "Niet waar"
    ],
-   "a": 0,
-   "why": "Deze kloof ligt in de Stille Oceaan en is bijna 11 kilometer diep. De Mount Everest zou er helemaal in passen.",
-   "hint": "Hij ligt in de Stille Oceaan, vlak bij Guam."
+   "a": 1,
+   "why": "Tussen die twee dino’s zit ongeveer 80 miljoen jaar. Tussen de T. rex en ons 66 miljoen jaar."
   },
   {
-   "id": "2026-W51-g65",
+   "id": "2026-W51-g70",
    "type": "algemeen",
-   "cat": "Mens & gedrag",
+   "cat": "Muziek, film & games",
    "level": 4,
-   "q": "Welk orgaan maakt insuline?",
-   "opts": [
-    "Lever",
-    "Alvleesklier",
-    "Milt",
-    "Nieren"
-   ],
+   "vorm": "Bizar maar waar",
+   "q": "Het geluid van de raptors in Jurassic Park is deels opgenomen bij parende…",
    "a": 1,
-   "why": "Insuline regelt je bloedsuiker. Bij diabetes type 1 maakt het lichaam het bijna niet meer aan.",
-   "hint": "Het orgaan ligt achter je maag."
+   "opts": [
+    "Kippen",
+    "Schildpadden",
+    "Olifanten",
+    "Katten"
+   ],
+   "why": "De geluidsman vond het zelf ook grappig. Voor de ademhaling gebruikte hij onder meer een paard.",
+   "hint": "Het zijn dieren met een schild."
   },
   {
-   "id": "2026-W51-g66",
+   "id": "2026-W51-g71",
    "type": "algemeen",
-   "cat": "Mens & gedrag",
+   "cat": "Geld & maatschappij",
    "level": 4,
-   "q": "Wat is het omstandereffect?",
+   "q": "In Nederland zijn regering, parlement en rechters los van elkaar. Waarom is dat zo geregeld?",
+   "a": 3,
    "opts": [
-    "Je presteert beter met publiek",
-    "Je neemt het accent van anderen over",
-    "Hoe meer mensen erbij staan, hoe minder snel iemand helpt",
-    "Je onthoudt gezichten beter in een groep"
+    "Omdat het goedkoper is",
+    "Omdat de koning dat wil",
+    "Zodat het sneller gaat",
+    "Zodat niemand alle macht heeft"
    ],
-   "a": 2,
-   "why": "Iedereen denkt dat een ander wel iets doet. Wijs daarom in nood één persoon aan: “Jij daar, bel 112.”",
-   "hint": "Denk aan een ongeluk op een druk plein."
+   "why": "Dit idee heet de trias politica: wetten maken, uitvoeren en erover oordelen gebeurt door verschillende mensen.",
+   "hint": "Ze houden elkaar in de gaten."
   },
   {
-   "id": "2026-W51-g67",
+   "id": "2026-W51-g72",
    "type": "algemeen",
-   "cat": "Sport",
+   "cat": "Kunst & cultuur",
    "level": 4,
-   "q": "In welk land was in 1930 het eerste WK voetbal voor mannen?",
-   "opts": [
-    "Uruguay",
-    "Brazilië",
-    "Engeland",
-    "Italië"
-   ],
-   "a": 0,
-   "why": "Het gastland won het toernooi ook, met 4-2 van Argentinië in de finale.",
-   "hint": "Een klein land in Zuid-Amerika, naast Argentinië."
-  },
-  {
-   "id": "2026-W51-g04",
-   "type": "algemeen",
-   "cat": "Wereld",
-   "level": 2,
-   "q": "Wat is de hoofdstad van Canada?",
-   "opts": [
-    "Toronto",
-    "Vancouver",
-    "Montreal",
-    "Ottawa"
-   ],
-   "a": 3,
-   "why": "Veel mensen denken aan Toronto, de grootste stad. Maar Ottawa is de hoofdstad.",
-   "hint": "Het is niet de grootste stad van het land."
-  },
-  {
-   "id": "2026-W51-g05",
-   "type": "algemeen",
-   "cat": "Wereld",
-   "level": 2,
-   "q": "Welke oceaan ligt tussen Europa en Noord-Amerika?",
-   "opts": [
-    "Stille Oceaan",
-    "Atlantische Oceaan",
-    "Indische Oceaan",
-    "Zuidelijke Oceaan"
-   ],
+   "vorm": "Taalraadsel",
+   "q": "Hoeveel medeklinkers staan er achter elkaar in het woord “angstschreeuw”?",
    "a": 1,
-   "why": "Vlieg je van Amsterdam naar New York, dan steek je de Atlantische Oceaan over. De Stille Oceaan ligt aan de andere kant van Amerika.",
-   "hint": "De Titanic zonk hier."
-  },
-  {
-   "id": "2026-W51-g06",
-   "type": "algemeen",
-   "cat": "Wereld",
-   "level": 3,
-   "q": "Welk land heeft de meeste inwoners ter wereld?",
    "opts": [
-    "China",
-    "Verenigde Staten",
-    "India",
-    "Indonesië"
-   ],
-   "a": 2,
-   "why": "India haalde China in 2023 in, volgens schattingen van de Verenigde Naties. Beide landen hebben ruim 1,4 miljard inwoners.",
-   "hint": "Het land haalde de vorige nummer 1 pas in 2023 in."
-  },
-  {
-   "id": "2026-W51-g07",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 1,
-   "q": "Welke planeet staat het dichtst bij de zon?",
-   "opts": [
-    "Venus",
-    "Mars",
-    "Aarde",
-    "Mercurius"
-   ],
-   "a": 3,
-   "why": "Deze kleine planeet draait in 88 dagen om de zon. Toch is Venus heter, door haar dikke atmosfeer.",
-   "hint": "Vernoemd naar een Romeinse god met vleugels aan zijn schoenen."
-  },
-  {
-   "id": "2026-W51-g10",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 2,
-   "q": "Waarvoor staat de H in de formule H₂O?",
-   "opts": [
-    "Helium",
-    "Zuurstof",
-    "Koolstof",
-    "Waterstof"
-   ],
-   "a": 3,
-   "why": "Een watermolecuul bestaat uit twee waterstofatomen en één zuurstofatoom. De H komt van het woord hydrogenium.",
-   "hint": "De O is van zuurstof."
-  },
-  {
-   "id": "2026-W51-g11",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 2,
-   "q": "Hoelang doet het licht van de zon er ongeveer over om de aarde te bereiken?",
-   "opts": [
-    "8 minuten",
-    "1 seconde",
-    "1 uur",
-    "1 dag"
-   ],
-   "a": 0,
-   "why": "De zon staat zo’n 150 miljoen kilometer ver weg. Je ziet de zon dus altijd zoals ze ruim 8 minuten geleden was.",
-   "hint": "Ongeveer zo lang als het koken van een hard ei."
-  },
-  {
-   "id": "2026-W51-g12",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 3,
-   "q": "Waar zit in je cellen het meeste DNA?",
-   "opts": [
-    "In het celmembraan",
-    "In de celkern",
-    "In de ribosomen",
-    "In het celvocht"
-   ],
-   "a": 1,
-   "why": "In de celkern ligt bijna al je DNA. Een klein beetje zit in de mitochondriën, de energiefabriekjes van de cel.",
-   "hint": "Denk aan het midden van de cel."
-  },
-  {
-   "id": "2026-W51-g15",
-   "type": "algemeen",
-   "cat": "Geschiedenis",
-   "level": 1,
-   "q": "Wie waren de farao’s?",
-   "opts": [
-    "Soldaten uit Rome",
-    "Koningen van het oude Egypte",
-    "Zeevaarders uit Noorwegen",
-    "Priesters uit Griekenland"
-   ],
-   "a": 1,
-   "why": "Farao’s regeerden duizenden jaren over Egypte. Toetanchamon is beroemd omdat zijn graf in 1922 bijna ongeschonden werd gevonden.",
-   "hint": "Voor sommigen van hen werd een piramide gebouwd."
-  },
-  {
-   "id": "2026-W51-g16",
-   "type": "algemeen",
-   "cat": "Geschiedenis",
-   "level": 2,
-   "q": "Wat gebeurde er op 20 juli 1969?",
-   "opts": [
-    "De Berlijnse Muur viel",
-    "De Titanic zonk",
-    "De eerste mensen landden op de maan",
-    "Het eerste vliegtuig vloog"
-   ],
-   "a": 2,
-   "why": "Neil Armstrong en Buzz Aldrin landden met Apollo 11. In Nederland was het al 21 juli toen Armstrong de eerste stap zette.",
-   "hint": "“Een kleine stap voor een mens…”"
-  },
-  {
-   "id": "2026-W51-g17",
-   "type": "algemeen",
-   "cat": "Geschiedenis",
-   "level": 2,
-   "q": "Waarom is Nelson Mandela wereldberoemd?",
-   "opts": [
-    "Hij streed tegen apartheid in Zuid-Afrika",
-    "Hij ontdekte penicilline",
-    "Hij was de eerste mens op de maan",
-    "Hij leidde India naar onafhankelijkheid"
-   ],
-   "a": 0,
-   "why": "Mandela zat 27 jaar gevangen vanwege zijn strijd tegen apartheid. In 1994 werd hij de eerste zwarte president van zijn land.",
-   "hint": "Hij werd later president van zijn land."
-  },
-  {
-   "id": "2026-W51-g18",
-   "type": "algemeen",
-   "cat": "Geschiedenis",
-   "level": 3,
-   "q": "Wat was de VOC?",
-   "opts": [
-    "Een Franse politieke partij",
-    "Een Nederlandse handelsonderneming",
-    "Een Spaans leger",
-    "Een Engels koningshuis"
-   ],
-   "a": 1,
-   "why": "De Verenigde Oost-Indische Compagnie werd in 1602 opgericht en handelde vooral in Azië. Daarbij hoorden ook geweld en slavernij.",
-   "hint": "Het ging om schepen en specerijen."
-  },
-  {
-   "id": "2026-W51-g19",
-   "type": "algemeen",
-   "cat": "Kunst & cultuur",
-   "level": 1,
-   "q": "Wie schilderde De Sterrennacht?",
-   "opts": [
-    "Rembrandt van Rijn",
-    "Pablo Picasso",
-    "Vincent van Gogh",
-    "Piet Mondriaan"
-   ],
-   "a": 2,
-   "why": "Hij schilderde dit in 1889, toen hij in een inrichting in Zuid-Frankrijk verbleef. Het hangt nu in New York.",
-   "hint": "Hij schilderde ook zonnebloemen."
-  },
-  {
-   "id": "2026-W51-g21",
-   "type": "algemeen",
-   "cat": "Kunst & cultuur",
-   "level": 2,
-   "q": "In welk museum hangt de Mona Lisa?",
-   "opts": [
-    "Het Rijksmuseum in Amsterdam",
-    "Het Louvre in Parijs",
-    "Het Prado in Madrid",
-    "Het British Museum in Londen"
-   ],
-   "a": 1,
-   "why": "Leonardo da Vinci begon er rond 1503 aan. Het schilderij is verrassend klein: ongeveer 77 bij 53 centimeter.",
-   "hint": "Voor het museum staat een glazen piramide."
-  },
-  {
-   "id": "2026-W51-g22",
-   "type": "algemeen",
-   "cat": "Kunst & cultuur",
-   "level": 2,
-   "q": "Uit welk land komt sushi zoals wij die kennen?",
-   "opts": [
-    "China",
-    "Thailand",
-    "Japan",
-    "Vietnam"
-   ],
-   "a": 2,
-   "why": "Sushi betekent niet “rauwe vis”. Het woord verwijst naar de rijst, die met azijn op smaak wordt gebracht.",
-   "hint": "De hoofdstad van dit land is Tokio."
-  },
-  {
-   "id": "2026-W51-g23",
-   "type": "algemeen",
-   "cat": "Kunst & cultuur",
-   "level": 3,
-   "q": "Bij welke kunststroming hoort Piet Mondriaan met zijn rode, gele en blauwe vlakken?",
-   "opts": [
-    "Impressionisme",
-    "Barok",
-    "Romantiek",
-    "De Stijl"
-   ],
-   "a": 3,
-   "why": "Deze stroming begon in 1917 in Nederland. De kunstenaars gebruikten rechte lijnen en vooral rood, geel, blauw, zwart en wit.",
-   "hint": "De naam bestaat uit twee gewone Nederlandse woorden."
-  },
-  {
-   "id": "2026-W51-g26",
-   "type": "algemeen",
-   "cat": "Geld & maatschappij",
-   "level": 2,
-   "q": "Wat is het eigen risico bij je zorgverzekering?",
-   "opts": [
-    "De boete als je te laat betaalt",
-    "De maandelijkse premie",
-    "Een extra verzekering voor sporters",
-    "Het bedrag dat je eerst zelf betaalt"
-   ],
-   "a": 3,
-   "why": "Is je eigen risico op, dan betaalt de verzekeraar de rest van de kosten uit de basisverzekering. Een bezoek aan de huisarts telt niet mee.",
-   "hint": "Het gaat om kosten die voor jou zijn."
-  },
-  {
-   "id": "2026-W51-g27",
-   "type": "algemeen",
-   "cat": "Geld & maatschappij",
-   "level": 2,
-   "q": "Hoeveel leden heeft de Tweede Kamer?",
-   "opts": [
-    "150",
-    "75",
-    "100",
-    "225"
-   ],
-   "a": 0,
-   "why": "Voor een meerderheid zijn 76 stemmen nodig. De Eerste Kamer heeft 75 leden.",
-   "hint": "Het is twee keer zoveel als de Eerste Kamer."
-  },
-  {
-   "id": "2026-W51-g28",
-   "type": "algemeen",
-   "cat": "Geld & maatschappij",
-   "level": 2,
-   "q": "Wat betekent het als je rood staat bij de bank?",
-   "opts": [
-    "Je rekening is gestolen",
-    "Er staat minder dan nul euro op je rekening",
-    "Je krijgt extra rente van de bank",
-    "Je hebt te veel gespaard"
-   ],
-   "a": 1,
-   "why": "Bij rood staan leen je geld van de bank. Daar betaal je vaak een hoge rente over.",
-   "hint": "Je saldo heeft een minteken."
-  },
-  {
-   "id": "2026-W51-g29",
-   "type": "algemeen",
-   "cat": "Geld & maatschappij",
-   "level": 3,
-   "q": "Wat kan de Eerste Kamer met een wetsvoorstel doen?",
-   "opts": [
-    "Zelf herschrijven",
-    "Aan de koning verkopen",
-    "Uitvoeren via de politie",
-    "Goedkeuren of afwijzen"
-   ],
-   "a": 3,
-   "why": "De Eerste Kamer controleert wetten nadat de Tweede Kamer voor heeft gestemd. Ze mag een voorstel niet zelf aanpassen.",
-   "hint": "Deze Kamer kan alleen ja of nee zeggen."
-  },
-  {
-   "id": "2026-W51-g30",
-   "type": "algemeen",
-   "cat": "Natuur & dieren",
-   "level": 1,
-   "q": "Wat is het grootste dier ter wereld?",
-   "opts": [
-    "De blauwe vinvis",
-    "De Afrikaanse olifant",
-    "De witte haai",
-    "De giraf"
-   ],
-   "a": 0,
-   "why": "Een blauwe vinvis kan rond de 30 meter lang worden. Alleen al zijn tong weegt ongeveer zoveel als een olifant.",
-   "hint": "Het leeft in zee, maar het is geen vis."
-  },
-  {
-   "id": "2026-W51-g33",
-   "type": "algemeen",
-   "cat": "Natuur & dieren",
-   "level": 2,
-   "q": "Hoeveel poten heeft een spin?",
-   "opts": [
+    "5",
     "8",
     "6",
-    "10",
-    "12"
+    "7"
    ],
-   "a": 0,
-   "why": "Spinnen zijn daarom geen insecten. Insecten hebben zes poten.",
-   "hint": "Twee meer dan een insect."
+   "why": "Het zijn n-g-s-t-s-c-h-r. Probeer dat maar eens uit te leggen aan iemand die Nederlands leert.",
+   "hint": "Tel rustig vanaf de n."
   },
   {
-   "id": "2026-W51-g34",
+   "id": "2026-W51-g73",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Hoe vaak moet je in theorie een vel papier dubbelvouwen om tot de maan te komen?",
+   "a": 3,
+   "opts": [
+    "420 keer",
+    "42.000 keer",
+    "4,2 miljoen keer",
+    "42 keer"
+   ],
+   "why": "Bij elke vouw verdubbelt de dikte, en dat gaat razendsnel. In het echt lukt het je ongeveer zeven keer.",
+   "hint": "Verdubbelen gaat veel sneller dan je denkt."
+  },
+  {
+   "id": "2026-W51-g74",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Waar of niet waar?",
+   "q": "Je lichaam geeft zelf een heel klein beetje licht.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Het is ongeveer duizend keer te zwak voor onze ogen. Japanse onderzoekers maakten er foto’s van met een supergevoelige camera."
+  },
+  {
+   "id": "2026-W51-g75",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 4,
+   "vorm": "Waar of niet waar?",
+   "q": "Je kon vroeger een olympische medaille winnen met schilderen.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Van 1912 tot en met 1948 deden ook kunst, muziek en bouwkunst mee. Het werk moest wel over sport gaan."
+  },
+  {
+   "id": "2026-W51-g76",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 4,
+   "q": "Welk land viert oud en nieuw als eerste ter wereld?",
+   "a": 3,
+   "opts": [
+    "Japan",
+    "Nieuw-Zeeland",
+    "Fiji",
+    "Kiribati"
+   ],
+   "why": "De datumgrens maakt een flinke bocht om deze eilandengroep heen. Daardoor is het er 14 uur later dan in Londen.",
+   "hint": "Het is een minder bekende eilandengroep in de Stille Oceaan."
+  },
+  {
+   "id": "2026-W51-g77",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "Waarvoor werd de QR-code in 1994 bedacht?",
+   "a": 0,
+   "opts": [
+    "Auto-onderdelen volgen",
+    "Menukaarten in cafés",
+    "Concertkaartjes",
+    "Geheime berichten"
+   ],
+   "why": "Een Japans bedrijf dat voor Toyota werkte, bedacht hem. Het idee kwam van de zwart-witte steentjes van het spel go.",
+   "hint": "Het begon in een fabriek."
+  },
+  {
+   "id": "2026-W51-g78",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik was de eerste vrouwelijke arts van Nederland en streed voor vrouwenkiesrecht. Wie ben ik?",
+   "a": 2,
+   "opts": [
+    "Wilhelmina Drucker",
+    "Annie M.G. Schmidt",
+    "Aletta Jacobs",
+    "Hannie Schaft"
+   ],
+   "why": "Ze vroeg als scholier zelf aan de minister of ze naar de universiteit mocht. In 1919 kregen vrouwen hier kiesrecht.",
+   "hint": "Mijn initialen zijn A.J."
+  },
+  {
+   "id": "2026-W51-g79",
    "type": "algemeen",
    "cat": "Natuur & dieren",
-   "level": 2,
-   "q": "Wat is het snelste landdier?",
+   "level": 4,
+   "vorm": "Waar of niet waar?",
+   "q": "Er waren al bomen op aarde voordat er haaien waren.",
    "opts": [
-    "Leeuw",
-    "Jachtluipaard",
-    "Struisvogel",
-    "Paard"
+    "Waar",
+    "Niet waar"
    ],
    "a": 1,
-   "why": "Een jachtluipaard kan ongeveer 100 kilometer per uur halen. Dat houdt hij maar heel kort vol.",
-   "hint": "Het is een katachtige met vlekken."
+   "why": "Haaien zijn er al zo’n 450 miljoen jaar. De eerste bomen kwamen ongeveer 60 miljoen jaar later."
   },
   {
-   "id": "2026-W51-g35",
+   "id": "2026-W51-g80",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Je krijgt 1 cent en elke dag verdubbelt het bedrag. Hoeveel heb je op dag 30?",
+   "a": 3,
+   "opts": [
+    "Ongeveer 3 euro",
+    "Ongeveer 500 euro",
+    "Ruim 20.000 euro",
+    "Ruim 5 miljoen euro"
+   ],
+   "why": "Op dag 20 heb je pas zo’n 5.000 euro. Daarna gaat het ineens hard. Zo werken schulden met hoge rente ook.",
+   "hint": "Het begint traag en ontploft dan."
+  },
+  {
+   "id": "2026-W51-g81",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "Taalraadsel",
+   "q": "Het woord “meme” is ouder dan het internet. Wie bedacht het in 1976?",
+   "a": 2,
+   "opts": [
+    "Een striptekenaar",
+    "Een popster",
+    "Een bioloog",
+    "Een programmeur"
+   ],
+   "why": "Richard Dawkins bedoelde ideeën die zich verspreiden en veranderen, net als genen.",
+   "hint": "Hij dacht aan genen."
+  },
+  {
+   "id": "2026-W51-g82",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Welke schilder hoort er niet bij?",
+   "a": 3,
+   "opts": [
+    "Rembrandt",
+    "Johannes Vermeer",
+    "Jan Steen",
+    "Andy Warhol"
+   ],
+   "why": "Warhol was een Amerikaan uit de 20e eeuw, bekend van soepblikken. De andere drie schilderden in de Gouden Eeuw.",
+   "hint": "Drie van hen leefden in de 17e eeuw."
+  },
+  {
+   "id": "2026-W51-g83",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Emoji-raadsel",
+   "q": "Welk land hoort hierbij? 🧱 🧜‍♀️ 🚲",
+   "a": 0,
+   "opts": [
+    "Denemarken",
+    "Zweden",
+    "Finland",
+    "Polen"
+   ],
+   "why": "LEGO, De kleine zeemeermin en heel veel fietsers. Het beeldje van de zeemeermin staat in Kopenhagen.",
+   "hint": "De hoofdstad is Kopenhagen."
+  },
+  {
+   "id": "2026-W51-g84",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Emoji-raadsel",
+   "q": "Welke film is dit? 🩰 🖤 🦢",
+   "a": 2,
+   "opts": [
+    "Billy Elliot",
+    "La La Land",
+    "Black Swan",
+    "Moulin Rouge!"
+   ],
+   "why": "Natalie Portman trainde een jaar lang voor haar rol en won een Oscar.",
+   "hint": "Twee Engelse woorden: een kleur en een vogel."
+  },
+  {
+   "id": "2026-W51-g85",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 3,
+   "vorm": "Waar of niet waar?",
+   "q": "Een dag op Mars duurt twee keer zo lang als een dag op aarde.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Een dag op Mars is maar zo’n 40 minuten langer. Elke dag dus ruim een half uur uitslapen."
+  },
+  {
+   "id": "2026-W51-g86",
    "type": "algemeen",
    "cat": "Natuur & dieren",
    "level": 3,
-   "q": "Waarom hebben flamingo’s een roze kleur?",
+   "vorm": "Welke is verzonnen?",
+   "q": "Drie van deze dieren bestaan echt. Welke is verzonnen?",
+   "a": 1,
    "opts": [
-    "Door de zon",
-    "Door zout water",
-    "Door hun voedsel",
-    "Door koude nachten"
+    "De pindakever",
+    "De fluisterdas",
+    "De vampierinktvis",
+    "De snotolf"
    ],
-   "a": 2,
-   "why": "In algen en kleine kreeftjes zitten kleurstoffen: carotenoïden. Jonge flamingo’s zijn nog grijs.",
-   "hint": "Je bent wat je eet."
+   "why": "De snotolf is een vis die ook in de Noordzee zwemt. De vampierinktvis leeft in de diepzee.",
+   "hint": "De verzonnen naam klinkt het stilst."
   },
   {
-   "id": "2026-W51-g38",
-   "type": "algemeen",
-   "cat": "Mens & gedrag",
-   "level": 2,
-   "q": "Wat is FOMO?",
-   "opts": [
-    "Een soort hoofdpijn",
-    "Een dieet zonder suiker",
-    "De angst om iets leuks te missen",
-    "De angst voor hoogtes"
-   ],
-   "a": 2,
-   "why": "FOMO staat voor “fear of missing out”. Social media kunnen dat gevoel sterker maken.",
-   "hint": "Je krijgt het als je ziet dat anderen een feestje hebben."
-  },
-  {
-   "id": "2026-W51-g39",
-   "type": "algemeen",
-   "cat": "Mens & gedrag",
-   "level": 2,
-   "q": "Welk hormoon maakt je lichaam vooral aan als het donker wordt?",
-   "opts": [
-    "Adrenaline",
-    "Insuline",
-    "Testosteron",
-    "Melatonine"
-   ],
-   "a": 3,
-   "why": "Melatonine helpt je slaperig te worden. Fel licht in de avond kan de aanmaak remmen.",
-   "hint": "Je kunt het ook als slaaptablet kopen."
-  },
-  {
-   "id": "2026-W51-g40",
+   "id": "2026-W51-g87",
    "type": "algemeen",
    "cat": "Mens & gedrag",
    "level": 3,
-   "q": "Wat is het placebo-effect?",
+   "q": "Naast zoet, zout, zuur en bitter is er een vijfde smaak. Welke?",
+   "a": 1,
    "opts": [
-    "Je voelt je beter doordat je verwacht dat iets werkt",
-    "Je wordt verslaafd aan een medicijn",
-    "Je vergeet wat je net hebt gedaan",
-    "Je volgt altijd de groep"
+    "Pittig",
+    "Umami",
+    "Mint",
+    "Vettig"
    ],
-   "a": 0,
-   "why": "Ook een neppil kan klachten zoals pijn verminderen. Daarom vergelijken onderzoekers nieuwe medicijnen vaak met een placebo.",
-   "hint": "Denk aan een pil zonder werkzame stof."
+   "why": "Je proeft het in bouillon, kaas en sojasaus. Pittig is geen smaak, maar eigenlijk pijn.",
+   "hint": "Het is een Japans woord."
   },
   {
-   "id": "2026-W51-g43",
+   "id": "2026-W51-g88",
    "type": "algemeen",
    "cat": "Sport",
-   "level": 2,
-   "q": "Hoe lang is een marathon ongeveer?",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Welke sport is in 1971 op de maan gespeeld?",
+   "a": 2,
    "opts": [
-    "42 kilometer",
-    "21 kilometer",
-    "35 kilometer",
-    "50 kilometer"
-   ],
-   "a": 0,
-   "why": "De officiële afstand is 42,195 kilometer.",
-   "hint": "Een halve marathon is ruim 21 kilometer."
-  },
-  {
-   "id": "2026-W51-g44",
-   "type": "algemeen",
-   "cat": "Sport",
-   "level": 2,
-   "q": "Welke sport wordt gespeeld op Wimbledon?",
-   "opts": [
-    "Golf",
+    "Voetbal",
     "Tennis",
-    "Hockey",
-    "Cricket"
+    "Golf",
+    "Frisbee"
    ],
-   "a": 1,
-   "why": "Wimbledon in Londen wordt op gras gespeeld. De spelers moeten er bijna helemaal in het wit gekleed zijn.",
-   "hint": "Je speelt met een racket."
+   "why": "Astronaut Alan Shepard nam de kop van een golfclub mee. Er liggen nog twee balletjes.",
+   "hint": "Je hebt er een stok en een klein balletje voor nodig."
   },
   {
-   "id": "2026-W51-g45",
+   "id": "2026-W51-g89",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 3,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik bleef in 1955 in een bus zitten en dat veranderde Amerika. Wie ben ik?",
+   "a": 3,
+   "opts": [
+    "Michelle Obama",
+    "Harriet Tubman",
+    "Oprah Winfrey",
+    "Rosa Parks"
+   ],
+   "why": "Zij weigerde haar plek af te staan aan een witte man. Een jaar lang nam bijna geen zwarte inwoner van Montgomery nog de bus.",
+   "hint": "Mijn voornaam lijkt op een kleur."
+  },
+  {
+   "id": "2026-W51-g90",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Taalraadsel",
+   "q": "Het Duitse woord “Kummerspeck” betekent letterlijk verdrietspek. Wat bedoelen ze ermee?",
+   "a": 3,
+   "opts": [
+    "Een zielig varken",
+    "Een heel zware maaltijd",
+    "Spek dat over de datum is",
+    "Kilo’s die je aankomt door troosteten"
+   ],
+   "why": "Duits plakt net als Nederlands woorden aan elkaar. Zo krijg je voor alles een woord.",
+   "hint": "Denk aan een bak ijs na een break-up."
+  },
+  {
+   "id": "2026-W51-g91",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Een miljoen seconden is ongeveer twaalf dagen. Hoelang is een miljard seconden?",
+   "a": 0,
+   "opts": [
+    "Bijna 32 jaar",
+    "Ongeveer 120 dagen",
+    "Ongeveer 3 jaar",
+    "Ruim 300 jaar"
+   ],
+   "why": "Zo zie je hoe groot het verschil tussen een miljonair en een miljardair is.",
+   "hint": "Een miljard is duizend keer een miljoen."
+  },
+  {
+   "id": "2026-W51-g92",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Waar of niet waar?",
+   "q": "China en de Verenigde Staten zijn samen groter dan Afrika.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Afrika is veel groter. Zelfs India past er dan nog bij. Op veel kaarten lijkt Afrika kleiner dan het is."
+  },
+  {
+   "id": "2026-W51-g93",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Welke hoort er volgens een bioloog niet bij?",
+   "a": 2,
+   "opts": [
+    "Tomaat",
+    "Komkommer",
+    "Wortel",
+    "Paprika"
+   ],
+   "why": "De andere drie zijn eigenlijk vruchten: er zitten zaadjes in. De wortel is echt een wortel.",
+   "hint": "Waar zitten geen zaadjes in?"
+  },
+  {
+   "id": "2026-W51-g94",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "Met welk liedje won ABBA in 1974 het Songfestival?",
+   "a": 1,
+   "opts": [
+    "Mamma Mia",
+    "Waterloo",
+    "Fernando",
+    "Chiquitita"
+   ],
+   "why": "Het lied gaat over verliefd zijn en je overgeven, net als Napoleon bij de slag.",
+   "hint": "Daar verloor Napoleon zijn laatste slag."
+  },
+  {
+   "id": "2026-W51-g95",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Waar ruikt de ruimte naar, volgens astronauten?",
+   "a": 3,
+   "opts": [
+    "Verse munt",
+    "Rotte eieren",
+    "Nat gras",
+    "Verbrand metaal"
+   ],
+   "why": "Ze ruiken het aan hun pak als ze weer binnen zijn. Ze noemen ook wel gebakken biefstuk.",
+   "hint": "Denk aan een werkplaats waar gelast wordt."
+  },
+  {
+   "id": "2026-W51-g96",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Hoe vaak klopt je hart ongeveer op één dag?",
+   "a": 0,
+   "opts": [
+    "100.000 keer",
+    "1.000 keer",
+    "10.000 keer",
+    "10 miljoen keer"
+   ],
+   "why": "In een heel leven kom je op ongeveer 2,5 miljard slagen.",
+   "hint": "Het is zo’n 70 keer per minuut. Reken maar."
+  },
+  {
+   "id": "2026-W51-g97",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "Welke is verzonnen?",
+   "q": "Drie van deze trends waren echt. Welke is verzonnen?",
+   "a": 1,
+   "opts": [
+    "Planking",
+    "De Spaghetti Nap Challenge",
+    "De Ice Bucket Challenge",
+    "De Mannequin Challenge"
+   ],
+   "why": "Met de Ice Bucket Challenge is in 2014 ruim 100 miljoen dollar opgehaald voor onderzoek naar ALS.",
+   "hint": "Er komt pasta in voor."
+  },
+  {
+   "id": "2026-W51-g98",
    "type": "algemeen",
    "cat": "Sport",
-   "level": 3,
-   "q": "Welke kleur heeft de trui van de leider in de Tour de France?",
-   "opts": [
-    "Groen",
-    "Roze",
-    "Wit met rode stippen",
-    "Geel"
-   ],
-   "a": 3,
-   "why": "De groene trui hoort bij het puntenklassement en de bolletjestrui bij de bergen.",
-   "hint": "Het is ook de kleur van een citroen."
-  },
-  {
-   "id": "2026-W51-g47",
-   "type": "algemeen",
-   "cat": "Muziek, film & games",
-   "level": 1,
-   "q": "Van welke groep is de hit Dancing Queen?",
-   "opts": [
-    "Queen",
-    "ABBA",
-    "The Beatles",
-    "Coldplay"
-   ],
-   "a": 1,
-   "why": "ABBA brak door met Waterloo, waarmee de groep in 1974 het Songfestival won.",
-   "hint": "De groep komt uit Zweden."
-  },
-  {
-   "id": "2026-W51-g48",
-   "type": "algemeen",
-   "cat": "Muziek, film & games",
    "level": 2,
-   "q": "Welke film gaat over een schip dat in 1912 een ijsberg raakt?",
-   "opts": [
-    "Jaws",
-    "Waterworld",
-    "Titanic",
-    "Finding Nemo"
-   ],
-   "a": 2,
-   "why": "De film uit 1997 won elf Oscars. De hoofdrollen zijn voor Leonardo DiCaprio en Kate Winslet.",
-   "hint": "Jack en Rose zijn de hoofdpersonen."
-  },
-  {
-   "id": "2026-W51-g49",
-   "type": "algemeen",
-   "cat": "Muziek, film & games",
-   "level": 2,
-   "q": "Hoeveel snaren heeft een gewone gitaar?",
-   "opts": [
-    "6",
-    "4",
-    "5",
-    "8"
-   ],
+   "vorm": "Taalraadsel",
+   "q": "In welke sport betekent “love” dat je nul punten hebt?",
    "a": 0,
-   "why": "Een standaardgitaar heeft zes snaren. Een gewone basgitaar heeft er vier.",
-   "hint": "Twee meer dan een gewone basgitaar."
+   "opts": [
+    "Tennis",
+    "Golf",
+    "Basketbal",
+    "Darten"
+   ],
+   "why": "Misschien komt het van het Franse l’oeuf, het ei, omdat een 0 eruitziet als een ei. Zeker is dat niet.",
+   "hint": "De telling gaat 15, 30, 40."
   },
   {
-   "id": "2026-W51-g50",
+   "id": "2026-W51-g99",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Emoji-raadsel",
+   "q": "Welk land hoort hierbij? 🦙 🏔️ 🥔",
+   "a": 2,
+   "opts": [
+    "Mexico",
+    "Spanje",
+    "Peru",
+    "India"
+   ],
+   "why": "De lama leeft er in de Andes en de aardappel komt er oorspronkelijk vandaan. Er bestaan duizenden soorten.",
+   "hint": "Machu Picchu ligt er ook."
+  },
+  {
+   "id": "2026-W51-g100",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 2,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik was koningin van Egypte, sprak een heleboel talen en had een relatie met Julius Caesar. Wie ben ik?",
+   "a": 3,
+   "opts": [
+    "Nefertiti",
+    "Helena van Troje",
+    "Koningin Victoria",
+    "Cleopatra"
+   ],
+   "why": "Ze was van Griekse afkomst. Volgens de verhalen liet ze zich in een tapijt of zak naar Caesar smokkelen.",
+   "hint": "Mijn naam begint met een C."
+  },
+  {
+   "id": "2026-W51-g101",
    "type": "algemeen",
    "cat": "Muziek, film & games",
-   "level": 3,
-   "q": "Welk bedrijf bedacht Super Mario?",
+   "level": 2,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Welk land hoort er niet bij?",
+   "a": 2,
    "opts": [
-    "Sony",
-    "Nintendo",
-    "Sega",
-    "Microsoft"
+    "Kenia",
+    "Ghana",
+    "Wakanda",
+    "Botswana"
+   ],
+   "why": "Wakanda bestaat alleen in de wereld van Marvel. De rest ligt echt in Afrika.",
+   "hint": "Een superheld is er koning."
+  },
+  {
+   "id": "2026-W51-g102",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 2,
+   "vorm": "Emoji-raadsel",
+   "q": "Welke wetenschapper zoeken we? 🌳 🍎 🤔",
+   "a": 2,
+   "opts": [
+    "Albert Einstein",
+    "Marie Curie",
+    "Isaac Newton",
+    "Charles Darwin"
+   ],
+   "why": "Een vallende appel zette hem aan het denken over zwaartekracht. Dat de appel op zijn hoofd viel, is er later bij verzonnen.",
+   "hint": "Hij dacht na over zwaartekracht."
+  },
+  {
+   "id": "2026-W51-g103",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "Waar of niet waar?",
+   "q": "In de incognitomodus kan niemand zien welke sites je bezoekt.",
+   "opts": [
+    "Waar",
+    "Niet waar"
    ],
    "a": 1,
-   "why": "Mario verscheen in 1981 voor het eerst in het spel Donkey Kong. Nintendo begon in 1889 als maker van speelkaarten.",
-   "hint": "Dit bedrijf maakt ook de Switch."
+   "why": "Alleen je eigen apparaat onthoudt het niet. Je provider, school of werk kan het nog wel zien."
+  },
+  {
+   "id": "2026-W51-g104",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Welke is verzonnen?",
+   "q": "Drie van deze Nederlandse plaatsnamen bestaan echt. Welke is verzonnen?",
+   "a": 3,
+   "opts": [
+    "Doodstil",
+    "Moddergat",
+    "Sexbierum",
+    "Boterhamdijk"
+   ],
+   "why": "Doodstil ligt in Groningen, Moddergat en Sexbierum liggen in Friesland. In Overijssel ligt ook nog een plaatsje dat Rectum heet.",
+   "hint": "De verzonnen plaats kun je smeren."
+  },
+  {
+   "id": "2026-W51-g105",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 2,
+   "vorm": "Taalraadsel",
+   "q": "Welk woord is van achter naar voren precies hetzelfde?",
+   "a": 0,
+   "opts": [
+    "Parterretrap",
+    "Pannenkoek",
+    "Trappenhuis",
+    "Achterkant"
+   ],
+   "why": "Zo’n woord heet een palindroom. Andere zijn lepel en meetsysteem.",
+   "hint": "Lees de antwoorden eens achterstevoren."
+  },
+  {
+   "id": "2026-W51-g106",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Hoe weten spelers bij blindenvoetbal waar de bal is?",
+   "a": 2,
+   "opts": [
+    "De bal geeft licht",
+    "De bal trilt",
+    "Er zitten belletjes in",
+    "De keeper roept het"
+   ],
+   "why": "Het publiek moet daarom stil zijn tijdens het spel. Juichen mag pas na een goal.",
+   "hint": "Luister goed."
+  },
+  {
+   "id": "2026-W51-g107",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "q": "Waar leggen supermarkten de producten die ze het liefst verkopen?",
+   "a": 1,
+   "opts": [
+    "Helemaal onderin",
+    "Op ooghoogte",
+    "Achter de kassa",
+    "Helemaal bovenin"
+   ],
+   "why": "Goedkopere merken liggen vaak bij je knieën of boven je hoofd. Bukken kan dus geld schelen.",
+   "hint": "Waar kijk je het eerst?"
+  },
+  {
+   "id": "2026-W51-g108",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 2,
+   "vorm": "Gok het maar",
+   "q": "Hoeveel scheten laat een gezond mens gemiddeld per dag?",
+   "a": 2,
+   "opts": [
+    "0 tot 1",
+    "Ongeveer 60",
+    "Ongeveer 14",
+    "Ongeveer 150"
+   ],
+   "why": "Echt iedereen doet het, ook in zijn slaap. Maar ongeveer één procent van het gas stinkt.",
+   "hint": "Het is ongeveer één keer per anderhalf uur."
+  },
+  {
+   "id": "2026-W51-g109",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Emoji-raadsel",
+   "q": "Welke film is dit? 🎩 ⚛️ 💥",
+   "a": 3,
+   "opts": [
+    "The Prestige",
+    "Wonka",
+    "Interstellar",
+    "Oppenheimer"
+   ],
+   "why": "De film kwam op dezelfde dag uit als Barbie. Veel mensen gingen naar allebei: Barbenheimer.",
+   "hint": "Het gaat over de man achter de atoombom."
+  },
+  {
+   "id": "2026-W51-g110",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 1,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Welke vogel hoort er niet bij?",
+   "a": 1,
+   "opts": [
+    "Pinguïn",
+    "Duif",
+    "Struisvogel",
+    "Emoe"
+   ],
+   "why": "De duif is de enige van de vier die kan vliegen.",
+   "hint": "Drie van de vier blijven op de grond."
+  },
+  {
+   "id": "2026-W51-g111",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 1,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik zonk in 1912 op mijn allereerste reis. Wat ben ik?",
+   "a": 3,
+   "opts": [
+    "De Batavia",
+    "De Halve Maen",
+    "De Mayflower",
+    "De Titanic"
+   ],
+   "why": "Het schip zonk in minder dan drie uur. Het wrak werd pas in 1985 gevonden.",
+   "hint": "Er is een film over met Leonardo DiCaprio."
+  },
+  {
+   "id": "2026-W51-g112",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 1,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Welke hoort er niet bij?",
+   "a": 2,
+   "opts": [
+    "Doornroosje",
+    "Sneeuwwitje",
+    "Hamlet",
+    "Assepoester"
+   ],
+   "why": "Hamlet is een toneelstuk van Shakespeare. De andere drie zijn sprookjes.",
+   "hint": "Drie eindigen met “ze leefden nog lang en gelukkig”."
+  },
+  {
+   "id": "2026-W51-g113",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 1,
+   "q": "Hoe heet Twitter sinds 2023?",
+   "a": 1,
+   "opts": [
+    "Threads",
+    "X",
+    "Meta",
+    "Z"
+   ],
+   "why": "Elon Musk kocht het in 2022 voor 44 miljard dollar en gooide de blauwe vogel eruit.",
+   "hint": "Het is maar één letter."
+  },
+  {
+   "id": "2026-W51-g114",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 1,
+   "vorm": "Emoji-raadsel",
+   "q": "Welke sport is dit? 🧊 🧹 🪨",
+   "a": 1,
+   "opts": [
+    "IJshockey",
+    "Curling",
+    "Bobsleeën",
+    "Schaatsen"
+   ],
+   "why": "De stenen wegen bijna 20 kilo. Bij de Winterspelen kijkt ineens iedereen ernaar.",
+   "hint": "Er wordt flink geveegd."
+  },
+  {
+   "id": "2026-W51-g115",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 1,
+   "vorm": "Bizar maar waar",
+   "q": "Welk eten in je keukenkastje kan duizenden jaren goed blijven?",
+   "a": 1,
+   "opts": [
+    "Brood",
+    "Honing",
+    "Melk",
+    "Pindakaas"
+   ],
+   "why": "In oude Egyptische graven zijn potten gevonden. Er zit zo weinig water in dat bacteriën er niet kunnen leven.",
+   "hint": "Het is gemaakt door insecten."
+  },
+  {
+   "id": "2026-W51-g116",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 1,
+   "vorm": "Taalraadsel",
+   "q": "Een liedje zit de hele dag in je hoofd. Hoe heet zoiets?",
+   "a": 3,
+   "opts": [
+    "Een hoofdluis",
+    "Een breinbij",
+    "Een deuntjesdief",
+    "Een oorwurm"
+   ],
+   "why": "Kauwgom kauwen of het hele nummer afluisteren kan helpen.",
+   "hint": "Het is een beestje in je oor, maar dan niet echt."
+  },
+  {
+   "id": "2026-W51-g117",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 1,
+   "q": "Vanaf welke leeftijd mag je in Nederland stemmen voor de Tweede Kamer?",
+   "a": 1,
+   "opts": [
+    "16 jaar",
+    "18 jaar",
+    "20 jaar",
+    "21 jaar"
+   ],
+   "why": "Tot 1972 moest je 21 zijn. Je hoeft je niet aan te melden, de stempas komt vanzelf.",
+   "hint": "Dan mag je ook alcohol kopen."
   },
   {
    "id": "2026-W51-n01",
@@ -817,27 +836,6 @@
    "a": 2,
    "why": "Bij shorttrack schaatsen meerdere rijders tegelijk op een korte, ovale baan.",
    "hint": "Je hebt er ijs voor nodig.",
-   "date": "2026-12",
-   "source": {
-    "name": "NOC*NSF",
-    "url": "https://www.nocnsf.nl/nieuws/2026/12/winnaars-van-het-nocstarnsf-sportgala-2026-bekend"
-   }
-  },
-  {
-   "id": "2026-W51-n02",
-   "type": "actueel",
-   "cat": "Sport",
-   "level": 3,
-   "q": "Wie werd in december 2026 Sportman van het Jaar in Nederland?",
-   "opts": [
-    "Harrie Lavreysen",
-    "Jorrit Bergsma",
-    "Max Verstappen",
-    "Jens van ’t Wout"
-   ],
-   "a": 3,
-   "why": "Jens van ’t Wout is shorttracker. Harrie Lavreysen en Jorrit Bergsma waren ook genomineerd.",
-   "hint": "Net als de Sportvrouw van het Jaar is hij shorttracker.",
    "date": "2026-12",
    "source": {
     "name": "NOC*NSF",
@@ -863,69 +861,6 @@
    "source": {
     "name": "Grande Prêmio",
     "url": "https://grandepremio.com/en/f1/f1-2026-final-standings-full-drivers-and-constructors-championships-after-abu-dhabi-gp/"
-   }
-  },
-  {
-   "id": "2026-W51-n04",
-   "type": "actueel",
-   "cat": "Sport",
-   "level": 2,
-   "q": "Voor welk team reed Formule 1-kampioen Kimi Antonelli in 2026?",
-   "opts": [
-    "Ferrari",
-    "Red Bull",
-    "Mercedes",
-    "McLaren"
-   ],
-   "a": 2,
-   "why": "Mercedes won ook het kampioenschap voor teams. Ferrari werd daarin tweede.",
-   "hint": "Een Duits automerk met een ster als logo.",
-   "date": "2026-12-06",
-   "source": {
-    "name": "Grande Prêmio",
-    "url": "https://grandepremio.com/en/f1/f1-2026-final-standings-full-drivers-and-constructors-championships-after-abu-dhabi-gp/"
-   }
-  },
-  {
-   "id": "2026-W51-n05",
-   "type": "actueel",
-   "cat": "Sport",
-   "level": 1,
-   "q": "Wie won de laatste Formule 1-race van 2026, in Abu Dhabi?",
-   "opts": [
-    "Kimi Antonelli",
-    "George Russell",
-    "Charles Leclerc",
-    "Max Verstappen"
-   ],
-   "a": 3,
-   "why": "Verstappen won de laatste race en werd tweede in het kampioenschap.",
-   "hint": "Hij is Nederlander.",
-   "date": "2026-12-06",
-   "source": {
-    "name": "ArabGT",
-    "url": "https://en.arabgt.com/automotive-industry/abu-dhabi-wraps-up-the-2026-f1-season-with-a-historic-verstappen-victory/"
-   }
-  },
-  {
-   "id": "2026-W51-n06",
-   "type": "actueel",
-   "cat": "Sport",
-   "level": 3,
-   "q": "Uit welk land komt Formule 1-kampioen Kimi Antonelli?",
-   "opts": [
-    "Italië",
-    "Finland",
-    "Spanje",
-    "Brazilië"
-   ],
-   "a": 0,
-   "why": "Antonelli komt uit Bologna. Zijn voornaam Kimi klinkt Fins, maar hij is Italiaan.",
-   "hint": "Laat je niet foppen door zijn voornaam.",
-   "date": "2026-12-06",
-   "source": {
-    "name": "Sports324",
-    "url": "https://sports324.com/f1-season-review-final-standings-antonelli-champion-abu-dhabi/"
    }
   },
   {
@@ -971,27 +906,6 @@
    }
   },
   {
-   "id": "2026-W51-n09",
-   "type": "actueel",
-   "cat": "Sport",
-   "level": 3,
-   "q": "In welke stad werd de Ballon d’Or in 2026 uitgereikt?",
-   "opts": [
-    "Londen",
-    "Parijs",
-    "Madrid",
-    "Milaan"
-   ],
-   "a": 0,
-   "why": "De 70e uitreiking was in het London Palladium, een beroemd theater.",
-   "hint": "De Big Ben staat er.",
-   "date": "2026-10-26",
-   "source": {
-    "name": "Ballon d’Or",
-    "url": "https://ballondor.com/news/posts/who-won-the-ballon-dor-2026-and-all-the-ranking-points-reactions"
-   }
-  },
-  {
    "id": "2026-W51-n10",
    "type": "actueel",
    "cat": "Kunst & cultuur",
@@ -1031,69 +945,6 @@
    "source": {
     "name": "Hitnoteringen",
     "url": "https://www.hitnoteringen.nl/hitlijsten/top-2000/2026"
-   }
-  },
-  {
-   "id": "2026-W51-n12",
-   "type": "actueel",
-   "cat": "Muziek, film & games",
-   "level": 3,
-   "q": "Met wie zingt Olivia Dean “Rein Me In”, de hoogste nieuwkomer in de Top 2000 van 2026?",
-   "opts": [
-    "Sam Fender",
-    "Harry Styles",
-    "Ed Sheeran",
-    "Lewis Capaldi"
-   ],
-   "a": 0,
-   "why": "Het nummer kwam binnen op plek 90. In totaal waren er 78 nieuwkomers.",
-   "hint": "Een zanger uit het noordoosten van Engeland.",
-   "date": "2026-12",
-   "source": {
-    "name": "Hofstad Radio",
-    "url": "https://www.hofstadradio.com/sam-fender-en-olivia-dean-hoogste-binnenkomer-in-top-2000/"
-   }
-  },
-  {
-   "id": "2026-W51-n13",
-   "type": "actueel",
-   "cat": "Muziek, film & games",
-   "level": 2,
-   "q": "Welk land won het Junior Songfestival 2026?",
-   "opts": [
-    "Nederland",
-    "Armenië",
-    "Polen",
-    "Frankrijk"
-   ],
-   "a": 1,
-   "why": "Naré won met het liedje “Boo!”. Het was de derde zege voor Armenië.",
-   "hint": "De hoofdstad van dit land is Jerevan.",
-   "date": "2026-10-24",
-   "source": {
-    "name": "Eurovoix",
-    "url": "https://eurovoix.com/2026/10/24/armenia-win-the-junior-eurovision-song-contest-2026/"
-   }
-  },
-  {
-   "id": "2026-W51-n14",
-   "type": "actueel",
-   "cat": "Wereld",
-   "level": 2,
-   "q": "Het Junior Songfestival 2026 was op een eiland in de Middellandse Zee. In welk land was dat?",
-   "opts": [
-    "Cyprus",
-    "IJsland",
-    "Malta",
-    "Ierland"
-   ],
-   "a": 2,
-   "why": "Malta is een van de kleinste landen van Europa. Er worden Maltees en Engels gesproken.",
-   "hint": "De hoofdstad is Valletta.",
-   "date": "2026-10-24",
-   "source": {
-    "name": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Junior_Eurovision_Song_Contest_2026"
    }
   },
   {
@@ -1160,48 +1011,6 @@
    }
   },
   {
-   "id": "2026-W51-n18",
-   "type": "actueel",
-   "cat": "Muziek, film & games",
-   "level": 2,
-   "q": "Wie won in 2026 de Televizier-prijs voor beste presentator?",
-   "opts": [
-    "Ruben Nicolai",
-    "Arjen Lubach",
-    "Chantal Janzen",
-    "Jan Versteegh"
-   ],
-   "a": 3,
-   "why": "Het was een dubbel feest: op dezelfde avond won De Bondgenoten ook de hoofdprijs.",
-   "hint": "Hij presenteert De Bondgenoten.",
-   "date": "2026-10-08",
-   "source": {
-    "name": "Weekblad Party",
-    "url": "https://weekbladparty.nl/dit-zijn-alle-winnaars-van-het-gouden-televizier-ring-gala-2026/"
-   }
-  },
-  {
-   "id": "2026-W51-n19",
-   "type": "actueel",
-   "cat": "Muziek, film & games",
-   "level": 3,
-   "q": "Welke producent kreeg in 2026 de Oeuvre Award op het Televizier-Ring Gala?",
-   "opts": [
-    "John de Mol",
-    "Joop van den Ende",
-    "Reinout Oerlemans",
-    "Ivo Niehe"
-   ],
-   "a": 1,
-   "why": "Hij was de eerste persoon van achter de schermen die deze prijs kreeg.",
-   "hint": "Hij is ook bekend van grote musicals.",
-   "date": "2026-10-08",
-   "source": {
-    "name": "AVROTROS",
-    "url": "https://www.avrotros.nl/article/dit-zijn-de-winnaars-va-gouden-televizier-ring-2026~1645/"
-   }
-  },
-  {
    "id": "2026-W51-n20",
    "type": "actueel",
    "cat": "Wereld",
@@ -1220,48 +1029,6 @@
    "source": {
     "name": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/2026_Nobel_Peace_Prize"
-   }
-  },
-  {
-   "id": "2026-W51-n21",
-   "type": "actueel",
-   "cat": "Wereld",
-   "level": 3,
-   "q": "In welke stad werd op 10 december 2026 de Nobelprijs voor de Vrede uitgereikt?",
-   "opts": [
-    "Stockholm",
-    "Genève",
-    "Den Haag",
-    "Oslo"
-   ],
-   "a": 3,
-   "why": "Alleen de Vredesprijs wordt in Noorwegen uitgereikt. De andere Nobelprijzen worden in Stockholm uitgereikt.",
-   "hint": "Het is de hoofdstad van Noorwegen.",
-   "date": "2026-12-10",
-   "source": {
-    "name": "NobelPrize.org",
-    "url": "https://www.nobelprize.org/all-nobel-prizes-2026/"
-   }
-  },
-  {
-   "id": "2026-W51-n22",
-   "type": "actueel",
-   "cat": "Kunst & cultuur",
-   "level": 3,
-   "q": "Anne Carson won de Nobelprijs voor de Literatuur 2026. Uit welk land komt zij?",
-   "opts": [
-    "Canada",
-    "Ierland",
-    "Verenigde Staten",
-    "Nieuw-Zeeland"
-   ],
-   "a": 0,
-   "why": "Carson speelt in haar werk met verhalen uit de klassieke oudheid.",
-   "hint": "Op de vlag staat een esdoornblad.",
-   "date": "2026-10",
-   "source": {
-    "name": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/2026_Nobel_Prize_in_Literature"
    }
   },
   {
@@ -1454,48 +1221,6 @@
    }
   },
   {
-   "id": "2026-W51-n32",
-   "type": "actueel",
-   "cat": "Wereld",
-   "level": 2,
-   "q": "Wie won in oktober 2026 de presidentsverkiezingen in Brazilië?",
-   "opts": [
-    "Flávio Bolsonaro",
-    "Lula da Silva",
-    "Javier Milei",
-    "Gabriel Boric"
-   ],
-   "a": 1,
-   "why": "Lula won met ruim 51 procent van de stemmen. Het wordt zijn vierde termijn als president.",
-   "hint": "Hij was al president.",
-   "date": "2026-10-25",
-   "source": {
-    "name": "NPR",
-    "url": "https://www.npr.org/2026/10/25/nx-s1-6016299/brazil-lula-bolsonaro-election"
-   }
-  },
-  {
-   "id": "2026-W51-n33",
-   "type": "actueel",
-   "cat": "Wereld",
-   "level": 3,
-   "q": "Flávio Bolsonaro verloor in oktober 2026 de verkiezingen in Brazilië. Van wie is hij familie?",
-   "opts": [
-    "Van voetballer Pelé",
-    "Van de paus",
-    "Van een oud-president",
-    "Van zangeres Anitta"
-   ],
-   "a": 2,
-   "why": "Flávio is een zoon van Jair Bolsonaro, die van 2019 tot en met 2022 president was.",
-   "hint": "Zijn vader had vroeger de baan die hij zelf wilde.",
-   "date": "2026-10-25",
-   "source": {
-    "name": "NPR",
-    "url": "https://www.npr.org/2026/10/25/nx-s1-6016299/brazil-lula-bolsonaro-election"
-   }
-  },
-  {
    "id": "2026-W51-n34",
    "type": "actueel",
    "cat": "Wereld",
@@ -1535,48 +1260,6 @@
    "source": {
     "name": "ABC News",
     "url": "https://abcnews.com/GMA/Culture/grand-theft-auto-vi-breaks-1st-day-sales-record/story?id=138328412"
-   }
-  },
-  {
-   "id": "2026-W51-n36",
-   "type": "actueel",
-   "cat": "Muziek, film & games",
-   "level": 2,
-   "q": "Welke studio maakte GTA VI?",
-   "opts": [
-    "Ubisoft",
-    "Nintendo",
-    "Rockstar Games",
-    "Electronic Arts"
-   ],
-   "a": 2,
-   "why": "Deze studio maakt ook Red Dead Redemption en is onderdeel van Take-Two.",
-   "hint": "De naam past ook bij een beroemde muzikant.",
-   "date": "2026-11-19",
-   "source": {
-    "name": "Take-Two",
-    "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
-   }
-  },
-  {
-   "id": "2026-W51-n37",
-   "type": "actueel",
-   "cat": "Muziek, film & games",
-   "level": 3,
-   "q": "Welke game won op The Game Awards 2026 de prijs voor beste vormgeving?",
-   "opts": [
-    "Resident Evil Requiem",
-    "007 First Light",
-    "GTA VI",
-    "The Legend of Zelda: Ocarina of Time"
-   ],
-   "a": 3,
-   "why": "GTA VI won acht van zijn negen nominaties. Alleen deze prijs ging naar Zelda.",
-   "hint": "Het is een game van Nintendo.",
-   "date": "2026-12-10",
-   "source": {
-    "name": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
    }
   },
   {
@@ -1643,27 +1326,6 @@
    }
   },
   {
-   "id": "2026-W51-n41",
-   "type": "actueel",
-   "cat": "Kunst & cultuur",
-   "level": 3,
-   "q": "Merriam-Webster koos “agency” als woord van 2026. Wat wordt daarmee bedoeld?",
-   "opts": [
-    "Zelf kunnen kiezen en handelen",
-    "Een reis boeken",
-    "Geheim agent zijn",
-    "Altijd haast hebben"
-   ],
-   "a": 0,
-   "why": "“Agency” kan ook bureau betekenen. Hier gaat het om zelf de regie hebben, iets wat door slimme AI extra speelt.",
-   "hint": "Het gaat om de baas zijn over je eigen leven.",
-   "date": "2026-12",
-   "source": {
-    "name": "Yahoo News",
-    "url": "https://www.yahoo.com/news/us/article/merriam-websters-2026-word-of-the-year-is-agency-heres-why-092933997.html"
-   }
-  },
-  {
    "id": "2026-W51-n42",
    "type": "actueel",
    "cat": "Natuur & dieren",
@@ -1682,48 +1344,6 @@
    "source": {
     "name": "VRT NWS",
     "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/nieuwe-zoogdiersoort-gevonden-vs-na-80-jaar/"
-   }
-  },
-  {
-   "id": "2026-W51-n43",
-   "type": "actueel",
-   "cat": "Natuur & dieren",
-   "level": 2,
-   "q": "Hoe zwaar is de nieuwe spitsmuis uit Colorado ongeveer?",
-   "opts": [
-    "Ongeveer 100 gram",
-    "Ongeveer 500 gram",
-    "Ongeveer 1 kilo",
-    "Hooguit 3 gram"
-   ],
-   "a": 3,
-   "why": "Het diertje weegt 1,1 tot 3 gram en is 7 tot 9 centimeter lang.",
-   "hint": "Lichter dan een suikerklontje.",
-   "date": "2026-12-14",
-   "source": {
-    "name": "VRT NWS",
-    "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/nieuwe-zoogdiersoort-gevonden-vs-na-80-jaar/"
-   }
-  },
-  {
-   "id": "2026-W51-n44",
-   "type": "actueel",
-   "cat": "Sport",
-   "level": 3,
-   "q": "Andreas Almgren won in november 2026 de marathon van New York. Uit welk land komt hij?",
-   "opts": [
-    "Zweden",
-    "Kenia",
-    "Ethiopië",
-    "Noorwegen"
-   ],
-   "a": 0,
-   "why": "Het was zijn eerste marathon ooit. Hij liep 2 uur, 6 minuten en 1 seconde.",
-   "hint": "IKEA komt er ook vandaan.",
-   "date": "2026-11-01",
-   "source": {
-    "name": "NBC Sports",
-    "url": "https://www.nbcsports.com/olympics/news/new-york-city-marathon-2026-andreas-almgren-sheila-chepkirui"
    }
   },
   {
@@ -1790,27 +1410,6 @@
    }
   },
   {
-   "id": "2026-W51-n48",
-   "type": "actueel",
-   "cat": "Sport",
-   "level": 1,
-   "q": "Remco Evenepoel werd weer Sportman van het Jaar in België. Welke sport doet hij?",
-   "opts": [
-    "Voetbal",
-    "Wielrennen",
-    "Tennis",
-    "Schaatsen"
-   ],
-   "a": 1,
-   "why": "Het was zijn zesde trofee. Daarmee evenaarde hij de legendarische Eddy Merckx.",
-   "hint": "Je hebt er een helm en twee wielen voor nodig.",
-   "date": "2026-12-16",
-   "source": {
-    "name": "Sporza",
-    "url": "https://sporza.be/nl/2026/12/16/liveblog-sportgala-vanavond-kennen-we-de-sportman-en-de-sportvrouw-van-het-jaar~1797415386978/"
-   }
-  },
-  {
    "id": "2026-W51-n49",
    "type": "actueel",
    "cat": "Wereld",
@@ -1850,6 +1449,438 @@
    "source": {
     "name": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/List_of_2026_box_office_number-one_films_in_the_United_States"
+   }
+  },
+  {
+   "id": "2026-W51-n51",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 1,
+   "vorm": "Bizar maar waar",
+   "q": "In oktober 2026 wandelde een alligator een winkel in de Amerikaanse staat North Carolina binnen. Wat verkochten ze daar?",
+   "a": 2,
+   "opts": [
+    "Schoenen",
+    "Telefoons",
+    "Bagels",
+    "Huisdieren"
+   ],
+   "why": "Hij kwam door de achterdeur en ging netjes bij de toonbank liggen wachten. Daarna is hij naar een natuurgebied gebracht.",
+   "hint": "Het is een rond broodje met een gat.",
+   "date": "2026-10-29",
+   "source": {
+    "name": "Shepherd Express",
+    "url": "https://shepherdexpress.com/puzzles/news-of-the-weird/news-of-the-weird-week-of-november-12-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n52",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "In Amerika kon een havik in oktober 2026 niet meer opstijgen. Wat was er aan de hand?",
+   "a": 3,
+   "opts": [
+    "Hij had hoogtevrees",
+    "Hij was verliefd",
+    "Hij zat vol verf",
+    "Hij was te dik"
+   ],
+   "why": "Hij had zich volgegeten met de kippen van de buren. De dierenarts noemde het een lopend buffet.",
+   "hint": "Hij had te veel kip op.",
+   "date": "2026-10-30",
+   "source": {
+    "name": "Shepherd Express",
+    "url": "https://shepherdexpress.com/puzzles/news-of-the-weird/news-of-the-weird-week-of-november-12-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n53",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Wat werd in het najaar van 2026 met een schep gestolen uit een Engels natuurgebied?",
+   "a": 0,
+   "opts": [
+    "Een mierennest",
+    "Een grafsteen",
+    "Een boom van 400 jaar",
+    "Een vossenhol"
+   ],
+   "why": "Het ging om duizenden exemplaren van de zeldzaamste mier van Engeland. Misschien zit er een verzamelaar achter.",
+   "hint": "De bewoners zijn heel klein en met duizenden.",
+   "date": "2026-11-02",
+   "source": {
+    "name": "Shepherd Express",
+    "url": "https://shepherdexpress.com/puzzles/news-of-the-weird/news-of-the-weird-week-of-november-12-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n54",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Op een vliegveld in Peru werden in november 2026 ruim 3.000 vogelspinnen gevonden. Waar zaten ze in?",
+   "a": 1,
+   "opts": [
+    "Pindakaaspotten",
+    "Sokken",
+    "Knuffelberen",
+    "Schoendozen"
+   ],
+   "why": "Ze zaten verstopt in de koffers van smokkelaars. Drie reizigers werden aangehouden.",
+   "hint": "Je trekt ze elke dag aan.",
+   "date": "2026-11",
+   "source": {
+    "name": "Black America Web",
+    "url": "https://blackamericaweb.com/2026/12/01/wildest-news-stories-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n55",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Een beer stal in oktober 2026 honing uit een bibliotheek in Californië. Welke figuur vierde toen zijn 100e verjaardag?",
+   "a": 2,
+   "opts": [
+    "Paddington",
+    "Baloe",
+    "Winnie de Poeh",
+    "Yogi Bear"
+   ],
+   "why": "Het boek met de eerste verhalen over Poeh kwam uit in oktober 1926. Ook hij is dol op honing.",
+   "hint": "Zijn beste vriend is Knorretje.",
+   "date": "2026-10",
+   "source": {
+    "name": "Black America Web",
+    "url": "https://blackamericaweb.com/2026/12/01/wildest-news-stories-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n56",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "In Amerika reden twee mannen in oktober 2026 door de straat op twee elektrische steps met iets erop. Wat?",
+   "a": 3,
+   "opts": [
+    "Een bed",
+    "Een bad",
+    "Een piano",
+    "Een bank"
+   ],
+   "why": "De politie van Charlotte vond het creatief, maar vroeg wel of mensen dit niet na wilden doen.",
+   "hint": "Je ploft erop om een serie te kijken.",
+   "date": "2026-10",
+   "source": {
+    "name": "Black America Web",
+    "url": "https://blackamericaweb.com/2026/12/01/wildest-news-stories-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n57",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "In Detroit stapten in november 2026 twee bijzondere passagiers in de stadsbus. Welke?",
+   "a": 0,
+   "opts": [
+    "Paarden",
+    "Pinguïns",
+    "Robots",
+    "Koeien"
+   ],
+   "why": "Ze hoorden bij een groep die laat zien dat er ook zwarte cowboys zijn en altijd zijn geweest.",
+   "hint": "Je kunt er normaal zelf op rijden.",
+   "date": "2026-11",
+   "source": {
+    "name": "Black America Web",
+    "url": "https://blackamericaweb.com/2026/12/01/wildest-news-stories-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n58",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Ruim 250 mensen probeerden in november 2026 een enorm kunstwerk in Chicago te verschuiven. Hoe heet het in het kort?",
+   "a": 1,
+   "opts": [
+    "De Banaan",
+    "De Boon",
+    "De Eend",
+    "Het Ei"
+   ],
+   "why": "Het is een spiegelende sculptuur van honderd ton waar toeristen selfies maken. Ze wilden hem achttien centimeter opschuiven.",
+   "hint": "Het is ook iets wat je in chili doet.",
+   "date": "2026-11",
+   "source": {
+    "name": "Black America Web",
+    "url": "https://blackamericaweb.com/2026/12/01/wildest-news-stories-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n59",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Wat was het voorwerp van zilver dat in december 2026 in Londen voor ruim 12 miljoen pond werd verkocht?",
+   "a": 2,
+   "opts": [
+    "Een zwaard",
+    "Een kroon",
+    "Een soepterrine",
+    "Een spiegel"
+   ],
+   "why": "Nooit eerder was iets van zilver zo duur op een veiling. Op de deksel zitten onder meer een eend, een krab en een artisjok.",
+   "hint": "Je zet het op tafel bij het voorgerecht.",
+   "date": "2026-12-01",
+   "source": {
+    "name": "CP24",
+    "url": "https://www.cp24.com/news/world/2026/12/02/a-silver-soup-dish-smashes-records-and-sells-for-almost-us16-million-at-auction/"
+   }
+  },
+  {
+   "id": "2026-W51-n60",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "q": "Een schilderij van Van Gogh werd in november 2026 voor 190 miljoen dollar verkocht. Wat staat erop?",
+   "a": 3,
+   "opts": [
+    "Een vaas met zonnebloemen",
+    "Zijn slaapkamer",
+    "Een boot op zee",
+    "Bloeiende kastanjebomen"
+   ],
+   "why": "Dat was de duurste kunstverkoop van 2026 op een veiling. Hij schilderde het in mei 1890, een paar weken voor zijn dood.",
+   "hint": "Het heeft met de lente te maken, maar zonnebloemen zijn het niet.",
+   "date": "2026-11-18",
+   "source": {
+    "name": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+   }
+  },
+  {
+   "id": "2026-W51-n61",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "Van welk Star Wars-personage werd in november 2026 het lichtzwaard verkocht voor bijna 5 miljoen dollar?",
+   "a": 0,
+   "opts": [
+    "Darth Vader",
+    "Yoda",
+    "Luke Skywalker",
+    "Obi-Wan Kenobi"
+   ],
+   "why": "Daarmee versloeg hij het lichtzwaard van Luke Skywalker, dat in juli nog het record had.",
+   "hint": "Hij ademt nogal hard.",
+   "date": "2026-11",
+   "source": {
+    "name": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+   }
+  },
+  {
+   "id": "2026-W51-n62",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "q": "Een jurk van prinses Diana werd in december 2026 het duurste kledingstuk op een veiling ooit. Wiens jurk had het record?",
+   "a": 1,
+   "opts": [
+    "Audrey Hepburn",
+    "Marilyn Monroe",
+    "Madonna",
+    "Coco Chanel"
+   ],
+   "why": "Diana’s zwarte “wraakjurk” bracht 7,2 miljoen dollar op. Ze droeg hem op de avond dat haar man toegaf dat hij was vreemdgegaan.",
+   "hint": "Ze zong in die jurk voor een jarige president.",
+   "date": "2026-12",
+   "source": {
+    "name": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/"
+   }
+  },
+  {
+   "id": "2026-W51-n63",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Een Canadees meldde in november 2026 bij de politie dat zijn telefoon kwijt was. Waarom mocht hij niet meer naar huis rijden?",
+   "a": 2,
+   "opts": [
+    "Hij was de auto ook kwijt",
+    "Hij was pas 14",
+    "Hij had te veel gedronken",
+    "De telefoon lag in zijn hand"
+   ],
+   "why": "Hij reed over de stoep het parkeerterrein van de politie op. Hij raakte zijn auto en voor 90 dagen zijn rijbewijs kwijt.",
+   "hint": "Hij kwam net uit een bar.",
+   "date": "2026-11-01",
+   "source": {
+    "name": "Shepherd Express",
+    "url": "https://shepherdexpress.com/puzzles/news-of-the-weird/news-of-the-weird-week-of-november-12-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n64",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Waar lag een schilderij van Georgia O’Keeffe van 3 miljoen dollar, dat in het najaar van 2026 opdook?",
+   "a": 3,
+   "opts": [
+    "In een vuilcontainer",
+    "Achter een koelkast",
+    "In een kringloopwinkel",
+    "In een kast onder bontjassen"
+   ],
+   "why": "De eigenaar kreeg het in 1963 voor haar diploma. Ze borg het op na een opmerking van een bemoeial.",
+   "hint": "Het was er donker en zacht.",
+   "date": "2026-11-05",
+   "source": {
+    "name": "Shepherd Express",
+    "url": "https://shepherdexpress.com/puzzles/news-of-the-weird/news-of-the-weird-week-of-november-12-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n65",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 2,
+   "vorm": "Waar of niet waar?",
+   "q": "Een man van 98 vestigde in november 2026 een record door 25 keer achter elkaar op te drukken.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Bill Kober uit Engeland vond het naar eigen zeggen makkelijk. Als hij 99 is, wil hij misschien nog een poging doen.",
+   "date": "2026-11-25",
+   "source": {
+    "name": "ITV News",
+    "url": "https://www.itv.com/news/2026-12-14/british-man-98-sets-press-ups-world-record-and-says-it-was-easy"
+   }
+  },
+  {
+   "id": "2026-W51-n66",
+   "type": "actueel",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "Waar zijn archeologen in Pompeï blij mee, zo bleek in december 2026?",
+   "a": 0,
+   "opts": [
+    "220 liter inhoud van een oude wc-put",
+    "Een bord met resten pizza",
+    "Een Romeins dagboek",
+    "Een fles parfum die nog ruikt"
+   ],
+   "why": "Zo kunnen ze zien wat Romeinen bijna 2.000 jaar geleden aten. Er lagen ook zeven bijna hele parfumflesjes in.",
+   "hint": "Het is een beetje een vies klusje.",
+   "date": "2026-12-17",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+   }
+  },
+  {
+   "id": "2026-W51-n67",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "q": "In een grot in de Italiaanse Alpen zijn honderden botten gevonden, meldden onderzoekers in december 2026. Van welk dier?",
+   "a": 1,
+   "opts": [
+    "De mammoet",
+    "De holenbeer",
+    "De sabeltandtijger",
+    "De reuzenhyena"
+   ],
+   "why": "De dieren leefden er tijdens de laatste ijstijd. De grot ligt op 2.850 meter hoogte en wordt nu bewaakt met camera’s.",
+   "hint": "Zijn naam zegt al waar hij graag zat.",
+   "date": "2026-12-17",
+   "source": {
+    "name": "Live Science",
+    "url": "https://livescience.com/animals/ancient-cave-bear-graveyard-uncovered-in-the-alps-could-reveal-lost-ice-age-ecosystem"
+   }
+  },
+  {
+   "id": "2026-W51-n68",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "vorm": "Taalraadsel",
+   "q": "“Erg of mnu?” was een van de grote TikTok-grappen van 2026. Waar staat mnu voor?",
+   "a": 2,
+   "opts": [
+    "Meer nieuws vandaag",
+    "Met natte uien",
+    "Maakt niet uit",
+    "Mag niet, ukkie"
+   ],
+   "why": "Het begon bij het account MeidenLife, met absurde filmpjes van paarden en pony’s.",
+   "hint": "Je zegt het als iets je niks kan schelen.",
+   "date": "2026-12-17",
+   "source": {
+    "name": "Emerce",
+    "url": "https://www.emerce.nl/wire/2016-tot-erg-mnu-dit-was-jaar-tiktok"
+   }
+  },
+  {
+   "id": "2026-W51-n69",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Een Amerikaanse schilder brak in november 2026 een wereldrecord. Hoe snel schilderde hij het Vrijheidsbeeld?",
+   "a": 3,
+   "opts": [
+    "In 4,3 seconden",
+    "In 43 minuten",
+    "In ruim 4 uur",
+    "In 43,5 seconden"
+   ],
+   "why": "Op dezelfde dag, Guinness World Records Day, maakte een jongen van 14 in China een achterwaartse salto van 3,13 meter hoog op zijn fiets.",
+   "hint": "Sneller dan een TikTok van een minuut.",
+   "date": "2026-11",
+   "source": {
+    "name": "Press Release Network",
+    "url": "https://pressreleasenetwork.com/site/2026/11/20/records-broken-across-the-globe-for-guinness-world-records-day-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n70",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "q": "Een cruise van drie jaar stopte in oktober 2026 halverwege, in Cambodja. Wat gaf het bedrijf als reden?",
+   "a": 0,
+   "opts": [
+    "De brandstof werd te duur",
+    "De kapitein nam ontslag",
+    "Het schip was te vol",
+    "De passagiers verveelden zich"
+   ],
+   "why": "De brandstof ging van 1.800 naar soms 8.000 dollar per maand, volgens het bedrijf. Passagiers kregen zeven uur om hun spullen te pakken.",
+   "hint": "Het had met geld te maken.",
+   "date": "2026-10-27",
+   "source": {
+    "name": "Shepherd Express",
+    "url": "https://shepherdexpress.com/puzzles/news-of-the-weird/news-of-the-weird-week-of-november-12-2026/"
    }
   }
  ]

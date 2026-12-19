@@ -81,7 +81,8 @@ function refreshHome() {
     btn.textContent = done === total ? 'Speel opnieuw' : `Speel ronde ${done + 1}`;
   }
   btn.disabled = !pack;
-  $('#weekNews').classList.toggle('hidden', !moreComing());
+  $('#weekNews').textContent = `✨ ${allQuestions().length} vragen${moreComing() ? ' · elke maandag +100' : ''}`;
+  $('#weekNews').classList.toggle('hidden', !pack);
   $('#weeksWrap').classList.toggle('hidden', packs.length < 2);
   $('#weeks').replaceChildren(...packs.map(p => {
     const b = el('button', 'chip', weekLabel(p) + (roundsDone(p) === roundCount(p) ? ' ✓' : ''));
@@ -89,8 +90,9 @@ function refreshHome() {
     b.onclick = () => { chosen = p === packs[0] ? '' : p.week; refreshHome(); };
     return b;
   }));
-  $('#reviewStart').classList.toggle('hidden', !state.review.length);
-  $('#reviewCount').textContent = `${state.review.length} ${state.review.length === 1 ? 'vraag' : 'vragen'} die je eerder miste`;
+  const known = new Set(allQuestions().map(q => q.id)), missed = state.review.filter(id => known.has(id)).length;
+  $('#reviewStart').classList.toggle('hidden', !missed);
+  $('#reviewCount').textContent = `${missed} ${missed === 1 ? 'vraag' : 'vragen'} die je eerder miste`;
 }
 function refreshStats() {
   $('#statPlayed').textContent = state.played;
@@ -190,7 +192,8 @@ function drawQuestion() {
     + (seen.has(q.id) ? (week ? 20 : 3) : 0)
     + (week && (q.type || 'algemeen') !== wanted ? 50 : 0)
     + (week && !q.type ? .5 : 0)                      // liever een vraag uit de week zelf
-    + (last && last.cat === q.cat ? .3 : 0);
+    + (last && last.cat === q.cat ? .3 : 0)
+    + (last?.vorm && last.vorm === q.vorm ? .4 : 0);   // niet twee keer dezelfde soort vraag achter elkaar
   const options = shuffle(game.pool.filter(q => !used.has(q.id))).map(q => [cost(q), q]);
   game.deck.push(options.reduce((a, b) => b[0] < a[0] ? b : a)[1]);
 }
@@ -214,16 +217,18 @@ function renderQuestion() {
   $('#scoreLabel').textContent = `${p.score} ${p.score === 1 ? 'punt' : 'punten'}`;
   $('#progressBar').style.width = `${game.pos / game.total * 100}%`;
   $('#questionIcon').textContent = CATS[q.cat][0];
-  $('#questionCat').textContent = q.cat;
+  $('#questionCat').textContent = q.vorm || q.cat;
   $('#questionType').classList.toggle('hidden', q.type !== 'actueel');
   $('#questionPoints').textContent = `${POINTS[q.level]} punten`;
   $('#questionText').textContent = q.q;
-  $('#answerList').replaceChildren(...shuffle(q.opts.map((text, i) => ({ text, ok: i === q.a }))).map(o => {
+  const two = q.opts.length === 2, opts = q.opts.map((text, i) => ({ text, ok: i === q.a }));   // twee: waar of niet waar
+  $('#answerList').replaceChildren(...(two ? opts : shuffle(opts)).map(o => {
     const b = el('button', 'answer'); b.append(el('span', '', o.text), el('span', 'mark'));
     b.dataset.ok = o.ok ? '1' : ''; b.onclick = () => choose(b); return b;
   }));
   $('#hintText').classList.add('hidden');
-  $('#helpRow').classList.remove('hidden');
+  $('#helpRow').classList.toggle('hidden', two && !q.hint);
+  $('#fiftyBtn').classList.toggle('hidden', two);
   $('#hintBtn').classList.toggle('hidden', !q.hint); $('#hintBtn').disabled = false;
   $('#fiftyBtn').disabled = !p.fifty; $('#fiftyBtn').textContent = p.fifty ? '✂️ 50/50' : '50/50 is op';
   $('#explanation').classList.add('hidden');
@@ -234,7 +239,7 @@ function useHint() {
   $('#hintText').textContent = game.deck[game.pos].hint; $('#hintText').classList.remove('hidden');
 }
 function useFifty() {
-  const p = current(); if (game.answered || !p.fifty) return;
+  const p = current(); if (game.answered || !p.fifty || $$('.answer').length < 4) return;
   p.fifty = false; game.helped = true;
   shuffle($$('.answer').filter(b => !b.dataset.ok)).slice(0, 2).forEach(b => { b.disabled = true; b.classList.add('gone'); });
   $('#fiftyBtn').disabled = true; $('#fiftyBtn').textContent = '50/50 is op';
@@ -261,7 +266,7 @@ function choose(btn) {
     if (Math.round(p.level) > before && game.pos + game.players.length < game.total) $('#feedback').textContent += ' · Nu wat pittiger 🌶️';
     if (!isGroup()) state.skill = p.level;
   }
-  if (isGroup()) { state.groupSeen = [...state.groupSeen, q.id].slice(-600); save(); }
+  if (isGroup()) { state.groupSeen = [...state.groupSeen, q.id].slice(-2000); save(); }
   $('#scoreLabel').textContent = `${p.score} ${p.score === 1 ? 'punt' : 'punten'}`;
   $('#helpRow').classList.add('hidden');
   $('#hintText').classList.add('hidden');

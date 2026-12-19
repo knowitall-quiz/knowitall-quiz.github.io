@@ -5,7 +5,9 @@ import vm from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const read = p => fs.readFileSync(new URL(p, root), 'utf8');
-const CATS = ['Wereld', 'Wetenschap', 'Geschiedenis', 'Kunst & cultuur', 'Geld & maatschappij', 'Natuur & dieren', 'Mens & gedrag', 'Sport', 'Muziek, film & games'];
+const CATS = ['Wereld', 'Wetenschap', 'Geschiedenis', 'Kunst & cultuur', 'Geld & maatschappij', 'Natuur & dieren', 'Mens & gedrag', 'Sport', 'Muziek, film & games', 'Actualiteit & trends'];
+const TF = 'Waar of niet waar?';
+const VORMEN = [TF, 'Emoji-raadsel', 'Gok het maar', 'Bizar maar waar', 'Welke hoort er niet bij?', 'Wie of wat ben ik?', 'Taalraadsel', 'Welke is verzonnen?'];
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim();
 const errors = [];
 const { weeks } = JSON.parse(read('weeks/index.json'));
@@ -21,11 +23,36 @@ if (only && !weeks.includes(only)) errors.push(`${only} staat niet in weeks/inde
 if (new Set(weeks).size !== weeks.length) errors.push('weeks/index.json bevat dubbele weken');
 if ([...weeks].sort().reverse().join() !== weeks.join()) errors.push('weeks/index.json: nieuwste week moet bovenaan staan');
 
+const key = q => q.vorm === 'Emoji-raadsel' ? q.q : /hoort er/.test(q.vorm || '') ? norm(q.q + q.opts.join()) : norm(q.q || '');
+function checkForm(q, bad) {
+  if (!CATS.includes(q.cat)) bad(`onbekende categorie ${q.cat}`);
+  if (![1, 2, 3, 4].includes(q.level)) bad('niveau moet 1, 2, 3 of 4 zijn');
+  if (q.vorm !== undefined && !VORMEN.includes(q.vorm)) bad(`onbekende vorm ${q.vorm}`);
+  for (const k of ['q', 'why']) if (typeof q[k] !== 'string' || q[k].trim().length < 5) bad(`${k} ontbreekt`);
+  if ((q.q || '').length > 150) bad('vraag is langer dan 150 tekens');
+  if ((q.why || '').length > 260) bad('uitleg is langer dan 260 tekens');
+  if (q.vorm === TF) {
+    if (JSON.stringify(q.opts) !== '["Waar","Niet waar"]' || ![0, 1].includes(q.a)) bad('opts moet ["Waar","Niet waar"] zijn en a 0 of 1');
+  } else if (!Array.isArray(q.opts) || q.opts.length !== 4 || new Set(q.opts.map(o => norm(o) || o)).size !== 4) bad('4 verschillende antwoorden nodig');
+  else if (!Number.isInteger(q.a) || !q.opts[q.a]) bad('a moet 0 t/m 3 zijn');
+  else {
+    const answer = norm(q.opts[q.a]);
+    if (answer.length > 3 && norm(q.hint || '').includes(answer)) bad('hint verklapt het antwoord');
+  }
+}
+
 // Elke vraag mag maar één keer voorkomen, ook in eerdere weken en de startset.
 const seen = new Map(), ids = new Set();
 const box = { window: {} };
 vm.runInNewContext(read('questions.js'), box);
-for (const q of box.window.QUESTIONS) seen.set(norm(q.q), 'questions.js');
+for (const q of box.window.QUESTIONS) {
+  const bad = m => { if (!only) errors.push(`questions.js ${q.id}: ${m}`); };
+  // Raadsels als "Welke film is dit?" verschillen alleen in emoji of antwoorden.
+  if (seen.has(key(q))) bad('vraag is dubbel');
+  seen.set(key(q), 'questions.js');
+  if (ids.has(q.id)) bad('id is dubbel'); ids.add(q.id);
+  checkForm(q, bad);
+}
 
 for (const week of [...weeks].reverse()) {
   const err = m => { if (!only || only === week) errors.push(`${week}: ${m}`); };
@@ -44,26 +71,21 @@ for (const week of [...weeks].reverse()) {
   if (count(q => q.level === 1) < 10 || count(q => q.level === 1) > 25) err('tussen 10 en 25 vragen van niveau 1 nodig');
   if (count(q => q.level >= 3) < 40) err('minstens 40 vragen van niveau 3 en 4 nodig');
   if (count(q => q.level === 4) < 10) err('minstens 10 vragen van niveau 4 nodig');
+  if (count(q => q.vorm) < 45) err('minstens 45 vragen met een vorm nodig, anders wordt het saai');
+  for (const v of VORMEN) if (count(q => q.vorm === v) > 25) err(`te veel keer "${v}"`);
+  if (new Set(qs.map(q => q.vorm).filter(Boolean)).size < 5) err('minstens 5 verschillende vormen nodig');
+  const tf = count(q => q.vorm === TF), yes = count(q => q.vorm === TF && q.a === 0);
+  if (tf > 5 && (yes < tf * .3 || yes > tf * .7)) err('bij waar of niet waar moet het antwoord ongeveer even vaak waar als niet waar zijn');
   for (let i = 0; i < 4; i++) if (count(q => q.a === i) > 40) err(`antwoord ${'ABCD'[i]} is te vaak het goede`);
 
   for (const q of qs) {
     const bad = m => err(`${q.id}: ${m}`);
     if (!q.id?.startsWith(week + '-') || ids.has(q.id)) bad('id ontbreekt, is dubbel of hoort bij een andere week');
     ids.add(q.id);
-    if (!CATS.includes(q.cat)) bad(`onbekende categorie ${q.cat}`);
-    if (![1, 2, 3, 4].includes(q.level)) bad('niveau moet 1, 2, 3 of 4 zijn');
-    for (const k of ['q', 'why', 'hint']) if (typeof q[k] !== 'string' || q[k].trim().length < 5) bad(`${k} ontbreekt`);
-    if ((q.q || '').length > 150) bad('vraag is langer dan 150 tekens');
-    if ((q.why || '').length > 260) bad('uitleg is langer dan 260 tekens');
-    if (!Array.isArray(q.opts) || q.opts.length !== 4 || new Set(q.opts.map(norm)).size !== 4) bad('4 verschillende antwoorden nodig');
-    else if (!Number.isInteger(q.a) || !q.opts[q.a]) bad('a moet 0 t/m 3 zijn');
-    else {
-      const answer = norm(q.opts[q.a]);
-      if (answer.length > 3 && norm(q.hint || '').includes(answer)) bad('hint verklapt het antwoord');
-    }
-    const key = norm(q.q || '');
-    if (seen.has(key)) bad(`vraag bestaat al (${seen.get(key)})`);
-    seen.set(key, q.id);
+    checkForm(q, bad);
+    if (q.vorm !== TF && !q.hint) bad('hint ontbreekt');
+    if (seen.has(key(q))) bad(`vraag bestaat al (${seen.get(key(q))})`);
+    seen.set(key(q), q.id);
     if (q.type === 'actueel') {
       const m = /^(\d{4})-(\d{2})(-\d{2})?$/.exec(q.date || '');
       if (!m) bad('date moet JJJJ-MM-DD of JJJJ-MM zijn');

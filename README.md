@@ -1,6 +1,6 @@
 # KNOW IT ALL
 
-Quiz-app met elke week 100 nieuwe vragen: 50 algemeen en 50 over de laatste drie maanden. Werkt op mobiel en desktop, en na het eerste bezoek ook zonder internet.
+Quiz-app met 500 vragen om mee te beginnen en elke week 100 nieuwe: 50 algemeen en 50 over de laatste drie maanden. Met gewone vragen, waar-of-niet-waar, emoji-raadsels, gokvragen en bizarre weetjes. Werkt op mobiel en desktop, en na het eerste bezoek ook zonder internet.
 
 ## Spelen
 
