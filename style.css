@@ -60,6 +60,7 @@ h2 { font-size: 22px; line-height: 1.15; letter-spacing: -.02em; font-weight: 80
 
 /* spel kiezen */
 #home { position: relative; }
+.made-by { margin: 26px 0 8px; text-align: center; font-weight: 700; }
 .tree { position: absolute; top: 44px; right: 4px; font-size: clamp(72px, 24vw, 112px); line-height: 1; pointer-events: none; }
 #setup h1 { font-size: clamp(38px, 11vw, 54px); margin-top: 8px; }
 .chips { display: flex; flex-wrap: wrap; gap: 9px; }
