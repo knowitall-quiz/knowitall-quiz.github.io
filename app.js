@@ -58,6 +58,8 @@ async function loadPacks() {
   } catch { /* geen verbinding: houd wat er al is */ }
   refreshHome();
 }
+const LAST_PACK = new Date(2027, 0, 18);   // op deze maandag komt de laatste set nieuwe vragen
+const moreComing = () => new Date() < LAST_PACK;
 const activePack = () => packs.find(p => p.week === chosen) || packs[0];
 const weekLabel = pack => `Week ${Number(pack.week.slice(-2))}`;
 const roundsDone = pack => Math.min(state.rounds[pack.week] || 0, weekRounds(pack).length);
@@ -79,12 +81,13 @@ function refreshHome() {
     const total = weekRounds(pack).length, done = roundsDone(pack);
     $('#weekPill').textContent = weekLabel(pack);
     $('#weekTitle').textContent = done === total ? 'Uitgespeeld!' : 'De weekquiz';
-    $('#weekText').textContent = done === total ? 'Alles gehad! Kies een andere week of een onderwerp.' : done ? `Nog ${total - done} ${total - done === 1 ? 'ronde' : 'rondes'} te gaan.` : `${pack.questions.length} vragen, in ${total} korte rondes.`;
+    $('#weekText').textContent = done === total ? pack === packs[0] && moreComing() ? 'Alles gehad! Maandag staan er nieuwe vragen klaar.' : 'Alles gehad! Kies een andere week of een onderwerp.' : done ? `Nog ${total - done} ${total - done === 1 ? 'ronde' : 'rondes'} te gaan.` : `${pack.questions.length} vragen, in ${total} korte rondes.`;
     $('#weekDots').replaceChildren(...Array.from({ length: total }, (_, i) => el('i', i < done ? 'done' : i === done ? 'now' : '')));
     $('#weekDots').setAttribute('aria-label', `${done} van ${total} rondes gespeeld`);
     btn.textContent = done === total ? 'Speel opnieuw' : `Speel ronde ${done + 1}`;
   }
   btn.disabled = !pack;
+  $('#weekNews').classList.toggle('hidden', !moreComing());
   $('#weeksWrap').classList.toggle('hidden', packs.length < 2);
   $('#weeks').replaceChildren(...packs.map(p => {
     const b = el('button', 'chip', weekLabel(p) + (roundsDone(p) === weekRounds(p).length ? ' ✓' : ''));
