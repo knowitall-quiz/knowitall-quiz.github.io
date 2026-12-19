@@ -72,6 +72,7 @@ const roundCount = pack => Math.ceil(pack.questions.length / PER_ROUND);
 const percent = (c, p) => p ? Math.round(c / p * 100) + '%' : '—';
 function refreshHome() {
   const pack = activePack(), btn = $('#weekStart');
+  $('#tree').classList.toggle('hidden', new Date() >= new Date(2027, 0, 7));   // kerstboom tot en met Driekoningen
   if (pack) {
     const total = roundCount(pack), done = roundsDone(pack);
     $('#weekPill').textContent = weekLabel(pack);
