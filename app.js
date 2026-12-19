@@ -1,8 +1,13 @@
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const KEY = 'kia-v2';
 const PER_ROUND = 10;
-const cats = ['Wereld', 'Wetenschap', 'Geschiedenis', 'Kunst & cultuur', 'Geld & maatschappij', 'Natuur & dieren', 'Mens & gedrag', 'Sport', 'Muziek, film & games', 'Actualiteit & trends'];
-const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], names: '' });
+const CATS = {
+  'Wereld': ['🌍', '#7cc8ff'], 'Wetenschap': ['🚀', '#8ce0c4'], 'Geschiedenis': ['🏛️', '#f9bb78'], 'Kunst & cultuur': ['🎨', '#ff9ec4'],
+  'Geld & maatschappij': ['💸', '#c3e66e'], 'Natuur & dieren': ['🦊', '#86dd8a'], 'Mens & gedrag': ['🧠', '#c9b3ff'],
+  'Sport': ['⚽', '#ffa285'], 'Muziek, film & games': ['🎧', '#ffd23f'], 'Actualiteit & trends': ['📱', '#9fe3f2'],
+};
+const cats = Object.keys(CATS);
+const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [] });
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
 let state = load();
@@ -18,12 +23,25 @@ function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.ad
 function shuffle(a) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 const byLevel = (a, b) => a.level - b.level;
 
-function show(id) {
+function show(id, color) {
   $$('.screen').forEach(x => x.classList.toggle('active', x.id === id));
-  $('.bottom-nav').style.display = id === 'game' || id === 'setup' ? 'none' : 'flex';
+  document.body.dataset.screen = id;
+  document.body.style.removeProperty('--bg');
+  if (color) document.body.style.setProperty('--bg', color);
+  $('meta[name=theme-color]').content = getComputedStyle(document.body).getPropertyValue('--bg').trim();
   $('#navHome').classList.toggle('active', id === 'home');
   $('#navStats').classList.toggle('active', id === 'stats');
   window.scrollTo(0, 0);
+}
+function confetti(n) {
+  const box = $('#confetti');
+  for (let i = 0; i < n; i++) {
+    const c = el('i');
+    c.style.cssText = `left:${Math.random() * 100}%;background:${pick(['#ff5c9a', '#ffffff', '#23123d', '#ffd23f', '#4fb2ff', '#4fd06a'])};--x:${Math.random() * 120 - 60}px;--r:${Math.random() * 1000 - 500}deg;animation-duration:${1.2 + Math.random() * 1.3}s;animation-delay:${Math.random() * .25}s`;
+    c.onanimationend = () => c.remove();
+    box.append(c);
+  }
+  setTimeout(() => box.replaceChildren(), 3500);
 }
 function goHome() { refreshHome(); show('home'); }
 function goStats() { refreshStats(); show('stats'); }
@@ -50,22 +68,19 @@ function weekRounds(pack) {
 /* ---------- home en statistieken ---------- */
 const percent = (c, p) => p ? Math.round(c / p * 100) + '%' : '—';
 function refreshHome() {
-  $('#homePlayed').textContent = state.played;
-  $('#homeAccuracy').textContent = percent(state.correct, state.played);
-  $('#homeBest').textContent = state.best;
   const pack = packs[0], btn = $('#weekStart');
   if (pack) {
     const total = weekRounds(pack).length, done = Math.min(state.rounds[pack.week] || 0, total);
-    $('#weekPill').textContent = `WEEK ${Number(pack.week.slice(-2))}`;
-    $('#weekNumber').textContent = pack.questions.length;
-    $('#weekTitle').textContent = done === total ? 'Week uitgespeeld!' : done ? `${done} van ${total} rondes gespeeld` : 'Tien korte rondes';
-    $('#weekText').textContent = done === total ? 'Volgende week staan er weer nieuwe vragen klaar.' : 'Half algemeen, half over de laatste drie maanden.';
-    $('#weekBar').style.width = `${done / total * 100}%`;
-    btn.firstChild.textContent = done === total ? 'Speel de week opnieuw ' : `Speel ronde ${done + 1} `;
+    $('#weekPill').textContent = `Week ${Number(pack.week.slice(-2))}`;
+    $('#weekTitle').textContent = done === total ? 'Uitgespeeld!' : 'De weekquiz';
+    $('#weekText').textContent = done === total ? 'Alles gehad. Maandag staan er nieuwe vragen klaar.' : done ? `Nog ${total - done} ${total - done === 1 ? 'ronde' : 'rondes'} te gaan.` : `${pack.questions.length} nieuwe vragen, in ${total} korte rondes.`;
+    $('#weekDots').replaceChildren(...Array.from({ length: total }, (_, i) => el('i', i < done ? 'done' : i === done ? 'now' : '')));
+    $('#weekDots').setAttribute('aria-label', `${done} van ${total} rondes gespeeld`);
+    btn.textContent = done === total ? 'Speel opnieuw' : `Speel ronde ${done + 1}`;
   }
   btn.disabled = !pack;
-  $('#reviewCard').classList.toggle('hidden', !state.review.length);
-  $('#reviewCount').textContent = `${state.review.length} ${state.review.length === 1 ? 'vraag' : 'vragen'} om nog eens te proberen`;
+  $('#reviewStart').classList.toggle('hidden', !state.review.length);
+  $('#reviewCount').textContent = `${state.review.length} ${state.review.length === 1 ? 'vraag' : 'vragen'} die je eerder miste`;
 }
 function refreshStats() {
   $('#statPlayed').textContent = state.played;
@@ -75,29 +90,51 @@ function refreshStats() {
     const x = state.byCat[c] || { played: 0, correct: 0 }, row = el('div', 'cat-stat'), bar = el('div', 'bar'), fill = el('span');
     fill.style.width = x.played ? percent(x.correct, x.played) : '0';
     bar.append(fill);
-    row.append(el('b', '', c), el('span', '', x.played ? `${percent(x.correct, x.played)} · ${x.played} ${x.played === 1 ? 'vraag' : 'vragen'}` : 'Nog niet gespeeld'), bar);
+    row.append(el('span', '', CATS[c][0]), el('b', '', c), el('span', '', x.played ? `${percent(x.correct, x.played)} · ${x.played} ${x.played === 1 ? 'vraag' : 'vragen'}` : 'Nog niet gespeeld'), bar);
     return row;
   }));
 }
 
 /* ---------- spel kiezen ---------- */
-let setupMode = 'solo';
+let setupMode = 'solo', setupWhat = 'week', setupCount = 5;
+function chips(box, items, value, onPick) {
+  $(box).replaceChildren(...items.map(([v, label]) => {
+    const b = el('button', 'chip', label); b.setAttribute('aria-pressed', v === value);
+    b.onclick = () => { $$(`${box} .chip`).forEach(x => x.setAttribute('aria-pressed', x === b)); onPick(v); };
+    return b;
+  }));
+}
+function addPlayer(name = '') {
+  const list = $('#playerList');
+  if (list.children.length >= 8) return;
+  const row = el('div', 'player-row'), input = el('input'), del = el('button', '', '✕');
+  input.value = name; input.maxLength = 20; input.autocomplete = 'off'; input.enterKeyHint = 'done';
+  input.placeholder = `Speler ${list.children.length + 1}`; input.setAttribute('aria-label', 'Naam van speler');
+  del.setAttribute('aria-label', 'Speler weghalen');
+  del.onclick = () => { if (list.children.length > 2) row.remove(); else input.value = ''; $('#addPlayer').classList.remove('hidden'); };
+  row.append(input, del); list.append(row);
+  $('#addPlayer').classList.toggle('hidden', list.children.length >= 8);
+  return input;
+}
 function setup(mode) {
-  setupMode = mode;
+  setupMode = mode; setupWhat = 'week'; setupCount = 5;
   const group = mode === 'group';
+  $('#setupTitle').textContent = group ? 'Met vrienden' : 'Kies een onderwerp';
   $('#playersWrap').classList.toggle('hidden', !group);
-  if (state.names) $('#players').value = state.names;
-  $('#countLabel').textContent = group ? 'Vragen per speler' : 'Aantal vragen';
-  $('#count').replaceChildren(...(group ? [3, 5, 10] : [5, 10, 20]).map((n, i) => new Option(`${n} vragen`, n, i === 1, i === 1)));
+  $('#playerList').replaceChildren();
+  (state.players.length > 1 ? state.players : ['', '']).forEach(n => addPlayer(n));
+  $('#countLabel').textContent = group ? 'Vragen per speler' : 'Hoeveel vragen?';
+  chips('#topics', [['week', '🔥 Van deze week'], ['all', '🎲 Alles door elkaar'], ['actueel', '🗞️ Alleen actueel'], ['algemeen', '💡 Alleen algemeen'], ...cats.map(c => [c, `${CATS[c][0]} ${c}`])], setupWhat, v => setupWhat = v);
+  chips('#counts', (group ? [3, 5, 10] : [5, 10, 20]).map(n => [n, String(n)]), setupCount, v => setupCount = v);
   show('setup');
 }
 function startSetup() {
-  const what = $('#category').value, group = setupMode === 'group';
+  const what = setupWhat, group = setupMode === 'group';
   let players = [''];
   if (group) {
-    players = [...new Set($('#players').value.split(',').map(s => s.trim().slice(0, 20)).filter(Boolean))].slice(0, 8);
+    players = [...new Set($$('#playerList input').map(i => i.value.trim()).filter(Boolean))];
     if (players.length < 2) return toast('Vul minstens twee verschillende namen in.');
-    state.names = players.join(', '); save();
+    state.players = players; save();
   }
   const week = packs[0]?.questions || [];
   const pool = what === 'week' && week.length ? week
@@ -106,9 +143,9 @@ function startSetup() {
     : what === 'actueel' ? packs.flatMap(p => p.questions).filter(q => q.type === 'actueel')
     : allQuestions().filter(q => q.cat === what);
   // Iedere speler krijgt evenveel vragen.
-  const each = Math.min(Number($('#count').value), Math.floor(pool.length / players.length));
+  const each = Math.min(setupCount, Math.floor(pool.length / players.length));
   if (!each) return toast('Hier zijn nog niet genoeg vragen voor.');
-  if (each < Number($('#count').value)) toast(`Hier zijn ${each} vragen${group ? ' per speler' : ''} beschikbaar.`);
+  if (each < setupCount) toast(`Hier zijn ${each} vragen${group ? ' per speler' : ''} beschikbaar.`);
   startGame({ mode: setupMode, deck: shuffle(pool).slice(0, each * players.length).sort(byLevel), players });
 }
 function startWeek() {
@@ -126,33 +163,39 @@ function startReview() {
 /* ---------- spelen ---------- */
 function startGame({ mode, week, deck, players }) {
   game = { mode, week, deck, pos: 0, streak: 0, bestStreak: 0, answered: false, players: players.map(name => ({ name, score: 0, correct: 0, fifty: true })) };
-  show('game'); renderQuestion();
+  nextTurn();
 }
 const current = () => game.players[game.pos % game.players.length];
 const isGroup = () => game.mode === 'group';
 
+function nextTurn() {
+  if (!isGroup()) return renderQuestion();
+  const p = current();
+  $('#passName').textContent = p.name;
+  $('#passScore').textContent = game.pos < game.players.length ? 'Jij bent aan de beurt.' : `Je hebt ${p.score} punten.`;
+  show('pass', CATS[game.deck[game.pos].cat][1]);
+}
 function renderQuestion() {
   const q = game.deck[game.pos], p = current();
   game.answered = false; game.helped = false;
-  $('#roundLabel').textContent = `VRAAG ${game.pos + 1} / ${game.deck.length}`;
-  $('#scoreLabel').textContent = `${p.score} PNT`;
+  show('game', CATS[q.cat][1]);
+  $('#game').classList.remove('answered');
+  $('#roundLabel').textContent = isGroup() ? p.name : `Vraag ${game.pos + 1} van ${game.deck.length}`;
+  $('#scoreLabel').textContent = `${p.score} ${p.score === 1 ? 'punt' : 'punten'}`;
   $('#progressBar').style.width = `${game.pos / game.deck.length * 100}%`;
-  $('#turnBanner').classList.toggle('hidden', !isGroup());
-  $('#turnBanner').textContent = isGroup() ? `${p.name} is aan de beurt` : '';
-  $('#questionCat').textContent = q.cat.toUpperCase();
-  $('#questionType').textContent = q.type === 'actueel' ? 'ACTUEEL' : '';
+  $('#questionIcon').textContent = CATS[q.cat][0];
+  $('#questionCat').textContent = q.cat;
+  $('#questionType').classList.toggle('hidden', q.type !== 'actueel');
   $('#questionText').textContent = q.q;
-  $('#answerList').replaceChildren(...shuffle(q.opts.map((text, i) => ({ text, ok: i === q.a }))).map((o, i) => {
-    const b = el('button', 'answer'); b.append(el('span', 'letter', 'ABCD'[i]), el('span', '', o.text));
+  $('#answerList').replaceChildren(...shuffle(q.opts.map((text, i) => ({ text, ok: i === q.a }))).map(o => {
+    const b = el('button', 'answer'); b.append(el('span', '', o.text), el('span', 'mark'));
     b.dataset.ok = o.ok ? '1' : ''; b.onclick = () => choose(b); return b;
   }));
   $('#hintText').classList.add('hidden');
   $('#helpRow').classList.remove('hidden');
   $('#hintBtn').classList.toggle('hidden', !q.hint); $('#hintBtn').disabled = false;
-  $('#fiftyBtn').disabled = !p.fifty; $('#fiftyBtn').textContent = p.fifty ? '50/50 · 1×' : '50/50 · op';
+  $('#fiftyBtn').disabled = !p.fifty; $('#fiftyBtn').textContent = p.fifty ? '✂️ 50/50' : '50/50 is op';
   $('#explanation').classList.add('hidden');
-  $('#nextQuestion').classList.add('hidden');
-  $('#feedback').textContent = 'Kies je antwoord.';
 }
 function useHint() {
   if (game.answered) return;
@@ -163,30 +206,33 @@ function useFifty() {
   const p = current(); if (game.answered || !p.fifty) return;
   p.fifty = false; game.helped = true;
   shuffle($$('.answer').filter(b => !b.dataset.ok)).slice(0, 2).forEach(b => { b.disabled = true; b.classList.add('gone'); });
-  $('#fiftyBtn').disabled = true; $('#fiftyBtn').textContent = '50/50 · op';
+  $('#fiftyBtn').disabled = true; $('#fiftyBtn').textContent = '50/50 is op';
 }
 function choose(btn) {
   if (game.answered) return;
   game.answered = true;
   const q = game.deck[game.pos], p = current(), ok = !!btn.dataset.ok;
-  $$('.answer').forEach(b => { b.disabled = true; if (b.dataset.ok) b.classList.add('correct'); });
+  $$('.answer').forEach(b => { b.disabled = true; if (b.dataset.ok) { b.classList.add('correct'); b.querySelector('.mark').textContent = '✓'; } });
+  $('#game').classList.add('answered');
   if (ok) {
     const pts = game.helped ? 5 : 10;
     p.score += pts; p.correct++; game.streak++; game.bestStreak = Math.max(game.bestStreak, game.streak);
-    $('#feedback').textContent = !isGroup() && game.streak >= 3 ? `${game.streak} op rij! +${pts}` : `${pick(['Goed!', 'Lekker!', 'Klopt!', 'Yes!'])} +${pts}`;
+    $('#feedback').textContent = !isGroup() && game.streak >= 3 ? `${game.streak} op rij! 🔥 +${pts}` : `${pick(['Goed!', 'Lekker!', 'Klopt!', 'Yes!'])} +${pts}`;
+    confetti(24);
   } else {
-    btn.classList.add('wrong'); game.streak = 0;
+    btn.classList.add('wrong'); btn.querySelector('.mark').textContent = '✕'; game.streak = 0;
     $('#feedback').textContent = pick(['Net niet.', 'Deze was het niet.', 'Weer iets geleerd.']);
   }
-  $('#scoreLabel').textContent = `${p.score} PNT`;
+  $('#scoreLabel').textContent = `${p.score} ${p.score === 1 ? 'punt' : 'punten'}`;
   $('#helpRow').classList.add('hidden');
+  $('#hintText').classList.add('hidden');
   $('#explanationText').textContent = q.why;
   const src = $('#sourceLink'), safe = /^https:\/\//.test(q.source?.url || '');
   src.classList.toggle('hidden', !safe);
   if (safe) { src.href = q.source.url; src.textContent = `Bron: ${q.source.name} ↗`; } else src.removeAttribute('href');
   $('#explanation').classList.remove('hidden');
-  $('#nextQuestion').firstChild.textContent = game.pos === game.deck.length - 1 ? 'Bekijk resultaat ' : 'Volgende ';
-  $('#nextQuestion').classList.remove('hidden');
+  $('#nextQuestion').textContent = game.pos === game.deck.length - 1 ? 'Bekijk de uitslag' : 'Volgende';
+  $('#explanation').scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   // Met vrienden telt niet mee voor je eigen voortgang.
   if (!isGroup()) {
     const c = state.byCat[q.cat] ||= { played: 0, correct: 0 };
@@ -198,7 +244,7 @@ function choose(btn) {
 }
 function next() {
   if (!game?.answered) return;
-  if (++game.pos < game.deck.length) { renderQuestion(); window.scrollTo(0, 0); } else finish();
+  if (++game.pos < game.deck.length) nextTurn(); else finish();
 }
 function finish() {
   const total = game.deck.length, group = isGroup(), me = game.players[0];
@@ -211,7 +257,8 @@ function finish() {
     const each = total / game.players.length;
     $('#ranking').replaceChildren(...ranked.map(p => {
       const row = el('div', 'rank' + (p.score === ranked[0].score ? ' first' : ''));
-      row.append(el('span', 'rank-pos', String(ranked.findIndex(x => x.score === p.score) + 1)), el('b', '', p.name), el('span', '', `${p.correct}/${each} goed`), el('strong', '', `${p.score}`));
+      const name = el('b', '', p.name); name.append(el('small', '', `${p.correct} van de ${each} goed`));
+      row.append(el('span', 'rank-pos', String(ranked.findIndex(x => x.score === p.score) + 1)), name, el('strong', '', `${p.score}`));
       return row;
     }));
   } else {
@@ -220,29 +267,38 @@ function finish() {
     if (game.mode === 'week') state.rounds[game.week] = (state.rounds[game.week] || 0) + 1;
     save();
     $('#resultTitle').textContent = me.correct === total ? 'Alles goed!' : me.correct >= total * .7 ? 'Sterk gespeeld!' : 'Lekker bezig!';
-    $('#resultCopy').textContent = record ? 'Een nieuw persoonlijk record.' : me.correct === total ? 'Geen enkele fout in deze ronde.' : 'De vragen die je miste, staan klaar bij “Nog eens proberen”.';
+    $('#resultCopy').textContent = record ? 'Een nieuw persoonlijk record.' : me.correct === total ? 'Geen enkele fout. Knap gedaan.' : 'De vragen die je miste, kun je straks nog eens proberen.';
     $('#finalScore').textContent = me.score;
     $('#resultCorrect').textContent = `${me.correct}/${total}`;
     $('#resultStreak').textContent = game.bestStreak;
     $('#resultBest').textContent = state.best;
   }
+  $('#resultIcon').textContent = group ? '🏆' : me.correct === total ? '🤩' : me.correct >= total * .7 ? '🔥' : '🙌';
   refreshHome();
   const weekLeft = game.mode === 'week' && state.rounds[game.week] < weekRounds(packs[0]).length;
-  $('#playAgain').firstChild.textContent = weekLeft ? 'Volgende ronde ' : group ? 'Revanche ' : 'Nog een spel ';
+  $('#playAgain').textContent = weekLeft ? 'Volgende ronde' : group ? 'Revanche!' : 'Nog een keer';
   $('#playAgain').onclick = weekLeft ? startWeek : () => setup(group ? 'group' : 'solo');
   show('result');
+  if (group || me.correct >= total * .7) confetti(90);
+}
+async function share() {
+  const url = location.origin + location.pathname;
+  const text = isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.deck.length} goed bij KNOW IT ALL. Kun jij dat beter?`;
+  if (navigator.share) { try { await navigator.share({ text, url }); } catch { /* delen geannuleerd */ } return; }
+  try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Gekopieerd. Plak het in een appje.'); } catch { toast(url); }
 }
 
 /* ---------- knoppen ---------- */
-for (const c of cats) $('#category').add(new Option(c, c));
 $$('[data-mode]').forEach(b => b.onclick = () => setup(b.dataset.mode));
 $$('[data-back]').forEach(b => b.onclick = goHome);
-$$('[data-home]').forEach(b => b.onclick = e => { e.preventDefault(); if ($('#game').classList.contains('active')) quit(); else goHome(); });
+$$('[data-home]').forEach(b => b.onclick = e => { e.preventDefault(); goHome(); });
 $('#weekStart').onclick = startWeek;
 $('#reviewStart').onclick = startReview;
-$('#navPlay').onclick = () => setup('solo');
-$('#navStats').onclick = $('#viewStats').onclick = goStats;
-$('#statsBtn').onclick = () => { if (!$('#game').classList.contains('active') || confirm('Wil je deze ronde stoppen?')) goStats(); };
+$('#navPlay').onclick = () => setup('group');
+$('#addPlayer').onclick = () => addPlayer()?.focus();
+$('#passReady').onclick = renderQuestion;
+$('#shareBtn').onclick = share;
+$('#navStats').onclick = goStats;
 $('#startGame').onclick = startSetup;
 $('#hintBtn').onclick = useHint;
 $('#fiftyBtn').onclick = useFifty;

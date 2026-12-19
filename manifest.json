@@ -1,11 +1,11 @@
 {
   "name": "KNOW IT ALL",
   "short_name": "KNOW IT ALL",
-  "description": "Speel, ontdek en leer met vrienden.",
+  "description": "Elke week 100 nieuwe quizvragen, voor jou en je vrienden.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f6f5ef",
-  "theme_color": "#171815",
+  "background_color": "#ffd23f",
+  "theme_color": "#ffd23f",
   "icons": [
     {
       "src": "icon-180.png",

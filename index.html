@@ -1,54 +1,100 @@
 <!doctype html>
 <html lang="nl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#171815"><meta name="description" content="KNOW IT ALL – speel, ontdek en leer met vrienden."><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png"><link rel="stylesheet" href="style.css"><title>KNOW IT ALL</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffd23f">
+<meta name="description" content="KNOW IT ALL: elke week 100 nieuwe quizvragen, voor jou en je vrienden.">
+<meta property="og:title" content="KNOW IT ALL">
+<meta property="og:description" content="Elke week 100 nieuwe quizvragen, voor jou en je vrienden.">
+<meta property="og:image" content="https://knowitall-quiz.github.io/icon-512.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+<title>KNOW IT ALL</title>
 </head>
-<body>
-<header class="topbar"><a class="brand" href="#home" data-home aria-label="KNOW IT ALL home"><span class="brand-mark">K</span><span>KNOW <b>IT ALL</b></span></a><button class="icon-btn" id="statsBtn" aria-label="Jouw statistieken">↗</button></header>
+<body data-screen="home">
 <main>
+
 <section id="home" class="screen active">
-  <div class="hero"><p class="eyebrow">THE GAME OF CURIOUS MINDS</p><h1>Weet meer.<br><em>Speel slimmer.</em></h1><p class="sub">Een beetje competitie. Veel verrassingen. Iedere week nieuwe kennis.</p><div class="hero-meta"><span>✦ 100 nieuwe vragen per week</span><span>✦ Solo of samen</span></div></div>
-  <div class="section-head"><div><p class="eyebrow">DEZE WEEK</p><h2>De weekquiz</h2></div><span class="pill" id="weekPill">LADEN</span></div>
-  <div class="weekly-card"><div><span class="weekly-number" id="weekNumber">100</span><span class="weekly-label">nieuwe vragen</span></div><div class="weekly-copy"><b id="weekTitle">Tien korte rondes</b><p id="weekText">Half algemeen, half over de laatste drie maanden.</p></div></div>
-  <div class="progress week-progress"><span id="weekBar"></span></div>
-  <button class="cta week-cta" id="weekStart" disabled>Speel ronde 1 <span>↗</span></button>
-  <div class="review-card hidden" id="reviewCard"><div><b>Nog eens proberen</b><p id="reviewCount"></p></div><button class="text-btn" id="reviewStart">Start ↗</button></div>
-  <div class="section-head compact"><div><p class="eyebrow">KIES JE SPEL</p><h2>Waar heb je zin in?</h2></div></div>
-  <div class="mode-grid"><button class="mode-card primary" data-mode="group"><span class="mode-icon">◎</span><strong>Met vrienden</strong><small>Eén telefoon, om de beurt</small><span class="arrow">↗</span></button><button class="mode-card" data-mode="solo"><span class="mode-icon">◉</span><strong>Vrij spelen</strong><small>Kies je eigen onderwerp</small><span class="arrow">↗</span></button></div>
-  <div class="section-head compact"><div><p class="eyebrow">JOUW VOORTGANG</p><h2>Blijf groeien</h2></div><button class="text-btn" id="viewStats">Bekijk alles ↗</button></div>
-  <div class="stats-strip"><div><b id="homePlayed">0</b><span>vragen gespeeld</span></div><div><b id="homeAccuracy">—</b><span>goed beantwoord</span></div><div><b id="homeBest">0</b><span>beste score</span></div></div>
+  <a class="brand" href="#home" data-home>KNOW IT ALL</a>
+  <h1>Weet jij<br>het wel?</h1>
+  <div class="week-card">
+    <div class="week-top"><h2 id="weekTitle">De weekquiz</h2><span class="tag" id="weekPill">Laden</span></div>
+    <p id="weekText">100 nieuwe vragen, in 10 korte rondes.</p>
+    <div class="dots" id="weekDots" role="img" aria-label="Voortgang van deze week"></div>
+    <button class="btn" id="weekStart" disabled>Speel ronde 1</button>
+  </div>
+  <button class="tile group" data-mode="group"><span class="tile-icon" aria-hidden="true">🎉</span><span><strong>Met vrienden</strong><small>Om de beurt op één telefoon</small></span></button>
+  <button class="tile solo" data-mode="solo"><span class="tile-icon" aria-hidden="true">🎲</span><span><strong>Kies een onderwerp</strong><small>Sport, muziek, natuur en meer</small></span></button>
+  <button class="tile review hidden" id="reviewStart"><span class="tile-icon" aria-hidden="true">🔁</span><span><strong>Nog eens proberen</strong><small id="reviewCount"></small></span></button>
 </section>
+
 <section id="setup" class="screen">
-  <button class="back" data-back="home">← Terug</button><p class="eyebrow">STEL JE SPEL SAMEN</p><h1 class="page-title">Kies je<br><em>uitdaging.</em></h1>
-  <label class="field-label" for="category">Onderwerp</label><select id="category"><option value="week">Vragen van deze week</option><option value="all">Alles door elkaar</option><option value="algemeen">Alleen algemene kennis</option><option value="actueel">Alleen actueel</option></select>
-  <label class="field-label" for="count" id="countLabel">Aantal vragen</label><select id="count"></select>
-  <div id="playersWrap" class="hidden"><label class="field-label" for="players">Namen van de spelers</label><input id="players" value="" autocomplete="off" placeholder="Bijvoorbeeld: Noor, Sam, Lisa"><p class="hint">Zet komma's tussen de namen. Geef de telefoon na iedere vraag door.</p></div>
-  <button class="cta" id="startGame">Start de quiz <span>↗</span></button>
-  <p class="fineprint">Geen account nodig. Je voortgang blijft op dit apparaat bewaard.</p>
+  <button class="back" data-back>← Terug</button>
+  <h1 id="setupTitle">Kies een onderwerp</h1>
+  <div id="playersWrap" class="hidden">
+    <h2>Wie doen er mee?</h2>
+    <div id="playerList" class="player-list"></div>
+    <button class="btn light" id="addPlayer">+ Speler erbij</button>
+  </div>
+  <h2 id="topicLabel">Waar gaat het over?</h2>
+  <div class="chips" id="topics" role="group" aria-labelledby="topicLabel"></div>
+  <h2 id="countLabel">Hoeveel vragen?</h2>
+  <div class="chips counts" id="counts" role="group" aria-labelledby="countLabel"></div>
+  <button class="btn" id="startGame">Start</button>
 </section>
+
+<section id="pass" class="screen">
+  <span class="pass-icon" aria-hidden="true">📱</span>
+  <p>Geef de telefoon aan</p>
+  <h1 id="passName"></h1>
+  <p class="pass-score" id="passScore"></p>
+  <button class="btn" id="passReady">Ik ben er klaar voor</button>
+</section>
+
 <section id="game" class="screen">
-  <div class="game-top"><button class="back" id="quitGame">✕ Stop</button><span class="round-label" id="roundLabel">VRAAG 1 / 15</span><span class="round-score" id="scoreLabel">0 PNT</span></div>
+  <div class="game-top"><button class="back" id="quitGame">✕ Stop</button><span id="roundLabel"></span><span class="tag" id="scoreLabel">0</span></div>
   <div class="progress"><span id="progressBar"></span></div>
-  <div class="turn-banner hidden" id="turnBanner"></div>
-  <div class="question-meta"><span class="pill" id="questionCat">WERELD</span><span class="level-label" id="questionType"></span></div>
-  <h2 class="question" id="questionText">Vraag komt hier</h2>
+  <div class="question-meta"><span class="q-icon" id="questionIcon" aria-hidden="true"></span><span id="questionCat"></span><span class="tag" id="questionType">Actueel</span></div>
+  <h2 class="question" id="questionText"></h2>
   <div class="answer-list" id="answerList"></div>
-  <div class="help-row" id="helpRow"><button class="help-btn" id="hintBtn">Hint</button><button class="help-btn" id="fiftyBtn">50/50</button><small>Met hulp: 5 punten in plaats van 10</small></div>
+  <div class="help-row" id="helpRow"><button class="help-btn" id="hintBtn">💡 Hint</button><button class="help-btn" id="fiftyBtn">50/50</button><small>Met hulp krijg je 5 punten in plaats van 10.</small></div>
   <p class="hint-text hidden" id="hintText" role="status"></p>
-  <div class="explanation hidden" id="explanation"><span class="eyebrow">GOED OM TE WETEN</span><p id="explanationText"></p><a id="sourceLink" class="source hidden" target="_blank" rel="noopener noreferrer"></a></div>
-  <div class="game-footer"><span id="feedback" role="status">Kies je antwoord.</span><button class="cta small hidden" id="nextQuestion">Volgende <span>→</span></button></div>
+  <div class="explanation hidden" id="explanation">
+    <strong id="feedback" role="status"></strong>
+    <p id="explanationText"></p>
+    <a id="sourceLink" class="source hidden" target="_blank" rel="noopener noreferrer"></a>
+    <button class="btn" id="nextQuestion">Volgende</button>
+  </div>
 </section>
+
 <section id="result" class="screen">
-  <p class="eyebrow">RONDE AFGEROND</p><div class="result-icon">✦</div><h1 class="page-title result-title" id="resultTitle">Lekker bezig!</h1><p class="result-copy" id="resultCopy"></p>
-  <div id="soloResult"><div class="result-score"><b id="finalScore">0</b><span>punten</span></div><div class="stats-strip result-stats"><div><b id="resultCorrect">0/0</b><span>goed</span></div><div><b id="resultStreak">0</b><span>langste reeks</span></div><div><b id="resultBest">0</b><span>persoonlijk record</span></div></div></div>
+  <span class="pass-icon" id="resultIcon" aria-hidden="true">🏆</span>
+  <h1 id="resultTitle"></h1>
+  <p id="resultCopy"></p>
+  <div id="soloResult">
+    <div class="final"><b id="finalScore">0</b> punten</div>
+    <div class="stats-strip"><div><b id="resultCorrect"></b><span>goed</span></div><div><b id="resultStreak"></b><span>op rij</span></div><div><b id="resultBest"></b><span>record</span></div></div>
+  </div>
   <div class="ranking hidden" id="ranking"></div>
-  <button class="cta" id="playAgain">Nog een spel <span>↗</span></button><button class="secondary-btn" data-back="home">Terug naar home</button>
+  <button class="btn" id="playAgain">Nog een keer</button>
+  <button class="btn light" id="shareBtn">Deel met vrienden</button>
+  <button class="back center" data-back>Naar home</button>
 </section>
+
 <section id="stats" class="screen">
-  <button class="back" data-back="home">← Terug</button><p class="eyebrow">JOUW ONTWIKKELING</p><h1 class="page-title">Kennis<br><em>groeit.</em></h1><div class="stats-strip"><div><b id="statPlayed">0</b><span>vragen gespeeld</span></div><div><b id="statAccuracy">—</b><span>goed beantwoord</span></div><div><b id="statBest">0</b><span>beste score</span></div></div><h3 class="subhead">Jouw kenniswerelden</h3><div id="categoryStats" class="category-stats"></div><button class="secondary-btn danger" id="resetStats">Wis mijn voortgang</button>
+  <h1>Jouw score</h1>
+  <div class="stats-strip"><div><b id="statPlayed">0</b><span>vragen</span></div><div><b id="statAccuracy">—</b><span>goed</span></div><div><b id="statBest">0</b><span>record</span></div></div>
+  <h2>Per onderwerp</h2>
+  <div id="categoryStats" class="category-stats"></div>
+  <button class="back center" id="resetStats">Wis mijn voortgang</button>
 </section>
+
 </main>
-<nav class="bottom-nav"><a class="nav-item active" id="navHome" href="#home" data-home><span>⌂</span>Home</a><button class="nav-item" id="navPlay"><span>◉</span>Spelen</button><button class="nav-item" id="navStats"><span>▤</span>Mijn kennis</button></nav>
+<nav class="bottom-nav" aria-label="Menu"><a class="nav-item active" id="navHome" href="#home" data-home><span aria-hidden="true">🏠</span>Home</a><button class="nav-item" id="navPlay"><span aria-hidden="true">🎉</span>Vrienden</button><button class="nav-item" id="navStats"><span aria-hidden="true">📊</span>Score</button></nav>
 <div class="toast" id="toast" role="status"></div>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
 <script src="questions.js"></script><script src="app.js"></script>
 </body></html>
