@@ -15,6 +15,7 @@ let packs = [];        // weekpakketten, nieuwste eerst
 let loadedAt = 0;
 let chosen = '';       // gekozen week op home; leeg = nieuwste
 let game = null;
+let updateReady = false;   // nieuwe versie binnen: ververs zodra er geen ronde bezig is
 
 function load() {
   try { return { ...fresh(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return fresh(); }
@@ -45,7 +46,7 @@ function confetti(n) {
   }
   setTimeout(() => box.replaceChildren(), 3500);
 }
-function goHome() { refreshHome(); show('home'); }
+function goHome() { if (updateReady) return location.reload(); refreshHome(); show('home'); }
 function goStats() { refreshStats(); show('stats'); }
 
 /* ---------- vragen laden ---------- */
@@ -357,4 +358,14 @@ $('#resetStats').onclick = () => { if (confirm('Weet je zeker dat je al je voort
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - loadedAt > 30 * 60e3) loadPacks(); });
 refreshHome();
 loadPacks();
-if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+if ('serviceWorker' in navigator) {
+  const sw = navigator.serviceWorker, hadVersion = !!sw.controller;
+  window.addEventListener('load', () => sw.register('./sw.js').catch(() => {}));
+  // Een telefoon houdt de app vaak open op de achtergrond. Kijk daarom bij terugkomst of er een nieuwe versie is.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) sw.getRegistration().then(r => r?.update()).catch(() => {}); });
+  sw.addEventListener('controllerchange', () => {
+    if (!hadVersion || updateReady) return;
+    updateReady = true;
+    if (['home', 'stats'].includes(document.body.dataset.screen || 'home')) location.reload();
+  });
+}
