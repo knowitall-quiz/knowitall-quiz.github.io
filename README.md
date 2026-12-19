@@ -4,7 +4,7 @@ Quiz-app met elke week 100 nieuwe vragen: 50 algemeen en 50 over de laatste drie
 
 ## Spelen
 
-- **Weekquiz:** 10 rondes van 10 vragen, elk van makkelijk naar moeilijk.
+- **Weekquiz:** 10 rondes van 10 vragen, elk van makkelijk naar moeilijk. Eerdere weken blijven speelbaar.
 - **Met vrienden:** 2 tot 8 spelers op één telefoon, om de beurt, met een ranglijst.
 - **Vrij spelen:** kies zelf een onderwerp en het aantal vragen.
 - **Nog eens proberen:** vragen die je fout had, kun je opnieuw spelen.
