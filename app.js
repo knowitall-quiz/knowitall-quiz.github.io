@@ -11,13 +11,12 @@ const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, re
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
 let state = load();
-let packs = [];        // dagpakketten, nieuwste eerst
-let chosen = '';       // gekozen dag op home; leeg = nieuwste
+let packs = [];        // weekpakketten, nieuwste eerst
 let loadedAt = 0;
 let game = null;
 
 function load() {
-  try { const s = { ...fresh(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; s.review = s.review.filter(id => !id.startsWith('2026-W')); return s; } catch { return fresh(); }
+  try { return { ...fresh(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return fresh(); }
 }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* privémodus: spelen kan gewoon door */ } }
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
@@ -51,30 +50,17 @@ function goStats() { refreshStats(); show('stats'); }
 /* ---------- vragen laden ---------- */
 async function loadPacks() {
   try {
-    const { days } = await (await fetch('dagen/index.json')).json();
-    const get = d => packs.find(p => p.day === d) || fetch(`dagen/${d}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
-    const recent = days.slice(0, 30), first = await get(recent[0]);
-    // De nieuwste dag meteen tonen, de rest komt erachteraan.
-    if (first && !packs.length) { packs = [first]; refreshHome(); }
-    packs = (await Promise.all(recent.map(get))).filter(Boolean);
+    const { weeks } = await (await fetch('weeks/index.json')).json();
+    const got = await Promise.all(weeks.slice(0, 12).map(w => fetch(`weeks/${w}.json`).then(r => r.ok ? r.json() : null).catch(() => null)));
+    packs = got.filter(Boolean);
     loadedAt = Date.now();
   } catch { /* geen verbinding: houd wat er al is */ }
   refreshHome();
 }
-const activePack = () => packs.find(p => p.day === chosen) || packs[0];
-const isoDay = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-function dayLabel(day) {
-  const now = new Date(), yesterday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1);
-  if (day === isoDay(now)) return 'Vandaag';
-  if (day === isoDay(yesterday)) return 'Gisteren';
-  const [y, m, d] = day.split('-').map(Number);
-  return new Date(y, m - 1, d).toLocaleDateString('nl-NL', { weekday: 'short', day: 'numeric', month: 'short' });
-}
-const roundsDone = pack => Math.min(state.rounds[pack.day] || 0, dayRounds(pack).length);
 const allQuestions = () => [...packs.flatMap(p => p.questions), ...window.QUESTIONS];
 
-// Verdeelt een dag in vaste rondes: elke ronde half algemeen, half actueel, van makkelijk naar moeilijk.
-function dayRounds(pack) {
+// Verdeelt een week in vaste rondes: elke ronde half algemeen, half actueel, van makkelijk naar moeilijk.
+function weekRounds(pack) {
   const n = Math.ceil(pack.questions.length / PER_ROUND), rounds = Array.from({ length: n }, () => []);
   for (const type of ['algemeen', 'actueel'])
     pack.questions.filter(q => q.type === type).sort(byLevel).forEach((q, i) => rounds[i % n].push(q));
@@ -84,24 +70,17 @@ function dayRounds(pack) {
 /* ---------- home en statistieken ---------- */
 const percent = (c, p) => p ? Math.round(c / p * 100) + '%' : '—';
 function refreshHome() {
-  const pack = activePack(), btn = $('#dayStart');
+  const pack = packs[0], btn = $('#weekStart');
   if (pack) {
-    const total = dayRounds(pack).length, done = roundsDone(pack), newest = pack === packs[0];
-    $('#dayPill').textContent = dayLabel(pack.day);
-    $('#dayTitle').textContent = done === total ? 'Uitgespeeld!' : 'De dagquiz';
-    $('#dayText').textContent = done === total ? (newest ? 'Morgen staan er nieuwe vragen klaar.' : 'Deze dag heb je helemaal gespeeld.') : done ? `Nog ${total - done} ${total - done === 1 ? 'ronde' : 'rondes'} te gaan.` : `${pack.questions.length} vragen, in ${total} korte rondes.`;
-    $('#dayDots').replaceChildren(...Array.from({ length: total }, (_, i) => el('i', i < done ? 'done' : i === done ? 'now' : '')));
-    $('#dayDots').setAttribute('aria-label', `${done} van ${total} rondes gespeeld`);
+    const total = weekRounds(pack).length, done = Math.min(state.rounds[pack.week] || 0, total);
+    $('#weekPill').textContent = `Week ${Number(pack.week.slice(-2))}`;
+    $('#weekTitle').textContent = done === total ? 'Uitgespeeld!' : 'De weekquiz';
+    $('#weekText').textContent = done === total ? 'Alles gehad. Maandag staan er nieuwe vragen klaar.' : done ? `Nog ${total - done} ${total - done === 1 ? 'ronde' : 'rondes'} te gaan.` : `${pack.questions.length} nieuwe vragen, in ${total} korte rondes.`;
+    $('#weekDots').replaceChildren(...Array.from({ length: total }, (_, i) => el('i', i < done ? 'done' : i === done ? 'now' : '')));
+    $('#weekDots').setAttribute('aria-label', `${done} van ${total} rondes gespeeld`);
     btn.textContent = done === total ? 'Speel opnieuw' : `Speel ronde ${done + 1}`;
   }
   btn.disabled = !pack;
-  $('#daysWrap').classList.toggle('hidden', packs.length < 2);
-  $('#days').replaceChildren(...packs.slice(0, 7).map(p => {
-    const full = roundsDone(p) === dayRounds(p).length, b = el('button', 'chip', dayLabel(p.day) + (full ? ' ✓' : ''));
-    b.setAttribute('aria-pressed', p === pack);
-    b.onclick = () => { chosen = p === packs[0] ? '' : p.day; refreshHome(); };
-    return b;
-  }));
   $('#reviewStart').classList.toggle('hidden', !state.review.length);
   $('#reviewCount').textContent = `${state.review.length} ${state.review.length === 1 ? 'vraag' : 'vragen'} die je eerder miste`;
 }
@@ -119,7 +98,7 @@ function refreshStats() {
 }
 
 /* ---------- spel kiezen ---------- */
-let setupMode = 'solo', setupWhat = 'recent', setupCount = 5;
+let setupMode = 'solo', setupWhat = 'week', setupCount = 5;
 function chips(box, items, value, onPick) {
   $(box).replaceChildren(...items.map(([v, label]) => {
     const b = el('button', 'chip', label); b.setAttribute('aria-pressed', v === value);
@@ -140,14 +119,14 @@ function addPlayer(name = '') {
   return input;
 }
 function setup(mode) {
-  setupMode = mode; setupWhat = 'recent'; setupCount = 5;
+  setupMode = mode; setupWhat = 'week'; setupCount = 5;
   const group = mode === 'group';
   $('#setupTitle').textContent = group ? 'Met vrienden' : 'Kies een onderwerp';
   $('#playersWrap').classList.toggle('hidden', !group);
   $('#playerList').replaceChildren();
   (state.players.length > 1 ? state.players : ['', '']).forEach(n => addPlayer(n));
   $('#countLabel').textContent = group ? 'Vragen per speler' : 'Hoeveel vragen?';
-  chips('#topics', [['recent', '🔥 Van deze week'], ['all', '🎲 Alles door elkaar'], ['actueel', '🗞️ Alleen actueel'], ['algemeen', '💡 Alleen algemeen'], ...cats.map(c => [c, `${CATS[c][0]} ${c}`])], setupWhat, v => setupWhat = v);
+  chips('#topics', [['week', '🔥 Van deze week'], ['all', '🎲 Alles door elkaar'], ['actueel', '🗞️ Alleen actueel'], ['algemeen', '💡 Alleen algemeen'], ...cats.map(c => [c, `${CATS[c][0]} ${c}`])], setupWhat, v => setupWhat = v);
   chips('#counts', (group ? [3, 5, 10] : [5, 10, 20]).map(n => [n, String(n)]), setupCount, v => setupCount = v);
   show('setup');
 }
@@ -159,9 +138,9 @@ function startSetup() {
     if (players.length < 2) return toast('Vul minstens twee verschillende namen in.');
     state.players = players; save();
   }
-  const recent = packs.slice(0, 7).flatMap(p => p.questions);
-  const pool = what === 'recent' && recent.length ? recent
-    : what === 'recent' || what === 'all' ? allQuestions()
+  const week = packs[0]?.questions || [];
+  const pool = what === 'week' && week.length ? week
+    : what === 'week' || what === 'all' ? allQuestions()
     : what === 'algemeen' ? allQuestions().filter(q => q.type !== 'actueel')
     : what === 'actueel' ? packs.flatMap(p => p.questions).filter(q => q.type === 'actueel')
     : allQuestions().filter(q => q.cat === what);
@@ -171,11 +150,11 @@ function startSetup() {
   if (each < setupCount) toast(`Hier zijn ${each} vragen${group ? ' per speler' : ''} beschikbaar.`);
   startGame({ mode: setupMode, deck: shuffle(pool).slice(0, each * players.length).sort(byLevel), players });
 }
-function startDay() {
-  const pack = activePack(); if (!pack) return;
-  const rounds = dayRounds(pack);
-  if (roundsDone(pack) >= rounds.length) { state.rounds[pack.day] = 0; save(); }
-  startGame({ mode: 'day', day: pack.day, deck: rounds[state.rounds[pack.day] || 0], players: [''] });
+function startWeek() {
+  const pack = packs[0]; if (!pack) return;
+  const rounds = weekRounds(pack);
+  if ((state.rounds[pack.week] || 0) >= rounds.length) { state.rounds[pack.week] = 0; save(); }
+  startGame({ mode: 'week', week: pack.week, deck: rounds[state.rounds[pack.week] || 0], players: [''] });
 }
 function startReview() {
   const ids = new Set(state.review), deck = allQuestions().filter(q => ids.has(q.id));
@@ -184,8 +163,8 @@ function startReview() {
 }
 
 /* ---------- spelen ---------- */
-function startGame({ mode, day, deck, players }) {
-  game = { mode, day, deck, pos: 0, streak: 0, bestStreak: 0, answered: false, players: players.map(name => ({ name, score: 0, correct: 0, fifty: true })) };
+function startGame({ mode, week, deck, players }) {
+  game = { mode, week, deck, pos: 0, streak: 0, bestStreak: 0, answered: false, players: players.map(name => ({ name, score: 0, correct: 0, fifty: true })) };
   nextTurn();
 }
 const current = () => game.players[game.pos % game.players.length];
@@ -287,7 +266,7 @@ function finish() {
   } else {
     const record = me.score > state.best;
     state.best = Math.max(state.best, me.score);
-    if (game.mode === 'day') state.rounds[game.day] = (state.rounds[game.day] || 0) + 1;
+    if (game.mode === 'week') state.rounds[game.week] = (state.rounds[game.week] || 0) + 1;
     save();
     $('#resultTitle').textContent = me.correct === total ? 'Alles goed!' : me.correct >= total * .7 ? 'Sterk gespeeld!' : 'Lekker bezig!';
     $('#resultCopy').textContent = record ? 'Een nieuw persoonlijk record.' : me.correct === total ? 'Geen enkele fout. Knap gedaan.' : 'De vragen die je miste, kun je straks nog eens proberen.';
@@ -298,10 +277,9 @@ function finish() {
   }
   $('#resultIcon').textContent = group ? '🏆' : me.correct === total ? '🤩' : me.correct >= total * .7 ? '🔥' : '🙌';
   refreshHome();
-  const dayPack = game.mode === 'day' && packs.find(p => p.day === game.day);
-  const roundsLeft = dayPack && roundsDone(dayPack) < dayRounds(dayPack).length;
-  $('#playAgain').textContent = roundsLeft ? 'Volgende ronde' : group ? 'Revanche!' : 'Nog een keer';
-  $('#playAgain').onclick = roundsLeft ? startDay : () => setup(group ? 'group' : 'solo');
+  const weekLeft = game.mode === 'week' && state.rounds[game.week] < weekRounds(packs[0]).length;
+  $('#playAgain').textContent = weekLeft ? 'Volgende ronde' : group ? 'Revanche!' : 'Nog een keer';
+  $('#playAgain').onclick = weekLeft ? startWeek : () => setup(group ? 'group' : 'solo');
   show('result');
   if (group || me.correct >= total * .7) confetti(90);
 }
@@ -316,7 +294,7 @@ async function share() {
 $$('[data-mode]').forEach(b => b.onclick = () => setup(b.dataset.mode));
 $$('[data-back]').forEach(b => b.onclick = goHome);
 $$('[data-home]').forEach(b => b.onclick = e => { e.preventDefault(); goHome(); });
-$('#dayStart').onclick = startDay;
+$('#weekStart').onclick = startWeek;
 $('#reviewStart').onclick = startReview;
 $('#navPlay').onclick = () => setup('group');
 $('#addPlayer').onclick = () => addPlayer()?.focus();
@@ -331,7 +309,7 @@ function quit() { if (confirm('Wil je deze ronde stoppen?')) goHome(); }
 $('#quitGame').onclick = quit;
 $('#resetStats').onclick = () => { if (confirm('Weet je zeker dat je al je voortgang wilt wissen?')) { state = fresh(); save(); refreshStats(); refreshHome(); toast('Voortgang gewist.'); } };
 
-// Blijft de app open staan, haal dan bij terugkomst de nieuwe dag op.
+// Blijft de app open staan, haal dan bij terugkomst de nieuwe week op.
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - loadedAt > 30 * 60e3) loadPacks(); });
 refreshHome();
 loadPacks();

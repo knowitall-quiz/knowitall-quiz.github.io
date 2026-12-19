@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffd23f">
-<meta name="description" content="KNOW IT ALL: elke dag 50 nieuwe quizvragen, voor jou en je vrienden.">
+<meta name="description" content="KNOW IT ALL: elke week 100 nieuwe quizvragen, voor jou en je vrienden.">
 <meta property="og:title" content="KNOW IT ALL">
-<meta property="og:description" content="Elke dag 50 nieuwe quizvragen, voor jou en je vrienden.">
+<meta property="og:description" content="Elke week 100 nieuwe quizvragen, voor jou en je vrienden.">
 <meta property="og:image" content="https://knowitall-quiz.github.io/icon-512.png">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -20,13 +20,12 @@
 <section id="home" class="screen active">
   <a class="brand" href="#home" data-home>KNOW IT ALL</a>
   <h1>Weet jij<br>het wel?</h1>
-  <div class="day-card">
-    <div class="day-top"><h2 id="dayTitle">De dagquiz</h2><span class="tag" id="dayPill">Laden</span></div>
-    <p id="dayText">50 vragen, in 5 korte rondes.</p>
-    <div class="dots" id="dayDots" role="img" aria-label="Voortgang van deze dag"></div>
-    <button class="btn" id="dayStart" disabled>Speel ronde 1</button>
+  <div class="week-card">
+    <div class="week-top"><h2 id="weekTitle">De weekquiz</h2><span class="tag" id="weekPill">Laden</span></div>
+    <p id="weekText">100 nieuwe vragen, in 10 korte rondes.</p>
+    <div class="dots" id="weekDots" role="img" aria-label="Voortgang van deze week"></div>
+    <button class="btn" id="weekStart" disabled>Speel ronde 1</button>
   </div>
-  <div id="daysWrap" class="hidden"><h2 id="daysLabel">Dag gemist?</h2><div class="chips days" id="days" role="group" aria-labelledby="daysLabel"></div></div>
   <button class="tile group" data-mode="group"><span class="tile-icon" aria-hidden="true">🎉</span><span><strong>Met vrienden</strong><small>Om de beurt op één telefoon</small></span></button>
   <button class="tile solo" data-mode="solo"><span class="tile-icon" aria-hidden="true">🎲</span><span><strong>Kies een onderwerp</strong><small>Sport, muziek, natuur en meer</small></span></button>
   <button class="tile review hidden" id="reviewStart"><span class="tile-icon" aria-hidden="true">🔁</span><span><strong>Nog eens proberen</strong><small id="reviewCount"></small></span></button>
