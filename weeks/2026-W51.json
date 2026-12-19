@@ -1,0 +1,1856 @@
+{
+ "week": "2026-W51",
+ "published": "2026-12-19",
+ "questions": [
+  {
+   "id": "2026-W51-g01",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 1,
+   "q": "In welk land staat de Eiffeltoren?",
+   "opts": [
+    "Frankrijk",
+    "Italië",
+    "Spanje",
+    "België"
+   ],
+   "a": 0,
+   "why": "De Eiffeltoren staat in Parijs. Hij werd gebouwd voor de wereldtentoonstelling van 1889 en zou eigenlijk na twintig jaar weer weg.",
+   "hint": "Je eet er croissants en stokbrood."
+  },
+  {
+   "id": "2026-W51-g02",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 1,
+   "q": "Wat is de hoofdstad van Nederland?",
+   "opts": [
+    "Den Haag",
+    "Amsterdam",
+    "Rotterdam",
+    "Utrecht"
+   ],
+   "a": 1,
+   "why": "Amsterdam is de hoofdstad, maar de regering zit in Den Haag. In de meeste landen is dat dezelfde stad.",
+   "hint": "De regering zit juist in een andere stad."
+  },
+  {
+   "id": "2026-W51-g03",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 1,
+   "q": "Op welk continent ligt Egypte grotendeels?",
+   "opts": [
+    "Europa",
+    "Zuid-Amerika",
+    "Afrika",
+    "Oceanië"
+   ],
+   "a": 2,
+   "why": "Egypte ligt in het noordoosten van Afrika. Alleen het schiereiland Sinaï hoort bij Azië.",
+   "hint": "Marokko en Kenia liggen er ook."
+  },
+  {
+   "id": "2026-W51-g04",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 2,
+   "q": "Wat is de hoofdstad van Canada?",
+   "opts": [
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Ottawa"
+   ],
+   "a": 3,
+   "why": "Veel mensen denken aan Toronto, de grootste stad. Maar Ottawa is de hoofdstad.",
+   "hint": "Het is niet de grootste stad van het land."
+  },
+  {
+   "id": "2026-W51-g05",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 2,
+   "q": "Welke oceaan ligt tussen Europa en Noord-Amerika?",
+   "opts": [
+    "Stille Oceaan",
+    "Atlantische Oceaan",
+    "Indische Oceaan",
+    "Zuidelijke Oceaan"
+   ],
+   "a": 1,
+   "why": "Vlieg je van Amsterdam naar New York, dan steek je de Atlantische Oceaan over. De Stille Oceaan ligt aan de andere kant van Amerika.",
+   "hint": "De Titanic zonk hier."
+  },
+  {
+   "id": "2026-W51-g06",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 3,
+   "q": "Welk land heeft de meeste inwoners ter wereld?",
+   "opts": [
+    "China",
+    "Verenigde Staten",
+    "India",
+    "Indonesië"
+   ],
+   "a": 2,
+   "why": "India haalde China in 2023 in, volgens schattingen van de Verenigde Naties. Beide landen hebben ruim 1,4 miljard inwoners.",
+   "hint": "Het land haalde de vorige nummer 1 pas in 2023 in."
+  },
+  {
+   "id": "2026-W51-g07",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 1,
+   "q": "Welke planeet staat het dichtst bij de zon?",
+   "opts": [
+    "Venus",
+    "Mars",
+    "Aarde",
+    "Mercurius"
+   ],
+   "a": 3,
+   "why": "Deze kleine planeet draait in 88 dagen om de zon. Toch is Venus heter, door haar dikke atmosfeer.",
+   "hint": "Vernoemd naar een Romeinse god met vleugels aan zijn schoenen."
+  },
+  {
+   "id": "2026-W51-g08",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 1,
+   "q": "Bij hoeveel graden Celsius kookt water op zeeniveau?",
+   "opts": [
+    "100 graden",
+    "80 graden",
+    "120 graden",
+    "150 graden"
+   ],
+   "a": 0,
+   "why": "Hoog in de bergen kookt water al bij een lagere temperatuur, omdat de luchtdruk daar lager is.",
+   "hint": "Het is een mooi rond getal."
+  },
+  {
+   "id": "2026-W51-g09",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 1,
+   "q": "Wat zorgt ervoor dat een appel naar beneden valt?",
+   "opts": [
+    "Magnetisme",
+    "Wrijving",
+    "Zwaartekracht",
+    "Elektriciteit"
+   ],
+   "a": 2,
+   "why": "De aarde trekt alles naar zich toe. Dezelfde kracht houdt de maan in haar baan.",
+   "hint": "Op de maan is deze kracht zwakker."
+  },
+  {
+   "id": "2026-W51-g10",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 2,
+   "q": "Waarvoor staat de H in de formule H₂O?",
+   "opts": [
+    "Helium",
+    "Zuurstof",
+    "Koolstof",
+    "Waterstof"
+   ],
+   "a": 3,
+   "why": "Een watermolecuul bestaat uit twee waterstofatomen en één zuurstofatoom. De H komt van het woord hydrogenium.",
+   "hint": "De O is van zuurstof."
+  },
+  {
+   "id": "2026-W51-g11",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 2,
+   "q": "Hoelang doet het licht van de zon er ongeveer over om de aarde te bereiken?",
+   "opts": [
+    "8 minuten",
+    "1 seconde",
+    "1 uur",
+    "1 dag"
+   ],
+   "a": 0,
+   "why": "De zon staat zo’n 150 miljoen kilometer ver weg. Je ziet de zon dus altijd zoals ze ruim 8 minuten geleden was.",
+   "hint": "Ongeveer zo lang als het koken van een hard ei."
+  },
+  {
+   "id": "2026-W51-g12",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 3,
+   "q": "Waar zit in je cellen het meeste DNA?",
+   "opts": [
+    "In het celmembraan",
+    "In de celkern",
+    "In de ribosomen",
+    "In het celvocht"
+   ],
+   "a": 1,
+   "why": "In de celkern ligt bijna al je DNA. Een klein beetje zit in de mitochondriën, de energiefabriekjes van de cel.",
+   "hint": "Denk aan het midden van de cel."
+  },
+  {
+   "id": "2026-W51-g13",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 1,
+   "q": "In welk jaar eindigde de Tweede Wereldoorlog?",
+   "opts": [
+    "1918",
+    "1939",
+    "1950",
+    "1945"
+   ],
+   "a": 3,
+   "why": "Op 5 mei 1945 vieren we de bevrijding van Nederland. In Azië duurde de oorlog tot september van dat jaar.",
+   "hint": "De oorlog duurde in Nederland vijf jaar en begon hier in 1940."
+  },
+  {
+   "id": "2026-W51-g14",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 1,
+   "q": "Waar zat Anne Frank ondergedoken toen ze haar dagboek schreef?",
+   "opts": [
+    "In een achterhuis in Amsterdam",
+    "In een kerk in Utrecht",
+    "Op een boerderij in Drenthe",
+    "In een kasteel in Limburg"
+   ],
+   "a": 0,
+   "why": "Anne zat ruim twee jaar ondergedoken aan de Prinsengracht. Het Achterhuis is nu een museum.",
+   "hint": "Je kunt het huis bezoeken, aan een gracht."
+  },
+  {
+   "id": "2026-W51-g15",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 1,
+   "q": "Wie waren de farao’s?",
+   "opts": [
+    "Soldaten uit Rome",
+    "Koningen van het oude Egypte",
+    "Zeevaarders uit Noorwegen",
+    "Priesters uit Griekenland"
+   ],
+   "a": 1,
+   "why": "Farao’s regeerden duizenden jaren over Egypte. Toetanchamon is beroemd omdat zijn graf in 1922 bijna ongeschonden werd gevonden.",
+   "hint": "Voor sommigen van hen werd een piramide gebouwd."
+  },
+  {
+   "id": "2026-W51-g16",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 2,
+   "q": "Wat gebeurde er op 20 juli 1969?",
+   "opts": [
+    "De Berlijnse Muur viel",
+    "De Titanic zonk",
+    "De eerste mensen landden op de maan",
+    "Het eerste vliegtuig vloog"
+   ],
+   "a": 2,
+   "why": "Neil Armstrong en Buzz Aldrin landden met Apollo 11. In Nederland was het al 21 juli toen Armstrong de eerste stap zette.",
+   "hint": "“Een kleine stap voor een mens…”"
+  },
+  {
+   "id": "2026-W51-g17",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 2,
+   "q": "Waarom is Nelson Mandela wereldberoemd?",
+   "opts": [
+    "Hij streed tegen apartheid in Zuid-Afrika",
+    "Hij ontdekte penicilline",
+    "Hij was de eerste mens op de maan",
+    "Hij leidde India naar onafhankelijkheid"
+   ],
+   "a": 0,
+   "why": "Mandela zat 27 jaar gevangen vanwege zijn strijd tegen apartheid. In 1994 werd hij de eerste zwarte president van zijn land.",
+   "hint": "Hij werd later president van zijn land."
+  },
+  {
+   "id": "2026-W51-g18",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 3,
+   "q": "Wat was de VOC?",
+   "opts": [
+    "Een Franse politieke partij",
+    "Een Nederlandse handelsonderneming",
+    "Een Spaans leger",
+    "Een Engels koningshuis"
+   ],
+   "a": 1,
+   "why": "De Verenigde Oost-Indische Compagnie werd in 1602 opgericht en handelde vooral in Azië. Daarbij hoorden ook geweld en slavernij.",
+   "hint": "Het ging om schepen en specerijen."
+  },
+  {
+   "id": "2026-W51-g19",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 1,
+   "q": "Wie schilderde De Sterrennacht?",
+   "opts": [
+    "Rembrandt van Rijn",
+    "Pablo Picasso",
+    "Vincent van Gogh",
+    "Piet Mondriaan"
+   ],
+   "a": 2,
+   "why": "Hij schilderde dit in 1889, toen hij in een inrichting in Zuid-Frankrijk verbleef. Het hangt nu in New York.",
+   "hint": "Hij schilderde ook zonnebloemen."
+  },
+  {
+   "id": "2026-W51-g20",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 1,
+   "q": "Wie schreef Romeo en Julia?",
+   "opts": [
+    "Charles Dickens",
+    "J.K. Rowling",
+    "Roald Dahl",
+    "William Shakespeare"
+   ],
+   "a": 3,
+   "why": "Shakespeare schreef het toneelstuk rond 1595. Het verhaal wordt nog steeds verfilmd.",
+   "hint": "Een Engelse schrijver van ruim 400 jaar geleden."
+  },
+  {
+   "id": "2026-W51-g21",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 2,
+   "q": "In welk museum hangt de Mona Lisa?",
+   "opts": [
+    "Het Rijksmuseum in Amsterdam",
+    "Het Louvre in Parijs",
+    "Het Prado in Madrid",
+    "Het British Museum in Londen"
+   ],
+   "a": 1,
+   "why": "Leonardo da Vinci begon er rond 1503 aan. Het schilderij is verrassend klein: ongeveer 77 bij 53 centimeter.",
+   "hint": "Voor het museum staat een glazen piramide."
+  },
+  {
+   "id": "2026-W51-g22",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 2,
+   "q": "Uit welk land komt sushi zoals wij die kennen?",
+   "opts": [
+    "China",
+    "Thailand",
+    "Japan",
+    "Vietnam"
+   ],
+   "a": 2,
+   "why": "Sushi betekent niet “rauwe vis”. Het woord verwijst naar de rijst, die met azijn op smaak wordt gebracht.",
+   "hint": "De hoofdstad van dit land is Tokio."
+  },
+  {
+   "id": "2026-W51-g23",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "q": "Bij welke kunststroming hoort Piet Mondriaan met zijn rode, gele en blauwe vlakken?",
+   "opts": [
+    "Impressionisme",
+    "Barok",
+    "Romantiek",
+    "De Stijl"
+   ],
+   "a": 3,
+   "why": "Deze stroming begon in 1917 in Nederland. De kunstenaars gebruikten rechte lijnen en vooral rood, geel, blauw, zwart en wit.",
+   "hint": "De naam bestaat uit twee gewone Nederlandse woorden."
+  },
+  {
+   "id": "2026-W51-g24",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 1,
+   "q": "Wat doet een zorgverzekering?",
+   "opts": [
+    "Een deel van je zorgkosten betalen",
+    "Je huur betalen",
+    "Je belasting regelen",
+    "Je spaargeld bewaren"
+   ],
+   "a": 0,
+   "why": "Iedereen die in Nederland woont of werkt, moet meestal een basisverzekering hebben. Vanaf je 18e betaal je zelf premie.",
+   "hint": "Denk aan het ziekenhuis."
+  },
+  {
+   "id": "2026-W51-g25",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 1,
+   "q": "Wat betekent brutoloon?",
+   "opts": [
+    "Het loon dat je op je rekening krijgt",
+    "Je loon zonder vakantiegeld",
+    "Je loon vóór aftrek van belasting en premies",
+    "Een bonus aan het eind van het jaar"
+   ],
+   "a": 2,
+   "why": "Van je brutoloon gaan belasting en premies af. Wat overblijft is je nettoloon: het bedrag dat je krijgt.",
+   "hint": "Het is het hoogste van de twee bedragen op je loonstrook."
+  },
+  {
+   "id": "2026-W51-g26",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "q": "Wat is het eigen risico bij je zorgverzekering?",
+   "opts": [
+    "De boete als je te laat betaalt",
+    "De maandelijkse premie",
+    "Een extra verzekering voor sporters",
+    "Het bedrag dat je eerst zelf betaalt"
+   ],
+   "a": 3,
+   "why": "Is je eigen risico op, dan betaalt de verzekeraar de rest van de kosten uit de basisverzekering. Een bezoek aan de huisarts telt niet mee.",
+   "hint": "Het gaat om kosten die voor jou zijn."
+  },
+  {
+   "id": "2026-W51-g27",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "q": "Hoeveel leden heeft de Tweede Kamer?",
+   "opts": [
+    "150",
+    "75",
+    "100",
+    "225"
+   ],
+   "a": 0,
+   "why": "Voor een meerderheid zijn 76 stemmen nodig. De Eerste Kamer heeft 75 leden.",
+   "hint": "Het is twee keer zoveel als de Eerste Kamer."
+  },
+  {
+   "id": "2026-W51-g28",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "q": "Wat betekent het als je rood staat bij de bank?",
+   "opts": [
+    "Je rekening is gestolen",
+    "Er staat minder dan nul euro op je rekening",
+    "Je krijgt extra rente van de bank",
+    "Je hebt te veel gespaard"
+   ],
+   "a": 1,
+   "why": "Bij rood staan leen je geld van de bank. Daar betaal je vaak een hoge rente over.",
+   "hint": "Je saldo heeft een minteken."
+  },
+  {
+   "id": "2026-W51-g29",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "q": "Wat kan de Eerste Kamer met een wetsvoorstel doen?",
+   "opts": [
+    "Zelf herschrijven",
+    "Aan de koning verkopen",
+    "Uitvoeren via de politie",
+    "Goedkeuren of afwijzen"
+   ],
+   "a": 3,
+   "why": "De Eerste Kamer controleert wetten nadat de Tweede Kamer voor heeft gestemd. Ze mag een voorstel niet zelf aanpassen.",
+   "hint": "Deze Kamer kan alleen ja of nee zeggen."
+  },
+  {
+   "id": "2026-W51-g30",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 1,
+   "q": "Wat is het grootste dier ter wereld?",
+   "opts": [
+    "De blauwe vinvis",
+    "De Afrikaanse olifant",
+    "De witte haai",
+    "De giraf"
+   ],
+   "a": 0,
+   "why": "Een blauwe vinvis kan rond de 30 meter lang worden. Alleen al zijn tong weegt ongeveer zoveel als een olifant.",
+   "hint": "Het leeft in zee, maar het is geen vis."
+  },
+  {
+   "id": "2026-W51-g31",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 1,
+   "q": "Wat eten reuzenpanda’s vooral?",
+   "opts": [
+    "Vis",
+    "Bamboe",
+    "Honing",
+    "Insecten"
+   ],
+   "a": 1,
+   "why": "Panda’s eten soms wel 12 uur per dag. Er zit weinig voeding in bamboe, dus ze hebben er veel van nodig.",
+   "hint": "Het is een snelgroeiende plant."
+  },
+  {
+   "id": "2026-W51-g32",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 1,
+   "q": "Wat maken bijen van nectar?",
+   "opts": [
+    "Melk",
+    "Zijde",
+    "Honing",
+    "Hars"
+   ],
+   "a": 2,
+   "why": "Bijen bewaren honing als voedsel voor de winter. Ze bestuiven ook veel planten die wij eten.",
+   "hint": "Je doet het op brood of in de thee."
+  },
+  {
+   "id": "2026-W51-g33",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "q": "Hoeveel poten heeft een spin?",
+   "opts": [
+    "8",
+    "6",
+    "10",
+    "12"
+   ],
+   "a": 0,
+   "why": "Spinnen zijn daarom geen insecten. Insecten hebben zes poten.",
+   "hint": "Twee meer dan een insect."
+  },
+  {
+   "id": "2026-W51-g34",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "q": "Wat is het snelste landdier?",
+   "opts": [
+    "Leeuw",
+    "Jachtluipaard",
+    "Struisvogel",
+    "Paard"
+   ],
+   "a": 1,
+   "why": "Een jachtluipaard kan ongeveer 100 kilometer per uur halen. Dat houdt hij maar heel kort vol.",
+   "hint": "Het is een katachtige met vlekken."
+  },
+  {
+   "id": "2026-W51-g35",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "q": "Waarom hebben flamingo’s een roze kleur?",
+   "opts": [
+    "Door de zon",
+    "Door zout water",
+    "Door hun voedsel",
+    "Door koude nachten"
+   ],
+   "a": 2,
+   "why": "In algen en kleine kreeftjes zitten kleurstoffen: carotenoïden. Jonge flamingo’s zijn nog grijs.",
+   "hint": "Je bent wat je eet."
+  },
+  {
+   "id": "2026-W51-g36",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 1,
+   "q": "Wat is het grootste orgaan van je lichaam?",
+   "opts": [
+    "Je lever",
+    "Je hersenen",
+    "Je longen",
+    "Je huid"
+   ],
+   "a": 3,
+   "why": "Je huid beschermt je en helpt je temperatuur te regelen. Bij een volwassene is hij bijna 2 vierkante meter groot.",
+   "hint": "Je kunt het gewoon zien."
+  },
+  {
+   "id": "2026-W51-g37",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 1,
+   "q": "Waarvoor heb je calcium vooral nodig?",
+   "opts": [
+    "Een goede smaak",
+    "Sterke botten en tanden",
+    "Snelle haargroei",
+    "Een scherper gehoor"
+   ],
+   "a": 1,
+   "why": "Bijna al het calcium in je lichaam zit in je botten en tanden. Je vindt het in zuivel, sommige groenten en noten.",
+   "hint": "Melk staat erom bekend."
+  },
+  {
+   "id": "2026-W51-g38",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 2,
+   "q": "Wat is FOMO?",
+   "opts": [
+    "Een soort hoofdpijn",
+    "Een dieet zonder suiker",
+    "De angst om iets leuks te missen",
+    "De angst voor hoogtes"
+   ],
+   "a": 2,
+   "why": "FOMO staat voor “fear of missing out”. Social media kunnen dat gevoel sterker maken.",
+   "hint": "Je krijgt het als je ziet dat anderen een feestje hebben."
+  },
+  {
+   "id": "2026-W51-g39",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 2,
+   "q": "Welk hormoon maakt je lichaam vooral aan als het donker wordt?",
+   "opts": [
+    "Adrenaline",
+    "Insuline",
+    "Testosteron",
+    "Melatonine"
+   ],
+   "a": 3,
+   "why": "Melatonine helpt je slaperig te worden. Fel licht in de avond kan de aanmaak remmen.",
+   "hint": "Je kunt het ook als slaaptablet kopen."
+  },
+  {
+   "id": "2026-W51-g40",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "q": "Wat is het placebo-effect?",
+   "opts": [
+    "Je voelt je beter doordat je verwacht dat iets werkt",
+    "Je wordt verslaafd aan een medicijn",
+    "Je vergeet wat je net hebt gedaan",
+    "Je volgt altijd de groep"
+   ],
+   "a": 0,
+   "why": "Ook een neppil kan klachten zoals pijn verminderen. Daarom vergelijken onderzoekers nieuwe medicijnen vaak met een placebo.",
+   "hint": "Denk aan een pil zonder werkzame stof."
+  },
+  {
+   "id": "2026-W51-g41",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 1,
+   "q": "Hoeveel spelers van één voetbalteam staan bij de aftrap op het veld?",
+   "opts": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "a": 2,
+   "why": "Een team bestaat uit tien veldspelers en een keeper.",
+   "hint": "Het zit in het woord elftal."
+  },
+  {
+   "id": "2026-W51-g42",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 1,
+   "q": "Uit hoeveel ringen bestaat het olympische logo?",
+   "opts": [
+    "4",
+    "6",
+    "7",
+    "5"
+   ],
+   "a": 3,
+   "why": "De ringen staan voor de werelddelen die samenkomen. Het logo werd in 1913 ontworpen.",
+   "hint": "Evenveel als de vingers aan één hand."
+  },
+  {
+   "id": "2026-W51-g43",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 2,
+   "q": "Hoe lang is een marathon ongeveer?",
+   "opts": [
+    "42 kilometer",
+    "21 kilometer",
+    "35 kilometer",
+    "50 kilometer"
+   ],
+   "a": 0,
+   "why": "De officiële afstand is 42,195 kilometer.",
+   "hint": "Een halve marathon is ruim 21 kilometer."
+  },
+  {
+   "id": "2026-W51-g44",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 2,
+   "q": "Welke sport wordt gespeeld op Wimbledon?",
+   "opts": [
+    "Golf",
+    "Tennis",
+    "Hockey",
+    "Cricket"
+   ],
+   "a": 1,
+   "why": "Wimbledon in Londen wordt op gras gespeeld. De spelers moeten er bijna helemaal in het wit gekleed zijn.",
+   "hint": "Je speelt met een racket."
+  },
+  {
+   "id": "2026-W51-g45",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 3,
+   "q": "Welke kleur heeft de trui van de leider in de Tour de France?",
+   "opts": [
+    "Groen",
+    "Roze",
+    "Wit met rode stippen",
+    "Geel"
+   ],
+   "a": 3,
+   "why": "De groene trui hoort bij het puntenklassement en de bolletjestrui bij de bergen.",
+   "hint": "Het is ook de kleur van een citroen."
+  },
+  {
+   "id": "2026-W51-g46",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "Hoe heet de toverschool in de Engelse versie van Harry Potter?",
+   "opts": [
+    "Hogwarts",
+    "Narnia",
+    "Mordor",
+    "Wakanda"
+   ],
+   "a": 0,
+   "why": "J.K. Rowling schreef zeven delen over Harry Potter. Narnia, Mordor en Wakanda komen uit andere verhalen.",
+   "hint": "In het Nederlands heet de school Zweinstein."
+  },
+  {
+   "id": "2026-W51-g47",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "Van welke groep is de hit Dancing Queen?",
+   "opts": [
+    "Queen",
+    "ABBA",
+    "The Beatles",
+    "Coldplay"
+   ],
+   "a": 1,
+   "why": "ABBA brak door met Waterloo, waarmee de groep in 1974 het Songfestival won.",
+   "hint": "De groep komt uit Zweden."
+  },
+  {
+   "id": "2026-W51-g48",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "q": "Welke film gaat over een schip dat in 1912 een ijsberg raakt?",
+   "opts": [
+    "Jaws",
+    "Waterworld",
+    "Titanic",
+    "Finding Nemo"
+   ],
+   "a": 2,
+   "why": "De film uit 1997 won elf Oscars. De hoofdrollen zijn voor Leonardo DiCaprio en Kate Winslet.",
+   "hint": "Jack en Rose zijn de hoofdpersonen."
+  },
+  {
+   "id": "2026-W51-g49",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "q": "Hoeveel snaren heeft een gewone gitaar?",
+   "opts": [
+    "6",
+    "4",
+    "5",
+    "8"
+   ],
+   "a": 0,
+   "why": "Een standaardgitaar heeft zes snaren. Een gewone basgitaar heeft er vier.",
+   "hint": "Twee meer dan een gewone basgitaar."
+  },
+  {
+   "id": "2026-W51-g50",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "Welk bedrijf bedacht Super Mario?",
+   "opts": [
+    "Sony",
+    "Nintendo",
+    "Sega",
+    "Microsoft"
+   ],
+   "a": 1,
+   "why": "Mario verscheen in 1981 voor het eerst in het spel Donkey Kong. Nintendo begon in 1889 als maker van speelkaarten.",
+   "hint": "Dit bedrijf maakt ook de Switch."
+  },
+  {
+   "id": "2026-W51-n01",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 2,
+   "q": "Xandra Velzeboer werd Sportvrouw van het Jaar 2026. Welke sport doet zij?",
+   "opts": [
+    "Zwemmen",
+    "Tennis",
+    "Shorttrack",
+    "Judo"
+   ],
+   "a": 2,
+   "why": "Bij shorttrack schaatsen meerdere rijders tegelijk op een korte, ovale baan.",
+   "hint": "Je hebt er ijs voor nodig.",
+   "date": "2026-12",
+   "source": {
+    "name": "NOC*NSF",
+    "url": "https://www.nocnsf.nl/nieuws/2026/12/winnaars-van-het-nocstarnsf-sportgala-2026-bekend"
+   }
+  },
+  {
+   "id": "2026-W51-n02",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 3,
+   "q": "Wie werd in december 2026 Sportman van het Jaar in Nederland?",
+   "opts": [
+    "Harrie Lavreysen",
+    "Jorrit Bergsma",
+    "Max Verstappen",
+    "Jens van ’t Wout"
+   ],
+   "a": 3,
+   "why": "Jens van ’t Wout is shorttracker. Harrie Lavreysen en Jorrit Bergsma waren ook genomineerd.",
+   "hint": "Net als de Sportvrouw van het Jaar is hij shorttracker.",
+   "date": "2026-12",
+   "source": {
+    "name": "NOC*NSF",
+    "url": "https://www.nocnsf.nl/nieuws/2026/12/winnaars-van-het-nocstarnsf-sportgala-2026-bekend"
+   }
+  },
+  {
+   "id": "2026-W51-n03",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 1,
+   "q": "Wie werd in 2026 wereldkampioen Formule 1?",
+   "opts": [
+    "Max Verstappen",
+    "Kimi Antonelli",
+    "Lando Norris",
+    "Lewis Hamilton"
+   ],
+   "a": 1,
+   "why": "Antonelli had 442 punten, 101 meer dan Max Verstappen. Hij is de jongste wereldkampioen ooit.",
+   "hint": "Een heel jonge coureur uit Italië.",
+   "date": "2026-12-06",
+   "source": {
+    "name": "Grande Prêmio",
+    "url": "https://grandepremio.com/en/f1/f1-2026-final-standings-full-drivers-and-constructors-championships-after-abu-dhabi-gp/"
+   }
+  },
+  {
+   "id": "2026-W51-n04",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 2,
+   "q": "Voor welk team reed Formule 1-kampioen Kimi Antonelli in 2026?",
+   "opts": [
+    "Ferrari",
+    "Red Bull",
+    "Mercedes",
+    "McLaren"
+   ],
+   "a": 2,
+   "why": "Mercedes won ook het kampioenschap voor teams. Ferrari werd daarin tweede.",
+   "hint": "Een Duits automerk met een ster als logo.",
+   "date": "2026-12-06",
+   "source": {
+    "name": "Grande Prêmio",
+    "url": "https://grandepremio.com/en/f1/f1-2026-final-standings-full-drivers-and-constructors-championships-after-abu-dhabi-gp/"
+   }
+  },
+  {
+   "id": "2026-W51-n05",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 1,
+   "q": "Wie won de laatste Formule 1-race van 2026, in Abu Dhabi?",
+   "opts": [
+    "Kimi Antonelli",
+    "George Russell",
+    "Charles Leclerc",
+    "Max Verstappen"
+   ],
+   "a": 3,
+   "why": "Verstappen won de laatste race en werd tweede in het kampioenschap.",
+   "hint": "Hij is Nederlander.",
+   "date": "2026-12-06",
+   "source": {
+    "name": "ArabGT",
+    "url": "https://en.arabgt.com/automotive-industry/abu-dhabi-wraps-up-the-2026-f1-season-with-a-historic-verstappen-victory/"
+   }
+  },
+  {
+   "id": "2026-W51-n06",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 3,
+   "q": "Uit welk land komt Formule 1-kampioen Kimi Antonelli?",
+   "opts": [
+    "Italië",
+    "Finland",
+    "Spanje",
+    "Brazilië"
+   ],
+   "a": 0,
+   "why": "Antonelli komt uit Bologna. Zijn voornaam Kimi klinkt Fins, maar hij is Italiaan.",
+   "hint": "Laat je niet foppen door zijn voornaam.",
+   "date": "2026-12-06",
+   "source": {
+    "name": "Sports324",
+    "url": "https://sports324.com/f1-season-review-final-standings-antonelli-champion-abu-dhabi/"
+   }
+  },
+  {
+   "id": "2026-W51-n07",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 1,
+   "q": "Welke Engelse voetballer won in oktober 2026 de Ballon d’Or?",
+   "opts": [
+    "Jude Bellingham",
+    "Bukayo Saka",
+    "Harry Kane",
+    "Phil Foden"
+   ],
+   "a": 2,
+   "why": "Hij was de eerste Engelsman in 25 jaar die de prijs won. Kylian Mbappé en Lamine Yamal eindigden achter hem.",
+   "hint": "Een spits die bij Tottenham doorbrak.",
+   "date": "2026-10-26",
+   "source": {
+    "name": "Olympics.com",
+    "url": "https://www.olympics.com/en/news/ballon-dor-2026-harry-kane-alexia-putellas-full-list-of-winners"
+   }
+  },
+  {
+   "id": "2026-W51-n08",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 2,
+   "q": "Wie won in oktober 2026 de Ballon d’Or bij de vrouwen?",
+   "opts": [
+    "Aitana Bonmatí",
+    "Vivianne Miedema",
+    "Ewa Pajor",
+    "Alexia Putellas"
+   ],
+   "a": 3,
+   "why": "De Spaanse Putellas won de prijs voor de derde keer. Daarvoor won Aitana Bonmatí drie jaar op rij.",
+   "hint": "Ze won ook al in 2021 en 2022.",
+   "date": "2026-10-26",
+   "source": {
+    "name": "Olympics.com",
+    "url": "https://www.olympics.com/en/news/ballon-dor-2026-harry-kane-alexia-putellas-full-list-of-winners"
+   }
+  },
+  {
+   "id": "2026-W51-n09",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 3,
+   "q": "In welke stad werd de Ballon d’Or in 2026 uitgereikt?",
+   "opts": [
+    "Londen",
+    "Parijs",
+    "Madrid",
+    "Milaan"
+   ],
+   "a": 0,
+   "why": "De 70e uitreiking was in het London Palladium, een beroemd theater.",
+   "hint": "De Big Ben staat er.",
+   "date": "2026-10-26",
+   "source": {
+    "name": "Ballon d’Or",
+    "url": "https://ballondor.com/news/posts/who-won-the-ballon-dor-2026-and-all-the-ranking-points-reactions"
+   }
+  },
+  {
+   "id": "2026-W51-n10",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 1,
+   "q": "Het Van Dale Woord van het Jaar 2026 is “koeltekaart”. Wat staat er op zo’n kaart?",
+   "opts": [
+    "De beste ijssalons van Nederland",
+    "Plekken waar je kunt afkoelen bij hitte",
+    "De route van de Elfstedentocht",
+    "Winkels met goedkope koelkasten"
+   ],
+   "a": 1,
+   "why": "Van Dale koos het woord omdat het in de hete zomer van 2026 voor het eerst op grote schaal werd gebruikt.",
+   "hint": "Handig tijdens een hittegolf.",
+   "date": "2026-12",
+   "source": {
+    "name": "Nederlands Dagblad",
+    "url": "https://nd.nl/cultuur/cultuur/1342647/koeltekaart-gekozen-tot-van-dale-woord-van-het-jaar-2026-vzdc78"
+   }
+  },
+  {
+   "id": "2026-W51-n11",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "Welk nummer staat op 1 in de Top 2000 van 2026?",
+   "opts": [
+    "Hotel California",
+    "Imagine",
+    "Piano Man",
+    "Bohemian Rhapsody"
+   ],
+   "a": 3,
+   "why": "Het nummer staat voor de 23e keer bovenaan. Het komt uit 1975 en duurt bijna zes minuten.",
+   "hint": "Het is van de band Queen.",
+   "date": "2026-12",
+   "source": {
+    "name": "Hitnoteringen",
+    "url": "https://www.hitnoteringen.nl/hitlijsten/top-2000/2026"
+   }
+  },
+  {
+   "id": "2026-W51-n12",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "Met wie zingt Olivia Dean “Rein Me In”, de hoogste nieuwkomer in de Top 2000 van 2026?",
+   "opts": [
+    "Sam Fender",
+    "Harry Styles",
+    "Ed Sheeran",
+    "Lewis Capaldi"
+   ],
+   "a": 0,
+   "why": "Het nummer kwam binnen op plek 90. In totaal waren er 78 nieuwkomers.",
+   "hint": "Een zanger uit het noordoosten van Engeland.",
+   "date": "2026-12",
+   "source": {
+    "name": "Hofstad Radio",
+    "url": "https://www.hofstadradio.com/sam-fender-en-olivia-dean-hoogste-binnenkomer-in-top-2000/"
+   }
+  },
+  {
+   "id": "2026-W51-n13",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "q": "Welk land won het Junior Songfestival 2026?",
+   "opts": [
+    "Nederland",
+    "Armenië",
+    "Polen",
+    "Frankrijk"
+   ],
+   "a": 1,
+   "why": "Naré won met het liedje “Boo!”. Het was de derde zege voor Armenië.",
+   "hint": "De hoofdstad van dit land is Jerevan.",
+   "date": "2026-10-24",
+   "source": {
+    "name": "Eurovoix",
+    "url": "https://eurovoix.com/2026/10/24/armenia-win-the-junior-eurovision-song-contest-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n14",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "q": "Het Junior Songfestival 2026 was op een eiland in de Middellandse Zee. In welk land was dat?",
+   "opts": [
+    "Cyprus",
+    "IJsland",
+    "Malta",
+    "Ierland"
+   ],
+   "a": 2,
+   "why": "Malta is een van de kleinste landen van Europa. Er worden Maltees en Engels gesproken.",
+   "hint": "De hoofdstad is Valletta.",
+   "date": "2026-10-24",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Junior_Eurovision_Song_Contest_2026"
+   }
+  },
+  {
+   "id": "2026-W51-n15",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "q": "In welk land was de klimaattop COP31 in november 2026?",
+   "opts": [
+    "Turkije",
+    "Griekenland",
+    "Brazilië",
+    "Egypte"
+   ],
+   "a": 0,
+   "why": "De top was in Antalya, een stad die veel Nederlanders van vakantie kennen. Een jaar eerder was de top in Brazilië.",
+   "hint": "De top was in de badplaats Antalya.",
+   "date": "2026-11-22",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference"
+   }
+  },
+  {
+   "id": "2026-W51-n16",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "q": "Hoe eindigde de klimaattop COP31 in Antalya?",
+   "opts": [
+    "Met een wereldwijd verbod op olie",
+    "Zonder groot eindakkoord",
+    "Met een verbod op vliegen",
+    "De top ging niet door"
+   ],
+   "a": 1,
+   "why": "De landen werden het niet eens over één groot akkoord. Er kwamen wel kleinere besluiten.",
+   "hint": "De landen kwamen er samen niet helemaal uit.",
+   "date": "2026-11-22",
+   "source": {
+    "name": "Lexology",
+    "url": "https://www.lexology.com/library/detail.aspx?g=3ee24691-ff7a-4e4b-9e48-e741d316d270"
+   }
+  },
+  {
+   "id": "2026-W51-n17",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "Welk programma won de Gouden Televizier-Ring 2026?",
+   "opts": [
+    "Wie is de Mol?",
+    "Kassa",
+    "De Bondgenoten",
+    "Woeste Grond"
+   ],
+   "a": 2,
+   "why": "Het programma versloeg Kassa en Woeste Grond. Het was de eerste keer dat het genomineerd was.",
+   "hint": "Een realityprogramma van SBS6.",
+   "date": "2026-10-08",
+   "source": {
+    "name": "AVROTROS",
+    "url": "https://www.avrotros.nl/article/dit-zijn-de-winnaars-va-gouden-televizier-ring-2026~1645/"
+   }
+  },
+  {
+   "id": "2026-W51-n18",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "q": "Wie won in 2026 de Televizier-prijs voor beste presentator?",
+   "opts": [
+    "Ruben Nicolai",
+    "Arjen Lubach",
+    "Chantal Janzen",
+    "Jan Versteegh"
+   ],
+   "a": 3,
+   "why": "Het was een dubbel feest: op dezelfde avond won De Bondgenoten ook de hoofdprijs.",
+   "hint": "Hij presenteert De Bondgenoten.",
+   "date": "2026-10-08",
+   "source": {
+    "name": "Weekblad Party",
+    "url": "https://weekbladparty.nl/dit-zijn-alle-winnaars-van-het-gouden-televizier-ring-gala-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n19",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "Welke producent kreeg in 2026 de Oeuvre Award op het Televizier-Ring Gala?",
+   "opts": [
+    "John de Mol",
+    "Joop van den Ende",
+    "Reinout Oerlemans",
+    "Ivo Niehe"
+   ],
+   "a": 1,
+   "why": "Hij was de eerste persoon van achter de schermen die deze prijs kreeg.",
+   "hint": "Hij is ook bekend van grote musicals.",
+   "date": "2026-10-08",
+   "source": {
+    "name": "AVROTROS",
+    "url": "https://www.avrotros.nl/article/dit-zijn-de-winnaars-va-gouden-televizier-ring-2026~1645/"
+   }
+  },
+  {
+   "id": "2026-W51-n20",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "q": "Navi Pillay won de Nobelprijs voor de Vrede 2026. Uit welk land komt zij?",
+   "opts": [
+    "India",
+    "Kenia",
+    "Zuid-Afrika",
+    "Australië"
+   ],
+   "a": 2,
+   "why": "Pillay is jurist en zette zich in voor vrede en internationaal recht. Ze is de eerste vrouw uit haar land met deze prijs.",
+   "hint": "Nelson Mandela kwam er ook vandaan.",
+   "date": "2026-10",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Nobel_Peace_Prize"
+   }
+  },
+  {
+   "id": "2026-W51-n21",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "q": "In welke stad werd op 10 december 2026 de Nobelprijs voor de Vrede uitgereikt?",
+   "opts": [
+    "Stockholm",
+    "Genève",
+    "Den Haag",
+    "Oslo"
+   ],
+   "a": 3,
+   "why": "Alleen de Vredesprijs wordt in Noorwegen uitgereikt. De andere Nobelprijzen worden in Stockholm uitgereikt.",
+   "hint": "Het is de hoofdstad van Noorwegen.",
+   "date": "2026-12-10",
+   "source": {
+    "name": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/all-nobel-prizes-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n22",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "q": "Anne Carson won de Nobelprijs voor de Literatuur 2026. Uit welk land komt zij?",
+   "opts": [
+    "Canada",
+    "Ierland",
+    "Verenigde Staten",
+    "Nieuw-Zeeland"
+   ],
+   "a": 0,
+   "why": "Carson speelt in haar werk met verhalen uit de klassieke oudheid.",
+   "hint": "Op de vlag staat een esdoornblad.",
+   "date": "2026-10",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Nobel_Prize_in_Literature"
+   }
+  },
+  {
+   "id": "2026-W51-n23",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 2,
+   "q": "De Nobelprijs voor de Geneeskunde 2026 ging over optogenetica. Waarmee stuur je daarbij zenuwcellen aan?",
+   "opts": [
+    "Geluid",
+    "Magneten",
+    "Licht",
+    "Warm water"
+   ],
+   "a": 2,
+   "why": "Onderzoekers maken cellen gevoelig voor licht. Zo kunnen ze precies bestuderen wat zenuwcellen doen.",
+   "hint": "Opto heeft met zien te maken, net als opticien.",
+   "date": "2026-10",
+   "source": {
+    "name": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/all-nobel-prizes-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n24",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 3,
+   "q": "De Nobelprijs voor de Natuurkunde 2026 ging over de detector IceCube. Waar staat die?",
+   "opts": [
+    "Op de Noordpool",
+    "In de Sahara",
+    "Op de maan",
+    "Op de Zuidpool"
+   ],
+   "a": 3,
+   "why": "IceCube zit diep in het ijs van Antarctica. Het vangt sporen op van neutrino’s: piepkleine deeltjes die bijna overal doorheen vliegen.",
+   "hint": "Pinguïns leven op hetzelfde continent.",
+   "date": "2026-10",
+   "source": {
+    "name": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/all-nobel-prizes-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n25",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 3,
+   "q": "De Nobelprijs voor de Scheikunde 2026 ging over spiegelbeeldmoleculen. Waarmee kun je die goed vergelijken?",
+   "opts": [
+    "Je linker- en rechterhand",
+    "Twee druppels water",
+    "Een kip en een ei",
+    "Een slot en een deur"
+   ],
+   "a": 0,
+   "why": "Je handen lijken op elkaar, maar een linkerhandschoen past niet rechts. Bij medicijnen kan zo’n verschil heel belangrijk zijn.",
+   "hint": "Kijk eens naar je eigen lichaam.",
+   "date": "2026-10",
+   "source": {
+    "name": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/all-nobel-prizes-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n26",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "Wie was in 2026 de meest gestreamde artiest op Spotify in Nederland?",
+   "opts": [
+    "Frenna",
+    "Lil Kleine",
+    "Ronnie Flex",
+    "Snelle"
+   ],
+   "a": 1,
+   "why": "Frenna werd tweede en Ronnie Flex derde. Er stonden 22 Nederlandse artiesten in de top 50.",
+   "hint": "Zijn naam zegt dat hij niet groot is.",
+   "date": "2026-12-02",
+   "source": {
+    "name": "Marie Claire",
+    "url": "https://marieclaire.nl/artikel/711933/spotify-wrapped-2026-meest-gestreamde-artiesten-liedjes-podcasts-nederland"
+   }
+  },
+  {
+   "id": "2026-W51-n27",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "q": "Van wie is “I Just Might”, het meest gestreamde nummer van 2026 op Spotify in Nederland?",
+   "opts": [
+    "Justin Bieber",
+    "The Weeknd",
+    "Drake",
+    "Bruno Mars"
+   ],
+   "a": 3,
+   "why": "Olivia Dean werd tweede met “Man I Need”. Daarna kwam “Moët Dat Nou” van Robert van Hemert en Donnie.",
+   "hint": "Zijn achternaam is ook een planeet.",
+   "date": "2026-12-02",
+   "source": {
+    "name": "Marie Claire",
+    "url": "https://marieclaire.nl/artikel/711933/spotify-wrapped-2026-meest-gestreamde-artiesten-liedjes-podcasts-nederland"
+   }
+  },
+  {
+   "id": "2026-W51-n28",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "q": "Wie was in 2026 wereldwijd de populairste artiest op Spotify?",
+   "opts": [
+    "Bad Bunny",
+    "Taylor Swift",
+    "Drake",
+    "Ariana Grande"
+   ],
+   "a": 0,
+   "why": "Hij komt uit Puerto Rico en zingt vooral in het Spaans. Drake en Taylor Swift kwamen na hem.",
+   "hint": "Hij heeft een dier in zijn naam.",
+   "date": "2026-12-02",
+   "source": {
+    "name": "Spotify",
+    "url": "https://spotify-nl.pr.co/277334-spotify-onthult-wrapped-2026-dit-zijn-de-best-beluisterde-artiesten-en-nummers/"
+   }
+  },
+  {
+   "id": "2026-W51-n29",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "Welke podcast werd in 2026 het meest beluisterd op Spotify in Nederland?",
+   "opts": [
+    "Maarten van Rossem",
+    "Geuze & Gorgels",
+    "De Dag",
+    "NRC Vandaag"
+   ],
+   "a": 1,
+   "why": "De podcast is genoemd naar de achternamen van Monica Geuze en Kaj Gorgels.",
+   "hint": "De makers heten Monica en Kaj.",
+   "date": "2026-12-02",
+   "source": {
+    "name": "Podcast Luisteren",
+    "url": "https://podcastluisteren.nl/artikelen/spotify-wrapped-podcasts"
+   }
+  },
+  {
+   "id": "2026-W51-n30",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 1,
+   "q": "Welke partij won de Amerikaanse verkiezingen voor het Congres in november 2026?",
+   "opts": [
+    "De Republikeinen",
+    "De Groenen",
+    "De Democraten",
+    "De Liberalen"
+   ],
+   "a": 2,
+   "why": "De Democraten kregen de meerderheid in het Huis van Afgevaardigden en in de Senaat.",
+   "hint": "Het is niet de partij van president Trump.",
+   "date": "2026-11-03",
+   "source": {
+    "name": "U.S. News",
+    "url": "https://www.usnews.com/news/national-news/articles/2026-midterm-results-which-races-are-still-undecided"
+   }
+  },
+  {
+   "id": "2026-W51-n31",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "q": "Wat konden Amerikanen bij de verkiezingen van november 2026 níét kiezen?",
+   "opts": [
+    "Een nieuwe president",
+    "Leden van de Senaat",
+    "Leden van het Huis van Afgevaardigden",
+    "Gouverneurs"
+   ],
+   "a": 0,
+   "why": "Dit waren midterms: verkiezingen halverwege de termijn van de president. Die wordt eens in de vier jaar gekozen.",
+   "hint": "Deze verkiezingen zijn halverwege een termijn van vier jaar.",
+   "date": "2026-11-03",
+   "source": {
+    "name": "WBAL-TV",
+    "url": "https://www.wbaltv.com/article/2026-midterm-election-results-united-states/74276209"
+   }
+  },
+  {
+   "id": "2026-W51-n32",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "q": "Wie won in oktober 2026 de presidentsverkiezingen in Brazilië?",
+   "opts": [
+    "Flávio Bolsonaro",
+    "Lula da Silva",
+    "Javier Milei",
+    "Gabriel Boric"
+   ],
+   "a": 1,
+   "why": "Lula won met ruim 51 procent van de stemmen. Het wordt zijn vierde termijn als president.",
+   "hint": "Hij was al president.",
+   "date": "2026-10-25",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/10/25/nx-s1-6016299/brazil-lula-bolsonaro-election"
+   }
+  },
+  {
+   "id": "2026-W51-n33",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "q": "Flávio Bolsonaro verloor in oktober 2026 de verkiezingen in Brazilië. Van wie is hij familie?",
+   "opts": [
+    "Van voetballer Pelé",
+    "Van de paus",
+    "Van een oud-president",
+    "Van zangeres Anitta"
+   ],
+   "a": 2,
+   "why": "Flávio is een zoon van Jair Bolsonaro, die van 2019 tot en met 2022 president was.",
+   "hint": "Zijn vader had vroeger de baan die hij zelf wilde.",
+   "date": "2026-10-25",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/10/25/nx-s1-6016299/brazil-lula-bolsonaro-election"
+   }
+  },
+  {
+   "id": "2026-W51-n34",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "q": "Wie volgde in december 2026 Benjamin Netanyahu op als premier van Israël?",
+   "opts": [
+    "Yair Lapid",
+    "Benny Gantz",
+    "Naftali Bennett",
+    "Gadi Eisenkot"
+   ],
+   "a": 3,
+   "why": "Hij won op 10 december een stemming in het parlement, met 58 stemmen voor en 50 tegen.",
+   "hint": "Hij leidt de partij Yashar.",
+   "date": "2026-12-10",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+   }
+  },
+  {
+   "id": "2026-W51-n35",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "Welke game brak in november 2026 het verkooprecord voor een eerste dag?",
+   "opts": [
+    "Minecraft 2",
+    "GTA VI",
+    "FIFA 27",
+    "Fortnite 2"
+   ],
+   "a": 1,
+   "why": "Volgens de maker leverde de game op de eerste dag 3,79 miljard dollar op.",
+   "hint": "Het vorige deel kwam al in 2013 uit.",
+   "date": "2026-11-19",
+   "source": {
+    "name": "ABC News",
+    "url": "https://abcnews.com/GMA/Culture/grand-theft-auto-vi-breaks-1st-day-sales-record/story?id=138328412"
+   }
+  },
+  {
+   "id": "2026-W51-n36",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "q": "Welke studio maakte GTA VI?",
+   "opts": [
+    "Ubisoft",
+    "Nintendo",
+    "Rockstar Games",
+    "Electronic Arts"
+   ],
+   "a": 2,
+   "why": "Deze studio maakt ook Red Dead Redemption en is onderdeel van Take-Two.",
+   "hint": "De naam past ook bij een beroemde muzikant.",
+   "date": "2026-11-19",
+   "source": {
+    "name": "Take-Two",
+    "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+   }
+  },
+  {
+   "id": "2026-W51-n37",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "Welke game won op The Game Awards 2026 de prijs voor beste vormgeving?",
+   "opts": [
+    "Resident Evil Requiem",
+    "007 First Light",
+    "GTA VI",
+    "The Legend of Zelda: Ocarina of Time"
+   ],
+   "a": 3,
+   "why": "GTA VI won acht van zijn negen nominaties. Alleen deze prijs ging naar Zelda.",
+   "hint": "Het is een game van Nintendo.",
+   "date": "2026-12-10",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+   }
+  },
+  {
+   "id": "2026-W51-n38",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 2,
+   "q": "Dario Amodei werd TIME’s Persoon van het Jaar 2026. Waar houdt zijn bedrijf zich mee bezig?",
+   "opts": [
+    "Kunstmatige intelligentie",
+    "Elektrische auto’s",
+    "Snelle mode",
+    "Ruimtereizen"
+   ],
+   "a": 0,
+   "why": "Amodei leidt het AI-bedrijf Anthropic. TIME noemde ook zijn waarschuwingen voor de risico’s van AI.",
+   "hint": "Denk aan chatbots.",
+   "date": "2026-12-10",
+   "source": {
+    "name": "ABC News",
+    "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+   }
+  },
+  {
+   "id": "2026-W51-n39",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 2,
+   "q": "“Slopaganda” is het Oxford Woord van het Jaar 2026. Wat betekent het?",
+   "opts": [
+    "Reclame voor slow food",
+    "Een politieke slogan op kleding",
+    "Slechte propaganda gemaakt met AI",
+    "Muziek zonder zang"
+   ],
+   "a": 2,
+   "why": "Het is een mix van “slop”, oftewel rommel, en “propaganda”. Het wordt online op grote schaal verspreid.",
+   "hint": "Het begint met slop: online rommel.",
+   "date": "2026-12-01",
+   "source": {
+    "name": "Oxford University Press",
+    "url": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n40",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 2,
+   "q": "Welk gewone Engelse woord koos Cambridge Dictionary als Woord van het Jaar 2026?",
+   "opts": [
+    "Robot",
+    "Summer",
+    "Money",
+    "Human"
+   ],
+   "a": 3,
+   "why": "Het betekent mens of menselijk. Door AI waarderen mensen echt contact en creativiteit juist meer.",
+   "hint": "Het is precies wat AI niet is.",
+   "date": "2026-11-18",
+   "source": {
+    "name": "Cambridge Dictionary",
+    "url": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/"
+   }
+  },
+  {
+   "id": "2026-W51-n41",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "q": "Merriam-Webster koos “agency” als woord van 2026. Wat wordt daarmee bedoeld?",
+   "opts": [
+    "Zelf kunnen kiezen en handelen",
+    "Een reis boeken",
+    "Geheim agent zijn",
+    "Altijd haast hebben"
+   ],
+   "a": 0,
+   "why": "“Agency” kan ook bureau betekenen. Hier gaat het om zelf de regie hebben, iets wat door slimme AI extra speelt.",
+   "hint": "Het gaat om de baas zijn over je eigen leven.",
+   "date": "2026-12",
+   "source": {
+    "name": "Yahoo News",
+    "url": "https://www.yahoo.com/news/us/article/merriam-websters-2026-word-of-the-year-is-agency-heres-why-092933997.html"
+   }
+  },
+  {
+   "id": "2026-W51-n42",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 1,
+   "q": "Welk klein dier werd in december 2026 als nieuwe soort beschreven in de Verenigde Staten?",
+   "opts": [
+    "Een wolf",
+    "Een spitsmuis",
+    "Een beer",
+    "Een bever"
+   ],
+   "a": 1,
+   "why": "Het was de eerste nieuwe landzoogdiersoort in de VS in ruim tachtig jaar. Het dier leeft in de bergen van Colorado.",
+   "hint": "Het heeft een puntige snuit.",
+   "date": "2026-12-14",
+   "source": {
+    "name": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/nieuwe-zoogdiersoort-gevonden-vs-na-80-jaar/"
+   }
+  },
+  {
+   "id": "2026-W51-n43",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "q": "Hoe zwaar is de nieuwe spitsmuis uit Colorado ongeveer?",
+   "opts": [
+    "Ongeveer 100 gram",
+    "Ongeveer 500 gram",
+    "Ongeveer 1 kilo",
+    "Hooguit 3 gram"
+   ],
+   "a": 3,
+   "why": "Het diertje weegt 1,1 tot 3 gram en is 7 tot 9 centimeter lang.",
+   "hint": "Lichter dan een suikerklontje.",
+   "date": "2026-12-14",
+   "source": {
+    "name": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/nieuwe-zoogdiersoort-gevonden-vs-na-80-jaar/"
+   }
+  },
+  {
+   "id": "2026-W51-n44",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 3,
+   "q": "Andreas Almgren won in november 2026 de marathon van New York. Uit welk land komt hij?",
+   "opts": [
+    "Zweden",
+    "Kenia",
+    "Ethiopië",
+    "Noorwegen"
+   ],
+   "a": 0,
+   "why": "Het was zijn eerste marathon ooit. Hij liep 2 uur, 6 minuten en 1 seconde.",
+   "hint": "IKEA komt er ook vandaan.",
+   "date": "2026-11-01",
+   "source": {
+    "name": "NBC Sports",
+    "url": "https://www.nbcsports.com/olympics/news/new-york-city-marathon-2026-andreas-almgren-sheila-chepkirui"
+   }
+  },
+  {
+   "id": "2026-W51-n45",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "q": "Over welk onderwerp nam de Tweede Kamer vlak voor kerst 2026 een belangrijke wet aan?",
+   "opts": [
+    "Vuurwerk",
+    "Stikstof",
+    "Voetbal",
+    "Schooluniformen"
+   ],
+   "a": 1,
+   "why": "De wet stelt doelen voor minder uitstoot per sector. De Eerste Kamer moet er nog over stemmen.",
+   "hint": "Het gaat over uitstoot, onder meer van boeren en verkeer.",
+   "date": "2026-12",
+   "source": {
+    "name": "Nieuwsgrazer",
+    "url": "https://www.nieuwsgrazer.nl/artikel/tweede-kamer-steunt-eerste-stikstofwet-met-42-tot-46-procent-minder-uitstoot-in-2035"
+   }
+  },
+  {
+   "id": "2026-W51-n46",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 1,
+   "q": "NASA bereidde in december 2026 de missie Artemis III voor. Waar moeten met het Artemis-programma weer mensen landen?",
+   "opts": [
+    "Op Mars",
+    "Op Jupiter",
+    "Op de maan",
+    "Op Venus"
+   ],
+   "a": 2,
+   "why": "Artemis III blijft nog in een baan om de aarde om maanlanders te testen. De landing staat gepland voor Artemis IV.",
+   "hint": "Er liepen al mensen tussen 1969 en 1972.",
+   "date": "2026-12",
+   "source": {
+    "name": "FlightGlobal",
+    "url": "https://www.flightglobal.com/aerospace/2026/12/nasa-prepares-to-roll-out-artemis-iii-vehicle-to-launch-pad/"
+   }
+  },
+  {
+   "id": "2026-W51-n47",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "Welke superheldenfilm kwam op 18 december 2026 uit, tegelijk met Dune: Part Three?",
+   "opts": [
+    "Avengers: Doomsday",
+    "Black Panther 3",
+    "Wonder Woman 3",
+    "Deadpool 4"
+   ],
+   "a": 0,
+   "why": "De dubbele première kreeg de bijnaam “Dunesday”. De voorpremières brachten in Amerika een record op.",
+   "hint": "Een heel team van helden.",
+   "date": "2026-12-18",
+   "source": {
+    "name": "Deadline",
+    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+   }
+  },
+  {
+   "id": "2026-W51-n48",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 1,
+   "q": "Remco Evenepoel werd weer Sportman van het Jaar in België. Welke sport doet hij?",
+   "opts": [
+    "Voetbal",
+    "Wielrennen",
+    "Tennis",
+    "Schaatsen"
+   ],
+   "a": 1,
+   "why": "Het was zijn zesde trofee. Daarmee evenaarde hij de legendarische Eddy Merckx.",
+   "hint": "Je hebt er een helm en twee wielen voor nodig.",
+   "date": "2026-12-16",
+   "source": {
+    "name": "Sporza",
+    "url": "https://sporza.be/nl/2026/12/16/liveblog-sportgala-vanavond-kennen-we-de-sportman-en-de-sportvrouw-van-het-jaar~1797415386978/"
+   }
+  },
+  {
+   "id": "2026-W51-n49",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "q": "De termijn van António Guterres loopt tot en met 31 december 2026. Welke organisatie leidt hij?",
+   "opts": [
+    "De Europese Unie",
+    "De NAVO",
+    "De Verenigde Naties",
+    "De FIFA"
+   ],
+   "a": 2,
+   "why": "Half december 2026 was er nog geen opvolger. De Veiligheidsraad moet het eerst eens worden over een kandidaat.",
+   "hint": "Bijna alle landen ter wereld zijn lid.",
+   "date": "2026-12",
+   "source": {
+    "name": "The Tribune",
+    "url": "https://www.tribuneindia.com/news/comment/uncertainty-over-new-un-secretary-general"
+   }
+  },
+  {
+   "id": "2026-W51-n50",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "q": "“Sunrise on the Reaping” stond begin december 2026 bovenaan in de Amerikaanse bioscopen. Bij welke filmreeks hoort hij?",
+   "opts": [
+    "Harry Potter",
+    "Twilight",
+    "Star Wars",
+    "The Hunger Games"
+   ],
+   "a": 3,
+   "why": "De film speelt 24 jaar vóór de eerste film. Je ziet hoe de jonge Haymitch de Spelen meemaakt.",
+   "hint": "Katniss is de bekendste heldin van deze reeks.",
+   "date": "2026-12-06",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_2026_box_office_number-one_films_in_the_United_States"
+   }
+  }
+ ]
+}

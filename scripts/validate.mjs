@@ -1,0 +1,72 @@
+// Keurt weekpakketten. Gebruik: node scripts/validate.mjs [2027-W01]   (zonder week: alles)
+import fs from 'node:fs';
+import vm from 'node:vm';
+
+const root = new URL('../', import.meta.url);
+const read = p => fs.readFileSync(new URL(p, root), 'utf8');
+const CATS = ['Wereld', 'Wetenschap', 'Geschiedenis', 'Kunst & cultuur', 'Geld & maatschappij', 'Natuur & dieren', 'Mens & gedrag', 'Sport', 'Muziek, film & games'];
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim();
+const errors = [];
+const { weeks } = JSON.parse(read('weeks/index.json'));
+const only = process.argv[2];
+if (only && !weeks.includes(only)) errors.push(`${only} staat niet in weeks/index.json`);
+if (new Set(weeks).size !== weeks.length) errors.push('weeks/index.json bevat dubbele weken');
+if ([...weeks].sort().reverse().join() !== weeks.join()) errors.push('weeks/index.json: nieuwste week moet bovenaan staan');
+
+// Elke vraag mag maar één keer voorkomen, ook in eerdere weken en de startset.
+const seen = new Map(), ids = new Set();
+const box = { window: {} };
+vm.runInNewContext(read('questions.js'), box);
+for (const q of box.window.QUESTIONS) seen.set(norm(q.q), 'questions.js');
+
+for (const week of [...weeks].reverse()) {
+  const err = m => { if (!only || only === week) errors.push(`${week}: ${m}`); };
+  let pack;
+  try { pack = JSON.parse(read(`weeks/${week}.json`)); } catch (e) { errors.push(`${week}: ${e.message}`); continue; }
+  if (!/^\d{4}-W\d{2}$/.test(week) || pack.week !== week) err('weeknummer klopt niet');
+  const pub = new Date(pack.published);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(pack.published || '') || isNaN(pub)) { err('published moet JJJJ-MM-DD zijn'); continue; }
+  const from = new Date(pub);
+  from.setUTCMonth(from.getUTCMonth() - 3);
+
+  const qs = Array.isArray(pack.questions) ? pack.questions : [];
+  const count = f => qs.filter(f).length;
+  if (qs.length !== 100) err(`${qs.length} vragen in plaats van 100`);
+  if (count(q => q.type === 'algemeen') !== 50 || count(q => q.type === 'actueel') !== 50) err('moet 50 algemeen en 50 actueel zijn');
+  if (count(q => q.level === 1) < 30) err('minstens 30 vragen van niveau 1 nodig');
+  if (count(q => q.level === 3) > 30) err('hooguit 30 vragen van niveau 3');
+  for (let i = 0; i < 4; i++) if (count(q => q.a === i) > 40) err(`antwoord ${'ABCD'[i]} is te vaak het goede`);
+
+  for (const q of qs) {
+    const bad = m => err(`${q.id}: ${m}`);
+    if (!q.id?.startsWith(week + '-') || ids.has(q.id)) bad('id ontbreekt, is dubbel of hoort bij een andere week');
+    ids.add(q.id);
+    if (!CATS.includes(q.cat)) bad(`onbekende categorie ${q.cat}`);
+    if (![1, 2, 3].includes(q.level)) bad('niveau moet 1, 2 of 3 zijn');
+    for (const k of ['q', 'why', 'hint']) if (typeof q[k] !== 'string' || q[k].trim().length < 5) bad(`${k} ontbreekt`);
+    if ((q.q || '').length > 150) bad('vraag is langer dan 150 tekens');
+    if ((q.why || '').length > 260) bad('uitleg is langer dan 260 tekens');
+    if (!Array.isArray(q.opts) || q.opts.length !== 4 || new Set(q.opts.map(norm)).size !== 4) bad('4 verschillende antwoorden nodig');
+    else if (!Number.isInteger(q.a) || !q.opts[q.a]) bad('a moet 0 t/m 3 zijn');
+    else {
+      const answer = norm(q.opts[q.a]);
+      if (answer.length > 3 && norm(q.hint || '').includes(answer)) bad('hint verklapt het antwoord');
+    }
+    const key = norm(q.q || '');
+    if (seen.has(key)) bad(`vraag bestaat al (${seen.get(key)})`);
+    seen.set(key, q.id);
+    if (q.type === 'actueel') {
+      const m = /^(\d{4})-(\d{2})(-\d{2})?$/.exec(q.date || '');
+      if (!m) bad('date moet JJJJ-MM-DD of JJJJ-MM zijn');
+      else {
+        const start = new Date(m[3] ? q.date : `${q.date}-01`);
+        const end = m[3] ? start : new Date(Date.UTC(+m[1], +m[2], 0));
+        if (isNaN(start) || start > pub || end < from) bad(`datum ${q.date} valt buiten de laatste 3 maanden`);
+      }
+      if (!q.source?.name || !/^https:\/\/\S+\.\S+/.test(q.source?.url || '')) bad('bron ontbreekt');
+    }
+  }
+}
+
+if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+console.log(`Goedgekeurd: ${only || `${weeks.length} week/weken`}`);
