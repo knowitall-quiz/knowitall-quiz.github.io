@@ -41,8 +41,9 @@ for (const week of [...weeks].reverse()) {
   const count = f => qs.filter(f).length;
   if (qs.length !== 100) err(`${qs.length} vragen in plaats van 100`);
   if (count(q => q.type === 'algemeen') !== 50 || count(q => q.type === 'actueel') !== 50) err('moet 50 algemeen en 50 actueel zijn');
-  if (count(q => q.level === 1) < 30) err('minstens 30 vragen van niveau 1 nodig');
-  if (count(q => q.level === 3) > 30) err('hooguit 30 vragen van niveau 3');
+  if (count(q => q.level === 1) < 10 || count(q => q.level === 1) > 25) err('tussen 10 en 25 vragen van niveau 1 nodig');
+  if (count(q => q.level >= 3) < 40) err('minstens 40 vragen van niveau 3 en 4 nodig');
+  if (count(q => q.level === 4) < 10) err('minstens 10 vragen van niveau 4 nodig');
   for (let i = 0; i < 4; i++) if (count(q => q.a === i) > 40) err(`antwoord ${'ABCD'[i]} is te vaak het goede`);
 
   for (const q of qs) {
@@ -50,7 +51,7 @@ for (const week of [...weeks].reverse()) {
     if (!q.id?.startsWith(week + '-') || ids.has(q.id)) bad('id ontbreekt, is dubbel of hoort bij een andere week');
     ids.add(q.id);
     if (!CATS.includes(q.cat)) bad(`onbekende categorie ${q.cat}`);
-    if (![1, 2, 3].includes(q.level)) bad('niveau moet 1, 2 of 3 zijn');
+    if (![1, 2, 3, 4].includes(q.level)) bad('niveau moet 1, 2, 3 of 4 zijn');
     for (const k of ['q', 'why', 'hint']) if (typeof q[k] !== 'string' || q[k].trim().length < 5) bad(`${k} ontbreekt`);
     if ((q.q || '').length > 150) bad('vraag is langer dan 150 tekens');
     if ((q.why || '').length > 260) bad('uitleg is langer dan 260 tekens');

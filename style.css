@@ -85,6 +85,7 @@ h2 { font-size: 22px; line-height: 1.15; letter-spacing: -.02em; font-weight: 80
 .progress { height: 12px; margin: 8px 0 22px; border-radius: 99px; background: rgb(255 255 255 / .55); overflow: hidden; }
 .progress span { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--ink); transition: width .3s; }
 .question-meta { display: flex; align-items: center; gap: 9px; font-weight: 700; }
+.q-points { margin-left: auto; white-space: nowrap; }
 .q-icon { font-size: 30px; line-height: 1; }
 .question { font-size: clamp(26px, 7.4vw, 36px); line-height: 1.12; margin: 12px 0 20px; text-wrap: balance; }
 .answer-list { display: grid; gap: 11px; }

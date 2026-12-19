@@ -7,7 +7,7 @@ const CATS = {
   'Sport': ['⚽', '#ffa285'], 'Muziek, film & games': ['🎧', '#ffd23f'], 'Actualiteit & trends': ['📱', '#9fe3f2'],
 };
 const cats = Object.keys(CATS);
-const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [] });
+const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [], skill: 2, seen: [], groupSeen: [] });
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
 let state = load();
@@ -62,23 +62,17 @@ const LAST_PACK = new Date(2027, 0, 18);   // op deze maandag komt de laatste se
 const moreComing = () => new Date() < LAST_PACK;
 const activePack = () => packs.find(p => p.week === chosen) || packs[0];
 const weekLabel = pack => `Week ${Number(pack.week.slice(-2))}`;
-const roundsDone = pack => Math.min(state.rounds[pack.week] || 0, weekRounds(pack).length);
+const roundsDone = pack => Math.min(state.rounds[pack.week] || 0, roundCount(pack));
 const allQuestions = () => [...packs.flatMap(p => p.questions), ...window.QUESTIONS];
 
-// Verdeelt een week in vaste rondes: elke ronde half algemeen, half actueel, van makkelijk naar moeilijk.
-function weekRounds(pack) {
-  const n = Math.ceil(pack.questions.length / PER_ROUND), rounds = Array.from({ length: n }, () => []);
-  for (const type of ['algemeen', 'actueel'])
-    pack.questions.filter(q => q.type === type).sort(byLevel).forEach((q, i) => rounds[i % n].push(q));
-  return rounds.map(r => r.sort(byLevel));
-}
+const roundCount = pack => Math.ceil(pack.questions.length / PER_ROUND);
 
 /* ---------- home en statistieken ---------- */
 const percent = (c, p) => p ? Math.round(c / p * 100) + '%' : '—';
 function refreshHome() {
   const pack = activePack(), btn = $('#weekStart');
   if (pack) {
-    const total = weekRounds(pack).length, done = roundsDone(pack);
+    const total = roundCount(pack), done = roundsDone(pack);
     $('#weekPill').textContent = weekLabel(pack);
     $('#weekTitle').textContent = done === total ? 'Uitgespeeld!' : 'De weekquiz';
     $('#weekText').textContent = done === total ? pack === packs[0] && moreComing() ? 'Alles gehad! Maandag staan er nieuwe vragen klaar.' : 'Alles gehad! Kies een andere week of een onderwerp.' : done ? `Nog ${total - done} ${total - done === 1 ? 'ronde' : 'rondes'} te gaan.` : `${pack.questions.length} vragen, in ${total} korte rondes.`;
@@ -90,7 +84,7 @@ function refreshHome() {
   $('#weekNews').classList.toggle('hidden', !moreComing());
   $('#weeksWrap').classList.toggle('hidden', packs.length < 2);
   $('#weeks').replaceChildren(...packs.map(p => {
-    const b = el('button', 'chip', weekLabel(p) + (roundsDone(p) === weekRounds(p).length ? ' ✓' : ''));
+    const b = el('button', 'chip', weekLabel(p) + (roundsDone(p) === roundCount(p) ? ' ✓' : ''));
     b.setAttribute('aria-pressed', p === pack);
     b.onclick = () => { chosen = p === packs[0] ? '' : p.week; refreshHome(); };
     return b;
@@ -162,13 +156,15 @@ function startSetup() {
   const each = Math.min(setupCount, Math.floor(pool.length / players.length));
   if (!each) return toast('Hier zijn nog niet genoeg vragen voor.');
   if (each < setupCount) toast(`Hier zijn ${each} vragen${group ? ' per speler' : ''} beschikbaar.`);
-  startGame({ mode: setupMode, deck: shuffle(pool).slice(0, each * players.length).sort(byLevel), players });
+  startGame({ mode: setupMode, pool, total: each * players.length, players });
 }
 function startWeek() {
   const pack = activePack(); if (!pack) return;
-  const rounds = weekRounds(pack);
-  if ((state.rounds[pack.week] || 0) >= rounds.length) { state.rounds[pack.week] = 0; save(); }
-  startGame({ mode: 'week', week: pack.week, deck: rounds[state.rounds[pack.week] || 0], players: [''] });
+  if (roundsDone(pack) >= roundCount(pack)) {
+    const ids = new Set(pack.questions.map(q => q.id));
+    state.rounds[pack.week] = 0; state.seen = state.seen.filter(id => !ids.has(id)); save();
+  }
+  startGame({ mode: 'week', week: pack.week, pool: [...pack.questions, ...window.QUESTIONS], total: PER_ROUND, players: [''] });
 }
 function startReview() {
   const ids = new Set(state.review), deck = allQuestions().filter(q => ids.has(q.id));
@@ -177,14 +173,32 @@ function startReview() {
 }
 
 /* ---------- spelen ---------- */
-function startGame({ mode, week, deck, players }) {
-  game = { mode, week, deck, pos: 0, streak: 0, bestStreak: 0, answered: false, players: players.map(name => ({ name, score: 0, correct: 0, fifty: true })) };
+// Met een vaste deck (nog eens proberen) of met een pool waaruit per beurt een passende vraag komt.
+function startGame({ mode, week, deck = [], pool = [], total = deck.length, players }) {
+  const level = mode === 'group' ? 2 : Math.max(1, state.skill - .5);
+  game = { mode, week, deck, pool, total, pos: 0, streak: 0, bestStreak: 0, answered: false, players: players.map(name => ({ name, score: 0, correct: 0, fifty: true, level })) };
   nextTurn();
+}
+const POINTS = [0, 10, 15, 20, 25];
+// Kiest de vraag die het best past bij het niveau van de speler die aan de beurt is.
+function drawQuestion() {
+  if (game.deck[game.pos]) return;
+  const week = game.mode === 'week', target = Math.round(current().level), last = game.deck.at(-1);
+  const used = new Set(game.deck.map(q => q.id)), seen = new Set(isGroup() ? state.groupSeen : state.seen);
+  const wanted = game.pos % 2 ? 'actueel' : 'algemeen';
+  const cost = q => Math.abs(q.level - target)
+    + (seen.has(q.id) ? (week ? 20 : 3) : 0)
+    + (week && (q.type || 'algemeen') !== wanted ? 50 : 0)
+    + (week && !q.type ? .5 : 0)                      // liever een vraag uit de week zelf
+    + (last && last.cat === q.cat ? .3 : 0);
+  const options = shuffle(game.pool.filter(q => !used.has(q.id))).map(q => [cost(q), q]);
+  game.deck.push(options.reduce((a, b) => b[0] < a[0] ? b : a)[1]);
 }
 const current = () => game.players[game.pos % game.players.length];
 const isGroup = () => game.mode === 'group';
 
 function nextTurn() {
+  drawQuestion();
   if (!isGroup()) return renderQuestion();
   const p = current();
   $('#passName').textContent = p.name;
@@ -196,12 +210,13 @@ function renderQuestion() {
   game.answered = false; game.helped = false;
   show('game', CATS[q.cat][1]);
   $('#game').classList.remove('answered');
-  $('#roundLabel').textContent = isGroup() ? p.name : `Vraag ${game.pos + 1} van ${game.deck.length}`;
+  $('#roundLabel').textContent = isGroup() ? p.name : `Vraag ${game.pos + 1} van ${game.total}`;
   $('#scoreLabel').textContent = `${p.score} ${p.score === 1 ? 'punt' : 'punten'}`;
-  $('#progressBar').style.width = `${game.pos / game.deck.length * 100}%`;
+  $('#progressBar').style.width = `${game.pos / game.total * 100}%`;
   $('#questionIcon').textContent = CATS[q.cat][0];
   $('#questionCat').textContent = q.cat;
   $('#questionType').classList.toggle('hidden', q.type !== 'actueel');
+  $('#questionPoints').textContent = `${POINTS[q.level]} punten`;
   $('#questionText').textContent = q.q;
   $('#answerList').replaceChildren(...shuffle(q.opts.map((text, i) => ({ text, ok: i === q.a }))).map(o => {
     const b = el('button', 'answer'); b.append(el('span', '', o.text), el('span', 'mark'));
@@ -231,7 +246,7 @@ function choose(btn) {
   $$('.answer').forEach(b => { b.disabled = true; if (b.dataset.ok) { b.classList.add('correct'); b.querySelector('.mark').textContent = '✓'; } });
   $('#game').classList.add('answered');
   if (ok) {
-    const pts = game.helped ? 5 : 10;
+    const pts = game.helped ? Math.ceil(POINTS[q.level] / 2) : POINTS[q.level];
     p.score += pts; p.correct++; game.streak++; game.bestStreak = Math.max(game.bestStreak, game.streak);
     $('#feedback').textContent = !isGroup() && game.streak >= 3 ? `${game.streak} op rij! 🔥 +${pts}` : `${pick(['Goed!', 'Lekker!', 'Klopt!', 'Yes!'])} +${pts}`;
     confetti(24);
@@ -239,6 +254,14 @@ function choose(btn) {
     btn.classList.add('wrong'); btn.querySelector('.mark').textContent = '✕'; game.streak = 0;
     $('#feedback').textContent = pick(['Net niet.', 'Deze was het niet.', 'Weer iets geleerd.']);
   }
+  // Goed: lastiger. Fout: een stap terug. Met hulp blijft het niveau gelijk.
+  if (game.mode !== 'review' && !(ok && game.helped)) {
+    const before = Math.round(p.level);
+    p.level = Math.min(4, Math.max(1, p.level + (ok ? .5 : -.75)));
+    if (Math.round(p.level) > before && game.pos + game.players.length < game.total) $('#feedback').textContent += ' · Nu wat pittiger 🌶️';
+    if (!isGroup()) state.skill = p.level;
+  }
+  if (isGroup()) { state.groupSeen = [...state.groupSeen, q.id].slice(-600); save(); }
   $('#scoreLabel').textContent = `${p.score} ${p.score === 1 ? 'punt' : 'punten'}`;
   $('#helpRow').classList.add('hidden');
   $('#hintText').classList.add('hidden');
@@ -247,23 +270,24 @@ function choose(btn) {
   src.classList.toggle('hidden', !safe);
   if (safe) { src.href = q.source.url; src.textContent = `Bron: ${q.source.name} ↗`; } else src.removeAttribute('href');
   $('#explanation').classList.remove('hidden');
-  $('#nextQuestion').textContent = game.pos === game.deck.length - 1 ? 'Bekijk de uitslag' : 'Volgende';
+  $('#nextQuestion').textContent = game.pos === game.total - 1 ? 'Bekijk de uitslag' : 'Volgende';
   $('#explanation').scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   // Met vrienden telt niet mee voor je eigen voortgang.
   if (!isGroup()) {
     const c = state.byCat[q.cat] ||= { played: 0, correct: 0 };
     c.played++; state.played++; if (ok) { c.correct++; state.correct++; }
     state.review = state.review.filter(id => id !== q.id);
+    if (!state.seen.includes(q.id)) state.seen = [...state.seen, q.id].slice(-2000);
     if (!ok) state.review = [...state.review, q.id].slice(-100);
     save();
   }
 }
 function next() {
   if (!game?.answered) return;
-  if (++game.pos < game.deck.length) nextTurn(); else finish();
+  if (++game.pos < game.total) nextTurn(); else finish();
 }
 function finish() {
-  const total = game.deck.length, group = isGroup(), me = game.players[0];
+  const total = game.total, group = isGroup(), me = game.players[0];
   $('#ranking').classList.toggle('hidden', !group);
   $('#soloResult').classList.toggle('hidden', group);
   if (group) {
@@ -292,7 +316,7 @@ function finish() {
   $('#resultIcon').textContent = group ? '🏆' : me.correct === total ? '🤩' : me.correct >= total * .7 ? '🔥' : '🙌';
   refreshHome();
   const weekPack = game.mode === 'week' && packs.find(p => p.week === game.week);
-  const weekLeft = weekPack && roundsDone(weekPack) < weekRounds(weekPack).length;
+  const weekLeft = weekPack && roundsDone(weekPack) < roundCount(weekPack);
   $('#playAgain').textContent = weekLeft ? 'Volgende ronde' : group ? 'Revanche!' : 'Nog een keer';
   $('#playAgain').onclick = weekLeft ? startWeek : () => setup(group ? 'group' : 'solo');
   show('result');
@@ -300,7 +324,7 @@ function finish() {
 }
 async function share() {
   const url = location.origin + location.pathname;
-  const text = isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.deck.length} goed bij KNOW IT ALL. Kun jij dat beter?`;
+  const text = isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
   if (navigator.share) { try { await navigator.share({ text, url }); } catch { /* delen geannuleerd */ } return; }
   try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Gekopieerd. Plak het in een appje.'); } catch { toast(url); }
 }

@@ -3,52 +3,276 @@
  "published": "2026-12-19",
  "questions": [
   {
-   "id": "2026-W51-g01",
+   "id": "2026-W51-g51",
    "type": "algemeen",
    "cat": "Wereld",
-   "level": 1,
-   "q": "In welk land staat de Eiffeltoren?",
+   "level": 3,
+   "q": "Op de grens van welke twee landen ligt de top van de Mount Everest?",
    "opts": [
-    "Frankrijk",
-    "Italië",
-    "Spanje",
-    "België"
+    "Nepal en China",
+    "Nepal en India",
+    "India en China",
+    "Bhutan en Nepal"
    ],
    "a": 0,
-   "why": "De Eiffeltoren staat in Parijs. Hij werd gebouwd voor de wereldtentoonstelling van 1889 en zou eigenlijk na twintig jaar weer weg.",
-   "hint": "Je eet er croissants en stokbrood."
+   "why": "De grens loopt precies over de top, op bijna 8.849 meter. Je kunt de berg vanaf beide kanten beklimmen.",
+   "hint": "De ene kant ligt in Tibet."
   },
   {
-   "id": "2026-W51-g02",
+   "id": "2026-W51-g52",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 3,
+   "q": "Uit welk gas bestaat de lucht die je inademt vooral?",
+   "opts": [
+    "Zuurstof",
+    "Stikstof",
+    "Koolstofdioxide",
+    "Waterstof"
+   ],
+   "a": 1,
+   "why": "Ongeveer 78 procent van de lucht is stikstof. Zuurstof is maar zo’n 21 procent.",
+   "hint": "Het is niet het gas dat je lichaam nodig heeft."
+  },
+  {
+   "id": "2026-W51-g53",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 3,
+   "q": "Welke Nederlandse stad werd op 14 mei 1940 zwaar gebombardeerd?",
+   "opts": [
+    "Amsterdam",
+    "Eindhoven",
+    "Rotterdam",
+    "Groningen"
+   ],
+   "a": 2,
+   "why": "Een groot deel van de binnenstad werd verwoest. Nederland gaf zich daarna over, op Zeeland na.",
+   "hint": "Daarom heeft deze stad nu zoveel moderne gebouwen."
+  },
+  {
+   "id": "2026-W51-g54",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "q": "Wat betekent het als een land een begrotingstekort heeft?",
+   "opts": [
+    "Het heeft te weinig inwoners",
+    "Het verkoopt te weinig aan het buitenland",
+    "Het heeft te weinig geld gedrukt",
+    "Het geeft meer uit dan het binnenkrijgt"
+   ],
+   "a": 3,
+   "why": "Een land leent dan geld om het verschil te betalen. Daardoor groeit de staatsschuld.",
+   "hint": "Vergelijk het met je eigen geld als de maand te lang duurt."
+  },
+  {
+   "id": "2026-W51-g55",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "q": "Welk zoogdier legt eieren?",
+   "opts": [
+    "Egel",
+    "Vogelbekdier",
+    "Vleermuis",
+    "Miereneter"
+   ],
+   "a": 1,
+   "why": "Het dier leeft in Australië. Alleen mierenegels zijn ook zoogdieren die eieren leggen.",
+   "hint": "Zijn snuit lijkt op die van een eend."
+  },
+  {
+   "id": "2026-W51-g56",
    "type": "algemeen",
    "cat": "Wereld",
-   "level": 1,
-   "q": "Wat is de hoofdstad van Nederland?",
+   "level": 4,
+   "q": "Wat is de hoofdstad van Kazachstan?",
+   "opts": [
+    "Almaty",
+    "Tasjkent",
+    "Astana",
+    "Bisjkek"
+   ],
+   "a": 2,
+   "why": "De stad heette van 2019 tot 2022 Nur-Sultan, naar een oud-president. Almaty is groter en was vroeger de hoofdstad.",
+   "hint": "De naam betekent in het Kazachs gewoon “hoofdstad”."
+  },
+  {
+   "id": "2026-W51-g57",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 4,
+   "q": "Welk land heeft de meeste tijdzones als je overzeese gebieden meetelt?",
+   "opts": [
+    "Rusland",
+    "Verenigde Staten",
+    "China",
+    "Frankrijk"
+   ],
+   "a": 3,
+   "why": "Dat komt door gebieden als Frans-Polynesië en Réunion. China gebruikt juist maar één tijdzone.",
+   "hint": "Het land zelf is niet zo groot, maar het heeft eilanden over de hele wereld."
+  },
+  {
+   "id": "2026-W51-g58",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 4,
+   "q": "Welk deeltje in een atoom heeft geen elektrische lading?",
+   "opts": [
+    "Neutron",
+    "Proton",
+    "Elektron",
+    "Geen enkel deeltje"
+   ],
+   "a": 0,
+   "why": "Protonen zijn positief en elektronen negatief. Neutronen zitten samen met protonen in de kern.",
+   "hint": "De naam lijkt op een woord voor onpartijdig."
+  },
+  {
+   "id": "2026-W51-g59",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 4,
+   "q": "Hoe heet de grens rond een zwart gat waar zelfs licht niet meer uit kan ontsnappen?",
+   "opts": [
+    "Singulariteit",
+    "Corona",
+    "Waarnemingshorizon",
+    "Evenaar"
+   ],
+   "a": 2,
+   "why": "Alles wat over deze grens gaat, komt niet meer terug. De singulariteit is het punt in het midden.",
+   "hint": "Je kunt er niet voorbij kijken, net als bij de zee in de verte."
+  },
+  {
+   "id": "2026-W51-g60",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "q": "In welke Nederlandse stad werd in 1992 het verdrag getekend dat de Europese Unie oprichtte?",
    "opts": [
     "Den Haag",
     "Amsterdam",
-    "Rotterdam",
-    "Utrecht"
+    "Utrecht",
+    "Maastricht"
    ],
-   "a": 1,
-   "why": "Amsterdam is de hoofdstad, maar de regering zit in Den Haag. In de meeste landen is dat dezelfde stad.",
-   "hint": "De regering zit juist in een andere stad."
+   "a": 3,
+   "why": "Het Verdrag van Maastricht legde ook de basis voor de euro.",
+   "hint": "De stad ligt in Limburg."
   },
   {
-   "id": "2026-W51-g03",
+   "id": "2026-W51-g61",
    "type": "algemeen",
-   "cat": "Wereld",
-   "level": 1,
-   "q": "Op welk continent ligt Egypte grotendeels?",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "q": "Welke Romeinse leider werd op 15 maart in het jaar 44 voor Christus vermoord?",
    "opts": [
-    "Europa",
-    "Zuid-Amerika",
-    "Afrika",
-    "Oceanië"
+    "Julius Caesar",
+    "Nero",
+    "Augustus",
+    "Caligula"
+   ],
+   "a": 0,
+   "why": "Een groep senatoren stak hem neer, onder wie Brutus. Ze waren bang dat hij te veel macht kreeg.",
+   "hint": "De maand juli is naar hem genoemd."
+  },
+  {
+   "id": "2026-W51-g62",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "q": "Wie schilderde Guernica, een beroemd werk over de gruwelen van oorlog?",
+   "opts": [
+    "Salvador Dalí",
+    "Pablo Picasso",
+    "Joan Miró",
+    "Francisco Goya"
+   ],
+   "a": 1,
+   "why": "Het gaat over het bombardement op de stad Guernica in 1937. Het schilderij is bijna 8 meter breed en hangt in Madrid.",
+   "hint": "Hij is ook bekend van het kubisme."
+  },
+  {
+   "id": "2026-W51-g63",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "q": "Wie schreef Max Havelaar, over misstanden in Nederlands-Indië?",
+   "opts": [
+    "Harry Mulisch",
+    "Louis Couperus",
+    "Anne Frank",
+    "Multatuli"
+   ],
+   "a": 3,
+   "why": "Dit was de schuilnaam van Eduard Douwes Dekker. Het boek verscheen in 1860. Het keurmerk Max Havelaar is ernaar genoemd.",
+   "hint": "Het is een schuilnaam in het Latijn: “ik heb veel gedragen”."
+  },
+  {
+   "id": "2026-W51-g64",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "q": "Wat is de diepste plek in de oceaan?",
+   "opts": [
+    "Marianentrog",
+    "Javatrog",
+    "Noordzee",
+    "Bermudadriehoek"
+   ],
+   "a": 0,
+   "why": "Deze kloof ligt in de Stille Oceaan en is bijna 11 kilometer diep. De Mount Everest zou er helemaal in passen.",
+   "hint": "Hij ligt in de Stille Oceaan, vlak bij Guam."
+  },
+  {
+   "id": "2026-W51-g65",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "q": "Welk orgaan maakt insuline?",
+   "opts": [
+    "Lever",
+    "Alvleesklier",
+    "Milt",
+    "Nieren"
+   ],
+   "a": 1,
+   "why": "Insuline regelt je bloedsuiker. Bij diabetes type 1 maakt het lichaam het bijna niet meer aan.",
+   "hint": "Het orgaan ligt achter je maag."
+  },
+  {
+   "id": "2026-W51-g66",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "q": "Wat is het omstandereffect?",
+   "opts": [
+    "Je presteert beter met publiek",
+    "Je neemt het accent van anderen over",
+    "Hoe meer mensen erbij staan, hoe minder snel iemand helpt",
+    "Je onthoudt gezichten beter in een groep"
    ],
    "a": 2,
-   "why": "Egypte ligt in het noordoosten van Afrika. Alleen het schiereiland Sinaï hoort bij Azië.",
-   "hint": "Marokko en Kenia liggen er ook."
+   "why": "Iedereen denkt dat een ander wel iets doet. Wijs daarom in nood één persoon aan: “Jij daar, bel 112.”",
+   "hint": "Denk aan een ongeluk op een druk plein."
+  },
+  {
+   "id": "2026-W51-g67",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 4,
+   "q": "In welk land was in 1930 het eerste WK voetbal voor mannen?",
+   "opts": [
+    "Uruguay",
+    "Brazilië",
+    "Engeland",
+    "Italië"
+   ],
+   "a": 0,
+   "why": "Het gastland won het toernooi ook, met 4-2 van Argentinië in de finale.",
+   "hint": "Een klein land in Zuid-Amerika, naast Argentinië."
   },
   {
    "id": "2026-W51-g04",
@@ -115,38 +339,6 @@
    "hint": "Vernoemd naar een Romeinse god met vleugels aan zijn schoenen."
   },
   {
-   "id": "2026-W51-g08",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 1,
-   "q": "Bij hoeveel graden Celsius kookt water op zeeniveau?",
-   "opts": [
-    "100 graden",
-    "80 graden",
-    "120 graden",
-    "150 graden"
-   ],
-   "a": 0,
-   "why": "Hoog in de bergen kookt water al bij een lagere temperatuur, omdat de luchtdruk daar lager is.",
-   "hint": "Het is een mooi rond getal."
-  },
-  {
-   "id": "2026-W51-g09",
-   "type": "algemeen",
-   "cat": "Wetenschap",
-   "level": 1,
-   "q": "Wat zorgt ervoor dat een appel naar beneden valt?",
-   "opts": [
-    "Magnetisme",
-    "Wrijving",
-    "Zwaartekracht",
-    "Elektriciteit"
-   ],
-   "a": 2,
-   "why": "De aarde trekt alles naar zich toe. Dezelfde kracht houdt de maan in haar baan.",
-   "hint": "Op de maan is deze kracht zwakker."
-  },
-  {
    "id": "2026-W51-g10",
    "type": "algemeen",
    "cat": "Wetenschap",
@@ -193,38 +385,6 @@
    "a": 1,
    "why": "In de celkern ligt bijna al je DNA. Een klein beetje zit in de mitochondriën, de energiefabriekjes van de cel.",
    "hint": "Denk aan het midden van de cel."
-  },
-  {
-   "id": "2026-W51-g13",
-   "type": "algemeen",
-   "cat": "Geschiedenis",
-   "level": 1,
-   "q": "In welk jaar eindigde de Tweede Wereldoorlog?",
-   "opts": [
-    "1918",
-    "1939",
-    "1950",
-    "1945"
-   ],
-   "a": 3,
-   "why": "Op 5 mei 1945 vieren we de bevrijding van Nederland. In Azië duurde de oorlog tot september van dat jaar.",
-   "hint": "De oorlog duurde in Nederland vijf jaar en begon hier in 1940."
-  },
-  {
-   "id": "2026-W51-g14",
-   "type": "algemeen",
-   "cat": "Geschiedenis",
-   "level": 1,
-   "q": "Waar zat Anne Frank ondergedoken toen ze haar dagboek schreef?",
-   "opts": [
-    "In een achterhuis in Amsterdam",
-    "In een kerk in Utrecht",
-    "Op een boerderij in Drenthe",
-    "In een kasteel in Limburg"
-   ],
-   "a": 0,
-   "why": "Anne zat ruim twee jaar ondergedoken aan de Prinsengracht. Het Achterhuis is nu een museum.",
-   "hint": "Je kunt het huis bezoeken, aan een gracht."
   },
   {
    "id": "2026-W51-g15",
@@ -307,22 +467,6 @@
    "hint": "Hij schilderde ook zonnebloemen."
   },
   {
-   "id": "2026-W51-g20",
-   "type": "algemeen",
-   "cat": "Kunst & cultuur",
-   "level": 1,
-   "q": "Wie schreef Romeo en Julia?",
-   "opts": [
-    "Charles Dickens",
-    "J.K. Rowling",
-    "Roald Dahl",
-    "William Shakespeare"
-   ],
-   "a": 3,
-   "why": "Shakespeare schreef het toneelstuk rond 1595. Het verhaal wordt nog steeds verfilmd.",
-   "hint": "Een Engelse schrijver van ruim 400 jaar geleden."
-  },
-  {
    "id": "2026-W51-g21",
    "type": "algemeen",
    "cat": "Kunst & cultuur",
@@ -369,38 +513,6 @@
    "a": 3,
    "why": "Deze stroming begon in 1917 in Nederland. De kunstenaars gebruikten rechte lijnen en vooral rood, geel, blauw, zwart en wit.",
    "hint": "De naam bestaat uit twee gewone Nederlandse woorden."
-  },
-  {
-   "id": "2026-W51-g24",
-   "type": "algemeen",
-   "cat": "Geld & maatschappij",
-   "level": 1,
-   "q": "Wat doet een zorgverzekering?",
-   "opts": [
-    "Een deel van je zorgkosten betalen",
-    "Je huur betalen",
-    "Je belasting regelen",
-    "Je spaargeld bewaren"
-   ],
-   "a": 0,
-   "why": "Iedereen die in Nederland woont of werkt, moet meestal een basisverzekering hebben. Vanaf je 18e betaal je zelf premie.",
-   "hint": "Denk aan het ziekenhuis."
-  },
-  {
-   "id": "2026-W51-g25",
-   "type": "algemeen",
-   "cat": "Geld & maatschappij",
-   "level": 1,
-   "q": "Wat betekent brutoloon?",
-   "opts": [
-    "Het loon dat je op je rekening krijgt",
-    "Je loon zonder vakantiegeld",
-    "Je loon vóór aftrek van belasting en premies",
-    "Een bonus aan het eind van het jaar"
-   ],
-   "a": 2,
-   "why": "Van je brutoloon gaan belasting en premies af. Wat overblijft is je nettoloon: het bedrag dat je krijgt.",
-   "hint": "Het is het hoogste van de twee bedragen op je loonstrook."
   },
   {
    "id": "2026-W51-g26",
@@ -483,38 +595,6 @@
    "hint": "Het leeft in zee, maar het is geen vis."
   },
   {
-   "id": "2026-W51-g31",
-   "type": "algemeen",
-   "cat": "Natuur & dieren",
-   "level": 1,
-   "q": "Wat eten reuzenpanda’s vooral?",
-   "opts": [
-    "Vis",
-    "Bamboe",
-    "Honing",
-    "Insecten"
-   ],
-   "a": 1,
-   "why": "Panda’s eten soms wel 12 uur per dag. Er zit weinig voeding in bamboe, dus ze hebben er veel van nodig.",
-   "hint": "Het is een snelgroeiende plant."
-  },
-  {
-   "id": "2026-W51-g32",
-   "type": "algemeen",
-   "cat": "Natuur & dieren",
-   "level": 1,
-   "q": "Wat maken bijen van nectar?",
-   "opts": [
-    "Melk",
-    "Zijde",
-    "Honing",
-    "Hars"
-   ],
-   "a": 2,
-   "why": "Bijen bewaren honing als voedsel voor de winter. Ze bestuiven ook veel planten die wij eten.",
-   "hint": "Je doet het op brood of in de thee."
-  },
-  {
    "id": "2026-W51-g33",
    "type": "algemeen",
    "cat": "Natuur & dieren",
@@ -561,38 +641,6 @@
    "a": 2,
    "why": "In algen en kleine kreeftjes zitten kleurstoffen: carotenoïden. Jonge flamingo’s zijn nog grijs.",
    "hint": "Je bent wat je eet."
-  },
-  {
-   "id": "2026-W51-g36",
-   "type": "algemeen",
-   "cat": "Mens & gedrag",
-   "level": 1,
-   "q": "Wat is het grootste orgaan van je lichaam?",
-   "opts": [
-    "Je lever",
-    "Je hersenen",
-    "Je longen",
-    "Je huid"
-   ],
-   "a": 3,
-   "why": "Je huid beschermt je en helpt je temperatuur te regelen. Bij een volwassene is hij bijna 2 vierkante meter groot.",
-   "hint": "Je kunt het gewoon zien."
-  },
-  {
-   "id": "2026-W51-g37",
-   "type": "algemeen",
-   "cat": "Mens & gedrag",
-   "level": 1,
-   "q": "Waarvoor heb je calcium vooral nodig?",
-   "opts": [
-    "Een goede smaak",
-    "Sterke botten en tanden",
-    "Snelle haargroei",
-    "Een scherper gehoor"
-   ],
-   "a": 1,
-   "why": "Bijna al het calcium in je lichaam zit in je botten en tanden. Je vindt het in zuivel, sommige groenten en noten.",
-   "hint": "Melk staat erom bekend."
   },
   {
    "id": "2026-W51-g38",
@@ -643,38 +691,6 @@
    "hint": "Denk aan een pil zonder werkzame stof."
   },
   {
-   "id": "2026-W51-g41",
-   "type": "algemeen",
-   "cat": "Sport",
-   "level": 1,
-   "q": "Hoeveel spelers van één voetbalteam staan bij de aftrap op het veld?",
-   "opts": [
-    "9",
-    "10",
-    "11",
-    "12"
-   ],
-   "a": 2,
-   "why": "Een team bestaat uit tien veldspelers en een keeper.",
-   "hint": "Het zit in het woord elftal."
-  },
-  {
-   "id": "2026-W51-g42",
-   "type": "algemeen",
-   "cat": "Sport",
-   "level": 1,
-   "q": "Uit hoeveel ringen bestaat het olympische logo?",
-   "opts": [
-    "4",
-    "6",
-    "7",
-    "5"
-   ],
-   "a": 3,
-   "why": "De ringen staan voor de werelddelen die samenkomen. Het logo werd in 1913 ontworpen.",
-   "hint": "Evenveel als de vingers aan één hand."
-  },
-  {
    "id": "2026-W51-g43",
    "type": "algemeen",
    "cat": "Sport",
@@ -721,22 +737,6 @@
    "a": 3,
    "why": "De groene trui hoort bij het puntenklassement en de bolletjestrui bij de bergen.",
    "hint": "Het is ook de kleur van een citroen."
-  },
-  {
-   "id": "2026-W51-g46",
-   "type": "algemeen",
-   "cat": "Muziek, film & games",
-   "level": 1,
-   "q": "Hoe heet de toverschool in de Engelse versie van Harry Potter?",
-   "opts": [
-    "Hogwarts",
-    "Narnia",
-    "Mordor",
-    "Wakanda"
-   ],
-   "a": 0,
-   "why": "J.K. Rowling schreef zeven delen over Harry Potter. Narnia, Mordor en Wakanda komen uit andere verhalen.",
-   "hint": "In het Nederlands heet de school Zweinstein."
   },
   {
    "id": "2026-W51-g47",
