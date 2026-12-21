@@ -62,6 +62,22 @@ h2 { font-size: 22px; line-height: 1.15; letter-spacing: -.02em; font-weight: 80
 #home { position: relative; }
 .made-by { margin: 26px 0 8px; text-align: center; font-weight: 700; }
 .tree { position: absolute; top: 44px; right: 4px; font-size: clamp(72px, 24vw, 112px); line-height: 1; pointer-events: none; }
+/* oud en nieuw */
+.newyear[data-screen=home] { --bg: #2a1f6b; }
+.newyear #home { isolation: isolate; }
+.newyear #home > .brand, .newyear #home > h1, .newyear #home > .made-by, .newyear #weeksLabel { color: var(--white); }
+.newyear #home > .week-card { background: var(--yellow); }
+.newyear #weeks .chip { background: var(--white); color: var(--ink); }
+.newyear #weeks .chip[aria-pressed=true] { background: var(--pink); }
+.newyear #home > :focus-visible, .newyear #weeks :focus-visible { outline-color: var(--white); }
+.countdown { width: fit-content; margin: 0 0 18px; padding: 8px 16px; border-radius: 99px; background: var(--pink); font-size: 18px; font-weight: 800; }
+.fireworks { position: absolute; z-index: -1; top: 0; right: -20px; width: 390px; max-width: calc(100% + 40px); pointer-events: none; fill: none; }
+.fireworks .fy { stroke: var(--yellow); }
+.fireworks .fp { stroke: var(--pink); }
+.fireworks .fb { stroke: var(--blue); }
+.fireworks .stars { fill: var(--white); }
+.fireworks g g { animation: burst 1.6s ease-out 3 backwards; }
+@keyframes burst { from { transform: scale(.05); opacity: 0; } 25% { opacity: 1; } 70%, to { transform: none; opacity: 1; } }
 #setup h1 { font-size: clamp(38px, 11vw, 54px); margin-top: 8px; }
 .chips { display: flex; flex-wrap: wrap; gap: 9px; }
 .chip { min-height: 48px; padding: 8px 16px; border: 0; border-radius: 99px; background: rgb(255 255 255 / .75); font-size: 16px; font-weight: 700; }

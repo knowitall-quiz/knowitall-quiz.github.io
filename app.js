@@ -72,9 +72,19 @@ const roundCount = pack => Math.ceil(pack.questions.length / PER_ROUND);
 
 /* ---------- home en statistieken ---------- */
 const percent = (c, p) => p ? Math.round(c / p * 100) + '%' : '—';
+// Feestelijke homepage: aftellen naar 2027, tot en met 10 januari. De boom maakt na kerst plaats voor champagne.
+function refreshSeason() {
+  const now = new Date(), party = now < new Date(2027, 0, 11);
+  const days = Math.round((new Date(2027, 0, 1) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+  document.body.classList.toggle('newyear', party);
+  $$('.fireworks, #tree, #countdown').forEach(x => x.classList.toggle('hidden', !party));
+  $('#tree').textContent = now < new Date(2026, 11, 27) ? '🎄' : '🥂';
+  $('#countdown').textContent = days <= 0 ? '🎆 Gelukkig 2027!' : days === 1 ? '🎆 Vanavond is het 2027!' : `🎆 Nog ${days} dagen tot 2027`;
+  $('meta[name=theme-color]').content = getComputedStyle(document.body).getPropertyValue('--bg').trim();
+}
 function refreshHome() {
   const pack = activePack(), btn = $('#weekStart');
-  $('#tree').classList.toggle('hidden', new Date() >= new Date(2027, 0, 7));   // kerstboom tot en met Driekoningen
+  refreshSeason();
   if (pack) {
     const total = roundCount(pack), done = roundsDone(pack);
     $('#weekPill').textContent = weekLabel(pack);
