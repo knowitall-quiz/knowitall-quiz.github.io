@@ -6,7 +6,7 @@ Deze instructie is voor de geplande taak die elke week draait. Doel: één nieuw
 
 1. Bepaal de datum van vandaag en het ISO-weeknummer, bijvoorbeeld `2027-W01`. Bestaat `weeks/<week>.json` al, stop dan.
 2. Draai `node scripts/validate.mjs --lijst` en lees alle bestaande vragen met hun antwoord. Vraag nooit opnieuw naar hetzelfde feit, ook niet in andere woorden of omgekeerd.
-3. Zoek op internet naar nieuws van de laatste 3 maanden. Zorg voor een mix: Nederland, wereld, sport, muziek, film, games, tech, wetenschap, natuur en geld. Minstens 20 van de 50 gaan over gek of verrassend nieuws: dieren die iets raars deden, vreemde records, veilingen, vondsten, TikTok-trends. Zoek ook op woorden als "odd news" en "opvallend nieuws". Gebruik hooguit 2 vragen per gebeurtenis.
+3. Zoek op internet naar nieuws van de laatste 3 maanden. Minstens 25 van de 50 gaan over gek of verrassend nieuws (dieren, vreemde records, vondsten, domme dieven, TikTok-trends) en minstens 12 over showbizz. De rest is een mix van sport, muziek, film, games, tech, wetenschap en groot nieuws. Goede bronnen: NU.nl Opmerkelijk en Achterklap, NOS Opmerkelijk, AD Show, Telegraaf Entertainment, UPI Odd News, Metro Weird en BBC Entertainment. Vaak werkt hun RSS-feed het best. Gebruik hooguit 2 vragen per gebeurtenis.
 4. Schrijf `weeks/<week>.json` met 50 algemene en 50 actuele vragen.
 5. Controleer elke actuele vraag: open de bron en kijk of het antwoord er letterlijk uit volgt. Kan dat niet, of spreken bronnen elkaar tegen, vervang de vraag dan.
 6. Controleer bij elke vraag of er precies één goed antwoord is.
@@ -22,7 +22,18 @@ De vragen moeten avontuurlijk, afwisselend en soms lekker nutteloos zijn. Een vr
 
 - Geen schoolvragen als "Wat is de hoofdstad van…" of "In welk jaar…". Pak het gekke verhaal erachter. Niet: "Welk dier is een buideldier?" Wel: "Welk dier poept blokjes?"
 - Hooguit 5 vragen van het type "wie won" of "uit welk land komt".
-- Geef minstens 45 van de 100 vragen een `vorm`. Gebruik minstens 5 verschillende vormen en geen enkele vorm vaker dan 25 keer:
+- Geef minstens 65 van de 100 vragen een `vorm`. Gebruik minstens 10 verschillende vormen, geen enkele vaker dan 15 keer (`Bizar maar waar` mag tot 30):
+  - `Afkorting`: waar staat iets voor dat je elke dag ziet?
+  - `Spreekwoord`: wat betekent het, of waar komt het vandaan?
+  - `Straattaal`: woorden die jongeren nu gebruiken.
+  - `TikTok & internet`: trends, memes en apps.
+  - `Showbizz`: bekende mensen, in Nederland en daarbuiten.
+  - `Quote of songtekst`: wie zei of zong het? Citeer hooguit één korte zin.
+  - `Merkverhaal`: het gekke verhaal achter een bekend merk.
+  - `Dialect`: ook Vlaams en Afrikaans.
+  - `Raar gezegde`: uitdrukkingen uit andere landen.
+  - `Wat was er eerder?`: wat is het oudst?
+  - `Eten & drinken`: waar komt het vandaan, wat zit erin?
   - `Waar of niet waar?`: een stelling. `opts` is precies `["Waar", "Niet waar"]`, een hint hoeft niet. Ongeveer de helft is niet waar.
   - `Emoji-raadsel`: raad de film, het land, het boek of de persoon.
   - `Gok het maar`: een verrassend getal. De antwoorden liggen ver uit elkaar, zodat gokken eerlijk is.
@@ -37,15 +48,15 @@ De vragen moeten avontuurlijk, afwisselend en soms lekker nutteloos zijn. Een vr
 
 Jongvolwassenen die met vrienden spelen en niet veel algemene kennis hebben. Ze moeten het leuk blijven vinden.
 
-- Ongeveer 20 vragen van niveau 1, 30 van niveau 2, 30 van niveau 3 en 20 van niveau 4, bij algemeen en actueel ongeveer gelijk verdeeld. De app kiest zelf: wie veel goed heeft, krijgt moeilijkere vragen.
+- Ongeveer 8 vragen van niveau 1, 24 van niveau 2, 38 van niveau 3 en 30 van niveau 4, bij algemeen en actueel ongeveer gelijk verdeeld. De app kiest zelf: wie veel goed heeft, krijgt moeilijkere vragen.
 - **Niveau 1:** bijna iedereen heeft er weleens van gehoord. **Niveau 2:** je kunt het beredeneren. **Niveau 3:** pittig: je moet het echt weten of goed nadenken. **Niveau 4:** lastig, ook voor iemand die het nieuws volgt, maar wel een feit dat de moeite waard is.
 - Korte zinnen en gewone woorden. Leg een moeilijk woord meteen uit.
 - Geen strikvragen. Vraag niet naar losse jaartallen, percentages of namen die niemand hoeft te kennen.
-- De foute antwoorden zijn geloofwaardig, maar echt fout.
+- De foute antwoorden zijn geloofwaardig, maar echt fout. Ze zijn ongeveer even lang als het goede antwoord, zodat de lengte niets verraadt.
 - De uitleg (`why`) geeft in één of twee zinnen iets leuks of nuttigs extra.
 - De hint helpt echt, zonder het antwoord te noemen.
 - Nooit kinderachtig of belerend. Schrijf nergens dat een vraag makkelijk is.
-- Geen vragen die leed van slachtoffers tot spel maken. Geen roddels over privélevens. Politiek mag, als het neutraal en feitelijk is.
+- Geen vragen die leed van slachtoffers tot spel maken. Showbizz mag: relaties, bruiloften, ruzies en missers die de ster zelf vertelde of die een grote krant of site bevestigt. Geen geruchten, en niets over ziekte, dood, misbruik, verslaving, kinderen van sterren in de problemen of gewone mensen met naam. Politiek mag, als het neutraal en feitelijk is.
 - Schrijf actuele vragen zo dat ze later ook kloppen: noem de maand of het jaar, niet "vorige week" of "nu".
 
 ## Vorm van een vraag

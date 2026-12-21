@@ -1,0 +1,1925 @@
+{
+ "week": "2026-W52",
+ "published": "2026-12-21",
+ "questions": [
+  {
+   "id": "2026-W52-g01",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 1,
+   "vorm": "Spreekwoord",
+   "q": "Welk spreekwoord bestaat écht?",
+   "a": 1,
+   "opts": [
+    "Als de hond slaapt, kookt de buurman de soep",
+    "Als de kat van huis is, dansen de muizen op tafel",
+    "Als het bier op is, komt de wijsheid op tafel",
+    "Wie taart wil, moet eerst kruimels vegen"
+   ],
+   "why": "Zodra de baas weg is, gaat iedereen lol maken. Het gezegde bestaat in heel veel talen.",
+   "hint": "Er komen twee dieren in voor die elkaar niet mogen."
+  },
+  {
+   "id": "2026-W52-g02",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 1,
+   "vorm": "Afkorting",
+   "q": "Waar staat KLM voor?",
+   "a": 0,
+   "opts": [
+    "Koninklijke Luchtvaart Maatschappij",
+    "Kaagse Luchtmacht",
+    "Klaar Laten Maar",
+    "Koninklijk Landelijk Museum"
+   ],
+   "why": "KLM kreeg de titel “koninklijk” al in 1919, vóór de eerste vlucht. Het is de oudste luchtvaartmaatschappij die nog dezelfde naam heeft.",
+   "hint": "Er zit een koning in."
+  },
+  {
+   "id": "2026-W52-g03",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "vorm": "Quote of songtekst",
+   "q": "“Dromen zijn bedrog.” Wie zong dat in 1994 naar nummer 1?",
+   "a": 0,
+   "opts": [
+    "Marco Borsato",
+    "Guus Meeuwis",
+    "Jan Smit",
+    "Frans Bauer"
+   ],
+   "why": "Het is oorspronkelijk een Italiaans liedje. Het stond twaalf weken bovenaan.",
+   "hint": "Hij was later coach bij The Voice."
+  },
+  {
+   "id": "2026-W52-g04",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 1,
+   "vorm": "Waar of niet waar?",
+   "q": "Kauwgom die je inslikt, blijft zeven jaar in je maag zitten.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Je poept het gewoon weer uit. Alleen als je er heel veel van eet, kan het misgaan."
+  },
+  {
+   "id": "2026-W52-g05",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 1,
+   "vorm": "Spreekwoord",
+   "q": "Je hebt ze niet allemaal op een rijtje. Wat vinden mensen van je?",
+   "a": 3,
+   "opts": [
+    "Je bent altijd te laat",
+    "Je vergeet elke afspraak",
+    "Je bent veel te eerlijk",
+    "Je bent een beetje gek"
+   ],
+   "why": "Engelsen zeggen dat je je knikkers kwijt bent.",
+   "hint": "Het gaat om wat er in je hoofd zit."
+  },
+  {
+   "id": "2026-W52-g06",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "vorm": "Quote of songtekst",
+   "q": "“To infinity and beyond!” Wie roept dat?",
+   "a": 1,
+   "opts": [
+    "Iron Man",
+    "Buzz Lightyear",
+    "Captain Kirk",
+    "Optimus Prime"
+   ],
+   "why": "In Toy Story denkt hij eerst dat hij een echte ruimteheld is, en geen speelgoed.",
+   "hint": "Hij heeft vleugels en een cowboyvriend."
+  },
+  {
+   "id": "2026-W52-g07",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "TikTok & internet",
+   "q": "Wat is “girl dinner”?",
+   "a": 2,
+   "opts": [
+    "Een avond uit eten met vriendinnen",
+    "Een maaltijd waarbij alles roze is",
+    "Een bordje losse hapjes, zonder koken",
+    "Een dieet dat door sterren is bedacht"
+   ],
+   "why": "Denk aan kaas, olijven, crackers en een halve augurk. In 2023 deed iedereen het, en eigenlijk al jaren daarvoor.",
+   "hint": "Je hoeft het fornuis niet aan te doen."
+  },
+  {
+   "id": "2026-W52-g08",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "Bij de begrafenis van de Amerikaanse president Jackson moest iemand de kamer uit. Wie en waarom?",
+   "a": 1,
+   "opts": [
+    "Zijn vrouw, want die lachte",
+    "Zijn papegaai, want die vloekte",
+    "Zijn hond, want die plaste",
+    "De dominee, want die was dronken"
+   ],
+   "why": "Hij had duidelijk goed naar de president geluisterd. Het verhaal is opgeschreven door een aanwezige dominee.",
+   "hint": "Hij praatte zijn baas na."
+  },
+  {
+   "id": "2026-W52-g09",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Hoelang duurde de langste zoen volgens Guinness World Records?",
+   "a": 1,
+   "opts": [
+    "46 minuten",
+    "Ruim 58 uur",
+    "Ruim 5 uur",
+    "Ruim 9 dagen"
+   ],
+   "why": "Een Thais stel deed het in 2013. Ze moesten zoenend naar de wc. Het record is afgeschaft, omdat het te gevaarlijk werd.",
+   "hint": "Meer dan twee dagen."
+  },
+  {
+   "id": "2026-W52-g10",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 4,
+   "vorm": "Merkverhaal",
+   "q": "Waarom zit er een hap uit de appel van Apple?",
+   "a": 1,
+   "opts": [
+    "Vanwege Adam en Eva",
+    "Zodat hij niet op een kers lijkt",
+    "De tekenaar had honger",
+    "Als eerbetoon aan Alan Turing"
+   ],
+   "why": "De mooie verhalen kloppen niet, zegt de ontwerper zelf. Dat “byte” als hap klinkt, ontdekte hij pas later.",
+   "hint": "Denk aan ander klein rond fruit."
+  },
+  {
+   "id": "2026-W52-g11",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "vorm": "Eten & drinken",
+   "q": "Hoe groeit een cashewnoot?",
+   "a": 1,
+   "opts": [
+    "In een peul",
+    "Onder aan een soort appel",
+    "Onder de grond",
+    "In een stekelige bol"
+   ],
+   "why": "Elke vrucht heeft maar één noot. In de schil zit een stof die flink kan branden op je huid.",
+   "hint": "Hij bungelt aan een vrucht."
+  },
+  {
+   "id": "2026-W52-g12",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 4,
+   "vorm": "Welke is verzonnen?",
+   "q": "Drie van deze wedstrijden bestaan echt. Welke is verzonnen?",
+   "a": 1,
+   "opts": [
+    "WK Wormen Lokken",
+    "WK Ballonnen Opeten",
+    "WK Moerassnorkelen",
+    "WK Luchtgitaar"
+   ],
+   "why": "Het WK Wormen Lokken is in Engeland: je laat de grond trillen en dan komen ze vanzelf.",
+   "hint": "Dit zou ook slecht zijn voor je maag."
+  },
+  {
+   "id": "2026-W52-g13",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "vorm": "Wat was er eerder?",
+   "q": "Welke beroemde vrouw is geboren in hetzelfde jaar als Martin Luther King?",
+   "a": 3,
+   "opts": [
+    "Moeder Teresa",
+    "Prinses Diana",
+    "Marie Curie",
+    "Anne Frank"
+   ],
+   "why": "Allebei in 1929. In je hoofd horen ze bij heel verschillende tijden.",
+   "hint": "Zij schreef een dagboek."
+  },
+  {
+   "id": "2026-W52-g14",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "Straattaal",
+   "q": "Iemand zit “op zijn tellie”. Waar is hij druk mee?",
+   "a": 0,
+   "opts": [
+    "Zijn telefoon",
+    "De televisie",
+    "Zijn telraam",
+    "Zijn huiswerk"
+   ],
+   "why": "Uitspraken als “bel me op mijn tellie” hoor je veel in raps. Ouderen denken aan de tv.",
+   "hint": "Hij zit te scrollen."
+  },
+  {
+   "id": "2026-W52-g15",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Welke is geen bloedgroep?",
+   "a": 2,
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "O"
+   ],
+   "why": "Er is ook nog AB. In Japan geloven veel mensen dat je bloedgroep je karakter bepaalt, net als een sterrenbeeld.",
+   "hint": "Het klinkt juist heel logisch."
+  },
+  {
+   "id": "2026-W52-g16",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 4,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik sprak met een computerstem, schreef over het heelal en speelde in The Simpsons. Wie ben ik?",
+   "a": 3,
+   "opts": [
+    "Albert Einstein",
+    "Bill Gates",
+    "Alan Turing",
+    "Stephen Hawking"
+   ],
+   "why": "Hij gaf een feest voor tijdreizigers en stuurde de uitnodiging pas daarna. Er kwam niemand.",
+   "hint": "Ik zat in een rolstoel."
+  },
+  {
+   "id": "2026-W52-g17",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "vorm": "Emoji-raadsel",
+   "q": "Welk spreekwoord is dit? 🗣️ 🥈 🤐 🥇",
+   "a": 1,
+   "opts": [
+    "Wie zwijgt, stemt toe",
+    "Spreken is zilver, zwijgen is goud",
+    "Geen woorden maar daden",
+    "Praatjes vullen geen gaatjes"
+   ],
+   "why": "Soms kun je beter je mond houden. Het gezegde bestaat in heel veel talen.",
+   "hint": "Kijk welke medaille bij welke mond hoort."
+  },
+  {
+   "id": "2026-W52-g18",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 4,
+   "vorm": "Showbizz",
+   "q": "Welke actrice bedacht mee aan de techniek waar later wifi uit voortkwam?",
+   "a": 0,
+   "opts": [
+    "Hedy Lamarr",
+    "Marilyn Monroe",
+    "Grace Kelly",
+    "Audrey Hepburn"
+   ],
+   "why": "Ze wilde in de Tweede Wereldoorlog torpedo’s beschermen tegen storing. Bijna niemand nam haar serieus.",
+   "hint": "Ze kwam uit Oostenrijk en was een ster in de jaren 40."
+  },
+  {
+   "id": "2026-W52-g19",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "vorm": "Dialect",
+   "q": "Mensen uit Tilburg heten “kruikenzeikers”. Waarom?",
+   "a": 0,
+   "opts": [
+    "Ze verkochten hun plas aan de wolfabriek",
+    "Ze dronken veel bier",
+    "Ze klaagden altijd",
+    "Ze werkten in een kruikenfabriek"
+   ],
+   "why": "In oude urine zit een stof waarmee je wol schoon kreeg. Arbeiders namen hun volle kruik mee.",
+   "hint": "Neem het woord heel letterlijk."
+  },
+  {
+   "id": "2026-W52-g20",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 4,
+   "vorm": "Afkorting",
+   "q": "De ANWB helpt je bij autopech. Voor wie was de club in 1883 bedoeld?",
+   "a": 2,
+   "opts": [
+    "Ruiters",
+    "Schippers",
+    "Fietsers",
+    "Treinreizigers"
+   ],
+   "why": "De w staat voor “wielrijders”. Auto’s bestonden toen nog amper.",
+   "hint": "Kijk naar wat de W zou kunnen zijn."
+  },
+  {
+   "id": "2026-W52-g21",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Hoelang bleef de kip met de langste vlucht ooit in de lucht?",
+   "a": 0,
+   "opts": [
+    "13 seconden",
+    "1 seconde",
+    "2 minuten",
+    "1 uur"
+   ],
+   "why": "Voor een kip is dat topsport. Die vlucht was ongeveer 90 meter.",
+   "hint": "Je kunt je adem zo lang inhouden."
+  },
+  {
+   "id": "2026-W52-g22",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik ging als meisje naar school in Pakistan, terwijl dat levensgevaarlijk was. Ik kreeg de Nobelprijs. Wie ben ik?",
+   "a": 3,
+   "opts": [
+    "Greta Thunberg",
+    "Benazir Bhutto",
+    "Moeder Teresa",
+    "Malala"
+   ],
+   "why": "Ze was 17 en daarmee de jongste winnaar ooit. Ze hoorde het nieuws in de scheikundeles.",
+   "hint": "Mijn voornaam is genoeg."
+  },
+  {
+   "id": "2026-W52-g23",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Op de Olympische Spelen van 1900 in Parijs schoten deelnemers op iets levends. Wat?",
+   "a": 1,
+   "opts": [
+    "Kikkers",
+    "Duiven",
+    "Konijnen",
+    "Appels op hoofden"
+   ],
+   "why": "Het was de enige keer dat er op de Spelen dieren werden gedood. Daarna werden het kleiduiven.",
+   "hint": "Ze lopen nu in elke stad."
+  },
+  {
+   "id": "2026-W52-g24",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Emoji-raadsel",
+   "q": "Welke stad is dit? 🌉 🌁 🚋",
+   "a": 0,
+   "opts": [
+    "San Francisco",
+    "Lissabon",
+    "Londen",
+    "Sydney"
+   ],
+   "why": "De mist boven de stad heeft een eigen naam en eigen accounts op internet: Karl.",
+   "hint": "De brug is oranjerood."
+  },
+  {
+   "id": "2026-W52-g25",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 3,
+   "vorm": "Waar of niet waar?",
+   "q": "De piramides in Egypte zijn vooral gebouwd door slaven.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Het waren betaalde arbeiders, die loon kregen in brood en bier. Hun graven liggen vlak bij de piramides."
+  },
+  {
+   "id": "2026-W52-g26",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 3,
+   "vorm": "TikTok & internet",
+   "q": "Een spelletje werd in 2022 een hype: elke dag één woord, met groene en gele vakjes. Voor wie bedacht de maker het?",
+   "a": 3,
+   "opts": [
+    "Zijn leerlingen",
+    "Een krant",
+    "Zijn oma",
+    "Zijn vriendin"
+   ],
+   "why": "Josh Wardle maakte Wordle omdat zij gek was op puzzels. De New York Times kocht het voor meer dan een miljoen dollar.",
+   "hint": "Liefde maakt creatief."
+  },
+  {
+   "id": "2026-W52-g27",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Raar gezegde",
+   "q": "Een Fransman belooft iets “als de kippen tanden krijgen”. Wanneer is dat?",
+   "a": 3,
+   "opts": [
+    "Met Pasen",
+    "Morgenvroeg",
+    "Als hij oud is",
+    "Nooit"
+   ],
+   "why": "Engelsen wachten tot varkens vliegen. Wij hebben het over sint-juttemis.",
+   "hint": "Kijk maar eens in de bek van een kip."
+  },
+  {
+   "id": "2026-W52-g28",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Merkverhaal",
+   "q": "Hoe kwam Levi’s aan de kleine koperen knopjes op de zakken?",
+   "a": 0,
+   "opts": [
+    "Een kleermaker wilde steviger werkbroeken",
+    "Een cowboy raakte zijn geld steeds kwijt",
+    "Een generaal wilde herkenbare uniformen",
+    "Een smid had te veel koper over"
+   ],
+   "why": "Jacob Davis had geen geld voor een patent en vroeg Levi Strauss om hulp. In 1873 kregen ze het samen.",
+   "hint": "Het heeft te maken met scheuren."
+  },
+  {
+   "id": "2026-W52-g29",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Welke is verzonnen?",
+   "q": "Drie van deze angsten bestaan echt. Welke is verzonnen?",
+   "a": 1,
+   "opts": [
+    "Angst voor knopen aan kleding",
+    "Angst voor sokken met teentjes",
+    "Angst voor groepjes gaatjes",
+    "Angst voor clowns"
+   ],
+   "why": "Steve Jobs had volgens verhalen iets tegen knopen en droeg daarom coltruien.",
+   "hint": "Hij gaat over je voeten."
+  },
+  {
+   "id": "2026-W52-g30",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Eten & drinken",
+   "q": "Saffraan is duurder dan zilver. Waar komt het van?",
+   "a": 3,
+   "opts": [
+    "Een kaneelboom",
+    "Een zeester",
+    "Een paddenstoel",
+    "Een krokus"
+   ],
+   "why": "Uit elke bloem komen maar drie draadjes, die je met de hand moet plukken.",
+   "hint": "De bloem groeit uit een klein bolletje."
+  },
+  {
+   "id": "2026-W52-g31",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Wat was er eerder?",
+   "q": "Welk land is het jongst?",
+   "a": 1,
+   "opts": [
+    "Kosovo",
+    "Zuid-Soedan",
+    "Kroatië",
+    "Oekraïne"
+   ],
+   "why": "Het werd in 2011 onafhankelijk van Soedan. Het had meteen een vlag, een volkslied en een voetbalelftal.",
+   "hint": "Het ligt in Afrika."
+  },
+  {
+   "id": "2026-W52-g32",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 3,
+   "vorm": "Straattaal",
+   "q": "“Ik ga een tori vertellen.” Wat krijg je te horen?",
+   "a": 3,
+   "opts": [
+    "Een mop",
+    "Een excuus",
+    "Een geheim wachtwoord",
+    "Een verhaal"
+   ],
+   "why": "Uit het Surinaams, en dat komt weer van het Engelse “story”.",
+   "hint": "Haal de S van een Engels woord weg."
+  },
+  {
+   "id": "2026-W52-g33",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Welke ster stal met een jurk van rauw vlees de show op een prijsuitreiking in 2010?",
+   "a": 3,
+   "opts": [
+    "Miley Cyrus",
+    "Björk",
+    "Cher",
+    "Lady Gaga"
+   ],
+   "why": "De jurk werd later gedroogd en ligt in een museum. Vegetariërs vonden er wel iets van.",
+   "hint": "Haar fans heten Little Monsters."
+  },
+  {
+   "id": "2026-W52-g34",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Welk automerk is van oorsprong niet Duits?",
+   "a": 3,
+   "opts": [
+    "Opel",
+    "Porsche",
+    "Volkswagen",
+    "Škoda"
+   ],
+   "why": "Škoda komt uit Tsjechië en begon ooit met fietsen. Het merk is nu wel van Volkswagen.",
+   "hint": "Er staat een haakje op de letter."
+  },
+  {
+   "id": "2026-W52-g35",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Wat gebeurde er met de hersenen van Einstein na zijn dood in 1955?",
+   "a": 0,
+   "opts": [
+    "Een arts nam ze stiekem mee",
+    "Ze werden verbrand op zee",
+    "Ze liggen in het Witte Huis",
+    "Ze werden geveild"
+   ],
+   "why": "Hij bewaarde ze jarenlang in potten in huis en reed er zelfs mee door Amerika.",
+   "hint": "Iemand had geen toestemming gevraagd."
+  },
+  {
+   "id": "2026-W52-g36",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Dialect",
+   "q": "Een Vlaming heeft “goesting”. Wat heeft hij?",
+   "a": 1,
+   "opts": [
+    "Koorts",
+    "Zin",
+    "Gasten",
+    "Haast"
+   ],
+   "why": "“Ik heb goesting in frieten” hoor je daar dus vaak. Het woord is verwant aan het Franse “goût”, smaak.",
+   "hint": "Hij wil iets graag."
+  },
+  {
+   "id": "2026-W52-g37",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Waar of niet waar?",
+   "q": "Je kunt niet neuriën als je je neus dichtknijpt.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "De lucht moet door je neus naar buiten. Probeer het maar, we wachten wel even."
+  },
+  {
+   "id": "2026-W52-g38",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 3,
+   "vorm": "Quote of songtekst",
+   "q": "“Ik denk, dus ik ben.” Welke filosoof bedacht dat, terwijl hij twijfelde aan alles?",
+   "a": 2,
+   "opts": [
+    "Plato",
+    "Nietzsche",
+    "Descartes",
+    "Spinoza"
+   ],
+   "why": "De Fransman woonde jarenlang in Nederland, omdat hij hier rustig kon nadenken.",
+   "hint": "Het is een Fransman."
+  },
+  {
+   "id": "2026-W52-g39",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 2,
+   "vorm": "Afkorting",
+   "q": "Bij voetbal grijpt de VAR in. Waar staat VAR voor?",
+   "a": 3,
+   "opts": [
+    "Very accurate replay",
+    "Voetbal arbitrage raad",
+    "Vote and review",
+    "Video assistant referee"
+   ],
+   "why": "Hij zit vaak niet eens in het stadion. De Nederlandse VAR kijkt mee vanuit Zeist.",
+   "hint": "Hij kijkt naar beelden."
+  },
+  {
+   "id": "2026-W52-g40",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Eten & drinken",
+   "q": "Een pinda is geen echte noot. Bij welke groep hoort hij wel?",
+   "a": 2,
+   "opts": [
+    "Zaden van bomen",
+    "Paddenstoelen",
+    "Bonen en erwten",
+    "Granen"
+   ],
+   "why": "Hij groeit onder de grond in een peul. Een walnoot voelt zich dus flink beter dan hij.",
+   "hint": "Denk aan de peul."
+  },
+  {
+   "id": "2026-W52-g41",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 2,
+   "vorm": "Wat was er eerder?",
+   "q": "Welk speelgoed bestaat het langst?",
+   "a": 2,
+   "opts": [
+    "Monopoly",
+    "Barbie",
+    "De teddybeer",
+    "De Rubiks kubus"
+   ],
+   "why": "Hij is van rond 1902 en genoemd naar de Amerikaanse president Theodore “Teddy” Roosevelt.",
+   "hint": "Je kunt ermee knuffelen."
+  },
+  {
+   "id": "2026-W52-g42",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "Straattaal",
+   "q": "“Dat is echt cringe.” Wat voel je dan?",
+   "a": 1,
+   "opts": [
+    "Een beetje jaloezie",
+    "Plaatsvervangende schaamte",
+    "Zenuwen voor een date",
+    "Heimwee naar vroeger"
+   ],
+   "why": "Van een Engels woord voor ineenkrimpen. Precies wat je tenen doen bij je vaders dansje.",
+   "hint": "Je tenen krommen vanzelf."
+  },
+  {
+   "id": "2026-W52-g43",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Welke is verzonnen?",
+   "q": "Drie van deze kinderen van sterren heten echt zo. Welke naam is verzonnen?",
+   "a": 0,
+   "opts": [
+    "Wifi West",
+    "Apple Martin",
+    "North West",
+    "X Æ A-12"
+   ],
+   "why": "Apple is van Gwyneth Paltrow, North van Kim Kardashian en X Æ A-12 van Elon Musk.",
+   "hint": "Deze naam werkt niet op zolder."
+  },
+  {
+   "id": "2026-W52-g44",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 2,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik was 76 jaar lang een planeet, tot ze me in 2006 zomaar degradeerden. Wie ben ik?",
+   "a": 0,
+   "opts": [
+    "Pluto",
+    "Neptunus",
+    "De maan",
+    "Ceres"
+   ],
+   "why": "Een meisje van elf bedacht zijn naam. Fans zijn er nog steeds boos over.",
+   "hint": "Ik deel mijn naam met een hond van Disney."
+  },
+  {
+   "id": "2026-W52-g45",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 2,
+   "vorm": "Raar gezegde",
+   "q": "Wij hebben een kikker in onze keel. Wat hebben Fransen daar?",
+   "a": 2,
+   "opts": [
+    "Een slak",
+    "Een haan",
+    "Een kat",
+    "Een oester"
+   ],
+   "why": "“Avoir un chat dans la gorge.” Klinkt nog een stuk ongemakkelijker.",
+   "hint": "Miauw."
+  },
+  {
+   "id": "2026-W52-g46",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Emoji-raadsel",
+   "q": "Welke stad is dit? 🎰 🏜️ 💒",
+   "a": 3,
+   "opts": [
+    "Dubai",
+    "Monaco",
+    "Los Angeles",
+    "Las Vegas"
+   ],
+   "why": "Je kunt er trouwen in een halfuur, eventueel met Elvis erbij.",
+   "hint": "Wat hier gebeurt, blijft hier."
+  },
+  {
+   "id": "2026-W52-g47",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "vorm": "Merkverhaal",
+   "q": "Waar staan de vier ringen van Audi voor?",
+   "a": 3,
+   "opts": [
+    "Vier races die het merk won",
+    "Vier zonen van de oprichter",
+    "Vier steden met een fabriek",
+    "Vier autobedrijven die samengingen"
+   ],
+   "why": "Audi betekent “luister!” in het Latijn. De oprichter heette Horch, en dat is Duits voor hetzelfde.",
+   "hint": "Samen sta je sterker."
+  },
+  {
+   "id": "2026-W52-g48",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Gok het maar",
+   "q": "Hoelang is een olifant zwanger?",
+   "a": 2,
+   "opts": [
+    "4 maanden",
+    "9 maanden",
+    "Bijna 2 jaar",
+    "5 jaar"
+   ],
+   "why": "Het kalf weegt bij de geboorte al zo’n honderd kilo.",
+   "hint": "Langer dan jouw moeder."
+  },
+  {
+   "id": "2026-W52-g49",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "TikTok & internet",
+   "q": "Welke app stopte in 2017, terwijl iedereen gek was op de filmpjes van zes seconden?",
+   "a": 1,
+   "opts": [
+    "Periscope",
+    "Vine",
+    "Hyves",
+    "Snapchat"
+   ],
+   "why": "Shawn Mendes en Logan Paul werden er bekend. Fans kijken nog steeds naar verzamelvideo’s.",
+   "hint": "Het is ook een Engels woord voor een klimplant."
+  },
+  {
+   "id": "2026-W52-g50",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Paul voorspelde op het WK van 2010 steeds de goede winnaar. Wie was Paul?",
+   "a": 2,
+   "opts": [
+    "Een papegaai",
+    "Een helderziende",
+    "Een octopus",
+    "Een robot"
+   ],
+   "why": "Hij koos uit twee bakjes met een vlag. Hij had het ook goed dat Nederland de finale zou verliezen.",
+   "hint": "Hij had acht armen."
+  },
+  {
+   "id": "2026-W52-n01",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "vorm": "Showbizz",
+   "q": "Welke acteur werd in november 2026 bekendgemaakt als de nieuwe James Bond?",
+   "a": 3,
+   "opts": [
+    "Harry Styles",
+    "Tom Holland",
+    "Jacob Elordi",
+    "Robert Pattinson"
+   ],
+   "why": "Hij werd beroemd als vampier in Twilight en speelt ook Batman. Hij kon het zelf ook nog niet echt geloven.",
+   "hint": "Hij was een glinsterende vampier.",
+   "date": "2026-12-10",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/film/6419388/bond-rol-voelt-nog-niet-echt-voor-robert-pattinson-nu-nog-met-batman-bezig.html"
+   }
+  },
+  {
+   "id": "2026-W52-n02",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 1,
+   "vorm": "Bizar maar waar",
+   "q": "Wat spoelde er in november 2026 aan op een strand in Bulgarije?",
+   "a": 0,
+   "opts": [
+    "Levensgrote kerstmannen",
+    "Duizend badeenden",
+    "Een lading pizza’s",
+    "Een spookschip"
+   ],
+   "why": "De ene zat op een koperkleurig paard, de andere in een slee vol cadeaus. Ze kwamen uit een zeecontainer.",
+   "hint": "Ho, ho, ho.",
+   "date": "2026-11-24",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2640886"
+   }
+  },
+  {
+   "id": "2026-W52-n03",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "q": "Banksy maakte eind 2026 een muurschildering op een telefoonwinkel in Wales. Wat zit er vast in de telefoondraden?",
+   "a": 2,
+   "opts": [
+    "Een vlieger",
+    "Een paraplu",
+    "Een luchtballon",
+    "Een engel"
+   ],
+   "why": "Hij is knalgeel. De eigenaar van de winkel was dolblij, want een Banksy is veel waard.",
+   "hint": "Je zweeft ermee boven het landschap.",
+   "date": "2026-12-16",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2644237"
+   }
+  },
+  {
+   "id": "2026-W52-n04",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Sicilië wil jongeren vanaf 2027 betalen om op het eiland te blijven. Hoeveel per maand?",
+   "a": 0,
+   "opts": [
+    "500 euro",
+    "50 euro",
+    "2.500 euro",
+    "5.000 euro"
+   ],
+   "why": "Het is een proef voor inwoners van 18 tot en met 25 jaar. Veel jongeren vertrekken om ergens anders werk te zoeken.",
+   "hint": "Genoeg voor een studentenkamer, niet voor een villa.",
+   "date": "2026-12-17",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/opmerkelijk/6420264/sicilie-gaat-jongeren-500-euro-betalen-om-langer-op-het-eiland-te-blijven.html"
+   }
+  },
+  {
+   "id": "2026-W52-n05",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 4,
+   "vorm": "Waar of niet waar?",
+   "q": "NASA zocht in november 2026 mensen die op de maan willen wonen en werken.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "De astronauten moeten er een basis bouwen. Van daaruit wil NASA ooit naar Mars.",
+   "date": "2026-11-09",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/wetenschap/6416052/nasa-opent-vacature-voor-astronauten-die-op-de-maan-willen-wonen-en-werken.html"
+   }
+  },
+  {
+   "id": "2026-W52-n06",
+   "type": "actueel",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "Straattaal",
+   "q": "Vlaamse kinderen kozen in november 2026 “faah” als Kinderwoord van het Jaar. Wanneer roep je dat?",
+   "a": 1,
+   "opts": [
+    "Als je honger hebt",
+    "Als je pech hebt",
+    "Als je wint",
+    "Als je verliefd bent"
+   ],
+   "why": "Karrewiet geeft als voorbeeld: “We hebben veel huiswerk, faah.” Een jaar eerder won “6 7”.",
+   "hint": "Je laat bijvoorbeeld je ijsje vallen.",
+   "date": "2026-11-30",
+   "source": {
+    "name": "VRT",
+    "url": "https://www.vrt.be/nl/ketnet-voor-ouders/nieuws-van-ketnet-en-ketnet-junior/faah-en-huss-huss-huss-verkozen-als-kinder-en-tienerwoord-van-2026"
+   }
+  },
+  {
+   "id": "2026-W52-n07",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 4,
+   "vorm": "TikTok & internet",
+   "q": "Van wie was “hate that i made you love me”, volgens TikTok het grootste liedje van 2026 in de app?",
+   "a": 0,
+   "opts": [
+    "Ariana Grande",
+    "Sabrina Carpenter",
+    "Billie Eilish",
+    "Olivia Rodrigo"
+   ],
+   "why": "Het stond zowel in Amerika als wereldwijd bovenaan in het jaaroverzicht.",
+   "hint": "Ze speelt Glinda in de film Wicked.",
+   "date": "2026-12-04",
+   "source": {
+    "name": "TikTok Newsroom",
+    "url": "https://newsroom.tiktok.com/?lang=en"
+   }
+  },
+  {
+   "id": "2026-W52-n08",
+   "type": "actueel",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "In een ziekenhuis in Taiwan stond in december 2026 een kerstboom van een apart materiaal. Welk?",
+   "a": 0,
+   "opts": [
+    "Galstenen",
+    "Melktanden",
+    "Gipsverband",
+    "Lege pillenstrips"
+   ],
+   "why": "Het waren er ruim drieduizend, allemaal bij patiënten weggehaald. De boom ging meteen viral.",
+   "hint": "Ze zijn klein, hard en komen uit je buik.",
+   "date": "2026-12-18",
+   "source": {
+    "name": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/"
+   }
+  },
+  {
+   "id": "2026-W52-n09",
+   "type": "actueel",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "q": "In een graf van 2.800 jaar oud in Siberië lag bewijs van een oud pretje. Wat vonden archeologen?",
+   "a": 1,
+   "opts": [
+    "Een dobbelsteen",
+    "Zaden van cannabis",
+    "Een fles wodka",
+    "Een kaartspel"
+   ],
+   "why": "Het is volgens hen het oudste bewijs dat mensen het gebruikten om high te worden.",
+   "hint": "In Nederland zijn er speciale koffiezaken voor.",
+   "date": "2026-11-06",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/wetenschap/6415747/siberische-graftombe-van-2800-jaar-oud-toont-oudste-sporen-cannabisgebruik.html"
+   }
+  },
+  {
+   "id": "2026-W52-n10",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Voor de Amerikaanse kust zwom in december 2026 een recordgrote witte haai. Hoe zwaar was hij?",
+   "a": 1,
+   "opts": [
+    "100 kilo",
+    "1.000 kilo",
+    "300 kilo",
+    "10.000 kilo"
+   ],
+   "why": "Hij was bijna vijf meter lang. Zo’n groot mannetje was daar nog nooit gezien.",
+   "hint": "Net zo zwaar als een kleine auto.",
+   "date": "2026-12-10",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/dieren/6419436/uitzonderlijk-grote-haai-van-1000-kilo-gespot-voor-amerikaanse-kust.html"
+   }
+  },
+  {
+   "id": "2026-W52-n11",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 4,
+   "vorm": "Quote of songtekst",
+   "q": "Dionne Warwick stopte in december 2026 na 66 jaar met optreden. Welke reden gaf ze?",
+   "a": 2,
+   "opts": [
+    "“Ik ken de tekst niet meer”",
+    "“Mijn hond mist me”",
+    "“Mijn voeten worden moe”",
+    "“De jurken passen niet”"
+   ],
+   "why": "Ze is 86 en werd bekend met liedjes als Walk On By. Ze had ook problemen met haar gezondheid.",
+   "hint": "Ze staat al 66 jaar op het podium. Staat.",
+   "date": "2026-12-15",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/muziek/6419895/dionne-warwick-stopt-na-66-jaar-met-optreden-mijn-voeten-worden-moe.html"
+   }
+  },
+  {
+   "id": "2026-W52-n12",
+   "type": "actueel",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Showbizz",
+   "q": "Maarten van Rossem bestelde in 2026 per ongeluk iets te veel op internet. Wat?",
+   "a": 0,
+   "opts": [
+    "44 onderbroeken",
+    "100 blikken soep",
+    "12 broodroosters",
+    "60 paar sokken"
+   ],
+   "why": "Hij neemt zich voor om beter op te letten bij webwinkels. Hij kocht ook een smartwatch met Snoopy erop.",
+   "hint": "Hij kan nu anderhalve maand zonder wassen.",
+   "date": "2026-12-19",
+   "source": {
+    "name": "AD",
+    "url": "https://www.ad.nl/binnenland/maarten-van-rossem-kocht-zijn-eerste-smartwatch-met-wijzerplaat-van-snoopy-het-belt-112-als-ik-val~a2be964e/"
+   }
+  },
+  {
+   "id": "2026-W52-n13",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 4,
+   "vorm": "Waar of niet waar?",
+   "q": "Voor een MRI-scan moet je altijd in een smalle buis liggen. Aan iets anders werkt niemand.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "In november 2026 lieten onderzoekers een MRI-scanner zien in de vorm van een luie stoel.",
+   "date": "2026-11-23",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/gezondheid/6417464/onderzoekers-ontwikkelen-open-mri-scanner-in-de-vorm-van-een-luie-stoel.html"
+   }
+  },
+  {
+   "id": "2026-W52-n14",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 4,
+   "vorm": "TikTok & internet",
+   "q": "Waarom kreeg TikTok in december 2026 een boete van bijna 2 miljard euro van de EU?",
+   "a": 0,
+   "opts": [
+    "De app is te verslavend",
+    "Er staat te veel reclame op",
+    "De dansjes zijn gestolen",
+    "Het laadt te langzaam"
+   ],
+   "why": "Het ging vooral om het ontwerp, waardoor je maar blijft swipen. Nog één filmpje dan.",
+   "hint": "Je weet precies waarom als je er weer een uur op zat.",
+   "date": "2026-12-17",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/tech/6420197/tiktok-is-volgens-eu-te-verslavend-en-krijgt-daarom-boete-van-19-miljard-euro.html"
+   }
+  },
+  {
+   "id": "2026-W52-n15",
+   "type": "actueel",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "Straattaal",
+   "q": "“Huss huss huss” was het Vlaamse Tienerwoord van 2026. Wat bedoel je ermee?",
+   "a": 2,
+   "opts": [
+    "Wees stil",
+    "Kom knuffelen",
+    "Schiet op",
+    "Dat is roddel"
+   ],
+   "why": "De kleintjes kozen “faah”, voor als iets misgaat.",
+   "hint": "Je bent al te laat en je vriendin staat nog voor de spiegel.",
+   "date": "2026-11-30",
+   "source": {
+    "name": "VRT",
+    "url": "https://www.vrt.be/nl/over-ons/nieuws-over-vrt/faah-en-huss-huss-huss-verkozen-als-kinder-en-tienerwoord-van-2026"
+   }
+  },
+  {
+   "id": "2026-W52-n16",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Een oude afdruk van De grote golf van Hokusai werd in december 2026 geveild. Voor hoeveel?",
+   "a": 3,
+   "opts": [
+    "Ruim 27.000 euro",
+    "Ruim 270.000 euro",
+    "Ruim 270 miljoen euro",
+    "Ruim 2,7 miljoen euro"
+   ],
+   "why": "Het veilinghuis had op zo’n half miljoen gerekend. Je kent hem misschien als emoji: 🌊.",
+   "hint": "Veel meer dan verwacht, maar minder dan een Van Gogh.",
+   "date": "2026-12-12",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2643457"
+   }
+  },
+  {
+   "id": "2026-W52-n17",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "Een nieuwe vissoort uit Oost-Afrika kreeg een naam uit de film. Welke?",
+   "a": 1,
+   "opts": [
+    "Nemobaars",
+    "Wakandavis",
+    "Shrekforel",
+    "Avatarhaai"
+   ],
+   "why": "Wakanda is het land uit Black Panther. In tien jaar zijn daar meer dan negenhonderd nieuwe soorten gevonden.",
+   "hint": "Denk aan de film Black Panther.",
+   "date": "2026-12-03",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/dieren/6418602/wakandavis-en-vulkaanpad-ruim-900-nieuwe-soorten-ontdekt-in-oost-afrika.html"
+   }
+  },
+  {
+   "id": "2026-W52-n18",
+   "type": "actueel",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "q": "Archeologen in Irak vonden een gebouw dat misschien wel de oudste … ter wereld is, zo werd in december 2026 bekend.",
+   "a": 2,
+   "opts": [
+    "Bioscoop",
+    "Gevangenis",
+    "Kroeg",
+    "Sportschool"
+   ],
+   "why": "Op kleitabletten van 4.000 jaar oud staat dat er bier en gerst zijn gekocht. Er stonden ook ovens.",
+   "hint": "Er werd flink gedronken.",
+   "date": "2026-12-01",
+   "source": {
+    "name": "Metro",
+    "url": "https://metro.co.uk/2026/12/01/incredible-4-000-year-old-discovery-worlds-first-pub-29827631/"
+   }
+  },
+  {
+   "id": "2026-W52-n19",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 4,
+   "vorm": "Showbizz",
+   "q": "In China werden voorvertoningen van Dune: Part Three geschrapt. Waar had iemand van de film iets over gezegd?",
+   "a": 2,
+   "opts": [
+    "De Chinese muur",
+    "Het eten in China",
+    "De Dalai Lama",
+    "TikTok"
+   ],
+   "why": "Het ging om de kostuumontwerpster. De geestelijk leider van Tibet ligt in China heel gevoelig.",
+   "hint": "Hij is een geestelijk leider in oranje en rood.",
+   "date": "2026-12-20",
+   "source": {
+    "name": "De Telegraaf",
+    "url": "https://www.telegraaf.nl/entertainment/media/china-schrapt-voorvertoningen-van-dune-3-om-uitspraken-van-kostuumontwerpster-over-separatist-dalai-lama/166528961.html"
+   }
+  },
+  {
+   "id": "2026-W52-n20",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "vorm": "Waar of niet waar?",
+   "q": "Twee miljoen jaar geleden jaagden er reuzenorka’s in de Noordzee.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Dat bleek in november 2026 uit fossielen. Ze joegen op grote prooien.",
+   "date": "2026-11-11",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/dieren/6416225/reuzenorka-jaagde-twee-miljoen-jaar-geleden-al-op-grote-prooien-in-noordzee.html"
+   }
+  },
+  {
+   "id": "2026-W52-n21",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "In december 2026 liepen 120 mensen een hele marathon in Londen. Waar?",
+   "a": 1,
+   "opts": [
+    "In de metro",
+    "In een IKEA",
+    "In een parkeergarage",
+    "In een museum"
+   ],
+   "why": "Ruim 42 kilometer langs de keukens en de kussens. Eindelijk mensen die de uitgang zochten én snel waren.",
+   "hint": "Volg de pijlen op de vloer.",
+   "date": "2026-12-15",
+   "source": {
+    "name": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/"
+   }
+  },
+  {
+   "id": "2026-W52-n22",
+   "type": "actueel",
+   "cat": "Actualiteit & trends",
+   "level": 3,
+   "vorm": "Straattaal",
+   "q": "“Ragebait” werd in oktober 2026 gekozen tot jongerenwoord van het jaar in Duitsland. Wat is het?",
+   "a": 0,
+   "opts": [
+    "Iets posten om mensen boos te maken",
+    "Boos worden omdat je een game verliest",
+    "Iemand pesten in een groepsapp",
+    "Een ruzie filmen en doorsturen"
+   ],
+   "why": "Boze reacties zorgen voor veel bereik, en dus voor geld. De beste reactie is dus: doorswipen.",
+   "hint": "Bait is Engels voor lokaas.",
+   "date": "2026-10-10",
+   "source": {
+    "name": "Evangelisch.de",
+    "url": "https://www.evangelisch.de/inhalte/259925/10-10-2026/wenn-wut-fur-aufmerksamkeit-sorgen-soll"
+   }
+  },
+  {
+   "id": "2026-W52-n23",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Welke Nederlandse vechtsporter speelt een bijrol in Road House 2, dat in 2027 uitkomt?",
+   "a": 3,
+   "opts": [
+    "Badr Hari",
+    "Reinier de Ridder",
+    "Alistair Overeem",
+    "Rico Verhoeven"
+   ],
+   "why": "De kickbokser speelt mee in het vervolg op de film uit 2024, met Jake Gyllenhaal.",
+   "hint": "Hij was jarenlang de beste kickbokser in het zwaargewicht.",
+   "date": "2026-12-06",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/film/6418928/road-house-vervolg-met-rico-verhoeven-eind-maart-te-zien.html"
+   }
+  },
+  {
+   "id": "2026-W52-n24",
+   "type": "actueel",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Een Amerikaan brak in december 2026 het record voor de langste armhaar. Hoe lang is die haar?",
+   "a": 2,
+   "opts": [
+    "5 centimeter",
+    "9 centimeter",
+    "25 centimeter",
+    "80 centimeter"
+   ],
+   "why": "Het gaat om één haar op zijn arm. De meeste armharen worden maar een paar centimeter.",
+   "hint": "Bijna zo lang als een liniaal van school.",
+   "date": "2026-12-12",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/opmerkelijk/6419644/man-breekt-record-met-langste-armhaar-ter-wereld-haarlokken-van-25-centimeter.html"
+   }
+  },
+  {
+   "id": "2026-W52-n25",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "q": "Een Canadese kreeg in november 2026 een boete in haar zelfrijdende auto. Wat deed ze achter het stuur?",
+   "a": 1,
+   "opts": [
+    "Haar haren knippen",
+    "Slapen",
+    "Netflix kijken",
+    "Een vergadering leiden"
+   ],
+   "why": "Het gebeurde in de spits. Ook als een auto veel zelf kan, moet je zelf blijven opletten.",
+   "hint": "Haar ogen waren dicht.",
+   "date": "2026-11-12",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2639175"
+   }
+  },
+  {
+   "id": "2026-W52-n26",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Waar of niet waar?",
+   "q": "De hele Avengers: Doomsday-film was in elke bioscoop precies hetzelfde, ook het extra stukje na de aftiteling.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Alleen in speciale zalen kreeg je de extra scène te zien. Fans en gewone bioscopen waren daar in december 2026 boos over.",
+   "date": "2026-12-17",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/film/6420162/avengers-doomsday-in-twee-versies-in-bioscoop-boosheid-om-ontbrekende-scene.html"
+   }
+  },
+  {
+   "id": "2026-W52-n27",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Netflix kreeg in Italië een boete van 420.000 euro voor een grap. Waarover ging die grap?",
+   "a": 3,
+   "opts": [
+    "De paus",
+    "Ananas op pizza",
+    "De scheve toren van Pisa",
+    "De piemel van een beroemd beeld"
+   ],
+   "why": "Het ging om Michelangelo’s David, in de film 6 Underground. Niemand had toestemming gevraagd om het beeld te laten zien.",
+   "hint": "Het beeld heeft geen kleren aan.",
+   "date": "2026-12-01",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2641758"
+   }
+  },
+  {
+   "id": "2026-W52-n28",
+   "type": "actueel",
+   "cat": "Geschiedenis",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Een Schot zette in 2026 een kunstkerstboom neer die al heel lang in de familie is. Hoe oud is hij?",
+   "a": 3,
+   "opts": [
+    "16 jaar",
+    "56 jaar",
+    "316 jaar",
+    "116 jaar"
+   ],
+   "why": "Zijn oudtante kocht hem. De boom overleefde een brand en draait rondjes op de muziek van Stille Nacht.",
+   "hint": "Hij is ouder dan de Tweede Wereldoorlog, maar niet uit de tijd van Napoleon.",
+   "date": "2026-12-18",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/opmerkelijk/6420381/schotse-man-heeft-kerstboom-die-al-116-jaar-meegaat-en-brand-overleefde.html"
+   }
+  },
+  {
+   "id": "2026-W52-n29",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "q": "De premier van Ethiopië stuurde in oktober 2026 zijn eigen ministers op pad. Waarheen?",
+   "a": 3,
+   "opts": [
+    "Een stilteretraite",
+    "Een kookcursus",
+    "De sauna",
+    "Een militaire training"
+   ],
+   "why": "Hij deed zelf ook mee. Volgens hem hoort bij leiderschap ijzeren discipline.",
+   "hint": "Even niet vergaderen, maar opdrukken.",
+   "date": "2026-10-31",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2637522"
+   }
+  },
+  {
+   "id": "2026-W52-n30",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Mark Zuckerberg kreeg in december 2026 zijn vierde kind. Wat was er deze keer anders?",
+   "a": 0,
+   "opts": [
+    "Het was een jongen",
+    "Het was een tweeling",
+    "De naam is een cijfer",
+    "Het werd live uitgezonden"
+   ],
+   "why": "Hij en Priscilla Chan hadden al drie dochters. Hij maakte het bekend op Instagram, dat ook van hem is.",
+   "hint": "Hij had al drie dochters.",
+   "date": "2026-12-18",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/achterklap/6420299/mark-zuckerberg-en-vrouw-priscilla-chan-verwelkomen-vierde-kind.html"
+   }
+  },
+  {
+   "id": "2026-W52-n31",
+   "type": "actueel",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Agenten in het Franse Lourdes hadden in oktober 2026 last van stress en “boze geesten”. Wie lieten ze komen?",
+   "a": 1,
+   "opts": [
+    "Een clown",
+    "Een sjamaan",
+    "Een kapper",
+    "Een exorcist uit Rome"
+   ],
+   "why": "Ze betaalden het zelf. Hun bazen waren er niet blij mee.",
+   "hint": "Iemand die contact zegt te maken met geesten.",
+   "date": "2026-11-23",
+   "source": {
+    "name": "Metro",
+    "url": "https://metro.co.uk/2026/11/23/police-call-shaman-rid-station-evil-spirits-29813689/"
+   }
+  },
+  {
+   "id": "2026-W52-n32",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "In het Zweedse Gävle staat elke kerst een reuzengeit van stro. Hoeveel van de 60 gingen er in vlammen op?",
+   "a": 3,
+   "opts": [
+    "3",
+    "11",
+    "59",
+    "30"
+   ],
+   "why": "Veel mensen proberen hem stiekem aan te steken. Iemand wilde hem zelfs met een helikopter ontvoeren.",
+   "hint": "Precies de helft.",
+   "date": "2026-12-07",
+   "source": {
+    "name": "Metro",
+    "url": "https://metro.co.uk/2026/12/07/bizarre-story-giant-christmas-goat-burned-run-shot-29838081/"
+   }
+  },
+  {
+   "id": "2026-W52-n33",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "q": "Chimpansee Roger (35) kreeg in december 2026 als eerste van zijn soort iets wat veel mensen hebben. Wat?",
+   "a": 0,
+   "opts": [
+    "Een pacemaker",
+    "Een kunstgebit",
+    "Een bril",
+    "Een gehoorapparaat"
+   ],
+   "why": "Zijn hart klopte veel te langzaam. De operatie lukte en hij is weer opgeknapt.",
+   "hint": "Het helpt zijn hart.",
+   "date": "2026-12-18",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/dieren/6420396/chimpansee-35-krijgt-als-eerste-van-zijn-soort-een-pacemaker-voor-zijn-hart.html"
+   }
+  },
+  {
+   "id": "2026-W52-n34",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Welk omstreden realityprogramma keert terug, zo werd in december 2026 bekend? Deelnemers wonen samen in een villa.",
+   "a": 0,
+   "opts": [
+    "De Gouden Kooi",
+    "Big Brother",
+    "Utopia",
+    "Expeditie Robinson"
+   ],
+   "why": "Het was van 2006 tot 2008 op tv en kreeg veel kritiek, omdat bewoners elkaar wegpestten.",
+   "hint": "Het klinkt als een duur vogelhok.",
+   "date": "2026-12-13",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/algemeen/6419754/omstreden-programma-de-gouden-kooi-keert-terug-met-strategische-opdrachten.html"
+   }
+  },
+  {
+   "id": "2026-W52-n35",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "In het Italiaanse Corleone komt een boete voor selfies, bleek in december 2026. Waar mag het niet meer?",
+   "a": 2,
+   "opts": [
+    "Bij de fontein",
+    "In pizzeria’s",
+    "Bij graven van maffiabazen",
+    "Op bruiloften"
+   ],
+   "why": "De boete is 500 euro. Corleone is wereldberoemd door de films van The Godfather.",
+   "hint": "Denk aan de film The Godfather.",
+   "date": "2026-12-15",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/opmerkelijk/6419985/sicilie-is-toeristen-bij-maffiagraven-in-corleone-zat-en-gaat-selfies-beboeten.html"
+   }
+  },
+  {
+   "id": "2026-W52-n36",
+   "type": "actueel",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Een Britse familie at in december 2026 een cake op die oma had gebakken. Hoe oud was de cake?",
+   "a": 3,
+   "opts": [
+    "2 jaar",
+    "12 jaar",
+    "102 jaar",
+    "52 jaar"
+   ],
+   "why": "Hij kwam uit 1974 en smaakte “bijzonder” en “bitter”. Ze hadden vooraf een paar glazen wijn nodig.",
+   "hint": "Oma bakte hem in de tijd van ABBA.",
+   "date": "2026-12-15",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/opmerkelijk/6419961/britse-familie-eet-met-vijf-generaties-cake-die-in-1974-door-oma-was-gemaakt.html"
+   }
+  },
+  {
+   "id": "2026-W52-n37",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "André Hazes kon eind 2026 even niet zingen door stemproblemen. Wat ging hij doen?",
+   "a": 1,
+   "opts": [
+    "Vuurwerk importeren",
+    "Haarproducten verkopen",
+    "Een viskraam beginnen",
+    "Voetbaltrainer worden"
+   ],
+   "why": "Hij werkt samen met het merk Fred. Zijn kapsel moet nu dus altijd goed zitten.",
+   "hint": "Je gebruikt het onder de douche.",
+   "date": "2026-12-19",
+   "source": {
+    "name": "AD",
+    "url": "https://www.ad.nl/show/andre-hazes-gaat-ondernemen-wil-mezelf-verder-ontwikkelen~a28cd83d/"
+   }
+  },
+  {
+   "id": "2026-W52-n38",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "q": "Welk dier uit de dierenwinkel plant zich nu ook in het wild in Nederland voort, bleek in november 2026?",
+   "a": 0,
+   "opts": [
+    "Een schildpad",
+    "De hamster",
+    "De kanarie",
+    "De leguaan"
+   ],
+   "why": "Het gaat om de lettersierschildpad. Mensen lieten hem vaak los en Nederland is door de opwarming nu warm genoeg.",
+   "hint": "Hij heeft zijn huis altijd bij zich.",
+   "date": "2026-11-22",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/dieren/6417403/uitheemse-lettersierschildpad-plant-zich-succesvol-voort-in-nederland.html"
+   }
+  },
+  {
+   "id": "2026-W52-n39",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 2,
+   "q": "Wetenschappers lieten in november 2026 iets groeien in nagemaakte maangrond. Wat?",
+   "a": 0,
+   "opts": [
+    "Aardappels",
+    "Tulpen",
+    "Wiet",
+    "Bananen"
+   ],
+   "why": "Astronauten moeten later ook iets eten. Maanfriet komt dus een stapje dichterbij.",
+   "hint": "Je maakt er friet van.",
+   "date": "2026-11-19",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/wetenschap/6417132/wetenschappers-kweken-succesvol-aardappels-op-nagebootste-maanbodem.html"
+   }
+  },
+  {
+   "id": "2026-W52-n40",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Een tasjesdief in het Engelse Norwich werd in september 2026 gepakt door…",
+   "a": 3,
+   "opts": [
+    "Een voetbalelftal",
+    "Een blindengeleidehond",
+    "De koning",
+    "Batman"
+   ],
+   "why": "Het was een man die van een verkleedfeestje kwam. Verkeerde avond om iets te stelen.",
+   "hint": "Hij rijdt normaal in een zwarte auto met vleugels.",
+   "date": "2026-09-26",
+   "source": {
+    "name": "AD",
+    "url": "https://www.ad.nl/buitenland/handtasdief-in-norwich-denkt-weg-te-komen-tot-batman-uit-een-verkleedfeestje-opduikt~a8bd64ec/"
+   }
+  },
+  {
+   "id": "2026-W52-n41",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 2,
+   "q": "De spelers van FC Utrecht liepen in december 2026 niet met kinderen het veld op. Met wie wel?",
+   "a": 0,
+   "opts": [
+    "Ouderen",
+    "Honden",
+    "Hun moeders",
+    "Politieagenten"
+   ],
+   "why": "Zo vroegen ze aandacht voor eenzaamheid. Het gebeurde voor de wedstrijd tegen Heerenveen.",
+   "hint": "Ze hebben meer levenservaring dan de spelers.",
+   "date": "2026-12-20",
+   "source": {
+    "name": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/l/2644778"
+   }
+  },
+  {
+   "id": "2026-W52-n42",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Showbizz",
+   "q": "Hoeveel volgers haalde Enzo Knol eind 2026 op YouTube?",
+   "a": 3,
+   "opts": [
+    "300.000",
+    "1 miljoen",
+    "30 miljoen",
+    "3 miljoen"
+   ],
+   "why": "Volgens het AD komt het juist doordat hij niets bijzonders doet. Hij filmt gewoon zijn leven.",
+   "hint": "Meer dan er mensen wonen in Amsterdam, Rotterdam en Den Haag samen.",
+   "date": "2026-12-20",
+   "source": {
+    "name": "AD",
+    "url": "https://www.ad.nl/binnenland/enzo-knol-doet-eigenlijk-niets-bijzonders-en-juist-daarom-zit-hij-op-3-miljoen-volgers~a7086803/"
+   }
+  },
+  {
+   "id": "2026-W52-n43",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Een Amerikaanse verstuurde eind 2026 per ongeluk iets in een pakketje. Wat zat er in de doos?",
+   "a": 0,
+   "opts": [
+    "Haar kat",
+    "Haar paspoort",
+    "Haar gebit",
+    "Haar trouwring"
+   ],
+   "why": "Het dier was in de doos gesprongen en kwam 900 kilometer verderop weer tevoorschijn. Een dierenarts bracht de kat terug.",
+   "hint": "Ze zijn dol op dozen.",
+   "date": "2026-12-03",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/opmerkelijk/6418623/amerikaanse-vrouw-verstuurt-kat-per-ongeluk-in-pakket-dat-900-kilometer-aflegt.html"
+   }
+  },
+  {
+   "id": "2026-W52-n44",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 2,
+   "q": "Na een reis van acht jaar kwam ruimteschip BepiColombo in november 2026 aan bij de planeet het dichtst bij de zon. Welke?",
+   "a": 3,
+   "opts": [
+    "Venus",
+    "Mars",
+    "Neptunus",
+    "Mercurius"
+   ],
+   "why": "Pas voor de derde keer onderzoekt een ruimteschip deze planeet. Onderweg was er nog een softwarefout.",
+   "hint": "Hij is genoemd naar de Romeinse god van de handel.",
+   "date": "2026-11-23",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/tech-wetenschap/6417567/ruimteschip-na-reis-van-acht-jaar-aangekomen-bij-mercurius-na-softwarefout.html"
+   }
+  },
+  {
+   "id": "2026-W52-n45",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Showbizz",
+   "q": "Rob Trip stopte op 18 december 2026 na bijna zeventien jaar. Waarmee?",
+   "a": 3,
+   "opts": [
+    "Boer zoekt Vrouw",
+    "Het Weer",
+    "De Slimste Mens",
+    "Het Achtuurjournaal"
+   ],
+   "why": "Zijn laatste woorden waren: “Ik wens u het aller- allerbeste.” Hij gaat met pensioen.",
+   "hint": "Hij las het nieuws voor.",
+   "date": "2026-12-18",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/media/6420374/rob-trip-neemt-afscheid-van-nos-journaal-ik-wens-u-het-aller-allerbeste.html"
+   }
+  },
+  {
+   "id": "2026-W52-n46",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Een Franse muntendief stuurde in december 2026 iets pesterigs naar de rechtbank. Wat?",
+   "a": 2,
+   "opts": [
+    "Een foto van zijn bankrekening",
+    "Een lege kluis",
+    "Chocolademunten",
+    "Monopolygeld"
+   ],
+   "why": "Het waren er meer dan honderd. De echte munten, meer dan een miljoen euro waard, zijn nog altijd weg.",
+   "hint": "Rond, goudkleurig en lekker.",
+   "date": "2026-12-20",
+   "source": {
+    "name": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/l/2644735"
+   }
+  },
+  {
+   "id": "2026-W52-n47",
+   "type": "actueel",
+   "cat": "Mens & gedrag",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Een Duitser was het geblaf van de buurhond zat. Wat deed hij, in december 2026?",
+   "a": 2,
+   "opts": [
+    "Hij kocht zelf tien honden",
+    "Hij stuurde een rekening",
+    "Hij speelde het geblaf urenlang keihard af",
+    "Hij blafte terug door de brievenbus"
+   ],
+   "why": "Hij had het geluid opgenomen. Uiteindelijk belden de buren zelf de politie, vanwege geluidsoverlast.",
+   "hint": "Hij gaf de buren een koekje van eigen deeg.",
+   "date": "2026-12-09",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/opmerkelijk/6419261/duitser-is-hond-van-buren-beu-en-speelt-opname-van-geblaf-urenlang-versterkt-af.html"
+   }
+  },
+  {
+   "id": "2026-W52-n48",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Een toerist in Duitsland klopte in november 2026 ’s nachts naakt aan bij de politie. Wat was er gebeurd?",
+   "a": 0,
+   "opts": [
+    "Hij was zijn hotelsleutel vergeten",
+    "Hij was slaapwandelaar",
+    "Zijn kleren waren gestolen",
+    "Hij had een weddenschap verloren"
+   ],
+   "why": "Hij wilde alleen even naar zijn auto kijken. Alleen een boodschappentas had hij nog om.",
+   "hint": "Even snel iets checken en de deur viel dicht.",
+   "date": "2026-11-27",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2641270"
+   }
+  },
+  {
+   "id": "2026-W52-n49",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Een Amerikaanse vrouw won in december 2026 een ton in een online loterij. Waardoor?",
+   "a": 3,
+   "opts": [
+    "Haar kat liep over het toetsenbord",
+    "Ze gokte haar pincode",
+    "Haar peuter drukte op kopen",
+    "Haar vinger schoot uit"
+   ],
+   "why": "Ze wilde voor 50 cent spelen, maar koos per ongeluk een inzet van 20 dollar.",
+   "hint": "Het was een foutje van haarzelf.",
+   "date": "2026-12-11",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/buitenland/6419570/foutje-met-haar-vinger-levert-amerikaanse-vrouw-100000-dollar-op-bij-loterij.html"
+   }
+  },
+  {
+   "id": "2026-W52-n50",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Wat deed een slimme zwaan in de vogelopvang in Leiden, terwijl de verzorgers pauze hadden?",
+   "a": 2,
+   "opts": [
+    "De deur op slot doen",
+    "Alle hokken openmaken",
+    "De kraan opendraaien",
+    "De broodjes opeten"
+   ],
+   "why": "Hij zat zelf in een wasbak. Toen de verzorgers terugkwamen, stonden ze met hun voeten in het water.",
+   "hint": "De vloer was daarna kletsnat.",
+   "date": "2026-11-25",
+   "source": {
+    "name": "AD",
+    "url": "https://www.ad.nl/bizar/verzorgers-komen-terug-na-pauze-en-treffen-een-natte-puinhoop-aan-door-een-razend-slimme-zwaan~a234ba8a/"
+   }
+  }
+ ]
+}

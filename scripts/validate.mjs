@@ -7,7 +7,8 @@ const root = new URL('../', import.meta.url);
 const read = p => fs.readFileSync(new URL(p, root), 'utf8');
 const CATS = ['Wereld', 'Wetenschap', 'Geschiedenis', 'Kunst & cultuur', 'Geld & maatschappij', 'Natuur & dieren', 'Mens & gedrag', 'Sport', 'Muziek, film & games', 'Actualiteit & trends'];
 const TF = 'Waar of niet waar?';
-const VORMEN = [TF, 'Emoji-raadsel', 'Gok het maar', 'Bizar maar waar', 'Welke hoort er niet bij?', 'Wie of wat ben ik?', 'Taalraadsel', 'Welke is verzonnen?'];
+const VORMEN = [TF, 'Emoji-raadsel', 'Gok het maar', 'Bizar maar waar', 'Welke hoort er niet bij?', 'Wie of wat ben ik?', 'Taalraadsel', 'Welke is verzonnen?',
+  'Afkorting', 'Spreekwoord', 'Straattaal', 'TikTok & internet', 'Showbizz', 'Quote of songtekst', 'Merkverhaal', 'Dialect', 'Raar gezegde', 'Wat was er eerder?', 'Eten & drinken'];
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim();
 const errors = [];
 const { weeks } = JSON.parse(read('weeks/index.json'));
@@ -52,6 +53,7 @@ for (const q of box.window.QUESTIONS) {
   seen.set(key(q), 'questions.js');
   if (ids.has(q.id)) bad('id is dubbel'); ids.add(q.id);
   checkForm(q, bad);
+  if (q.type === 'actueel' && (!/^\d{4}-\d{2}(-\d{2})?$/.test(q.date || '') || !q.source?.name || !/^https:\/\/\S+\.\S+/.test(q.source?.url || ''))) bad('datum of bron ontbreekt');
 }
 
 for (const week of [...weeks].reverse()) {
@@ -68,12 +70,14 @@ for (const week of [...weeks].reverse()) {
   const count = f => qs.filter(f).length;
   if (qs.length !== 100) err(`${qs.length} vragen in plaats van 100`);
   if (count(q => q.type === 'algemeen') !== 50 || count(q => q.type === 'actueel') !== 50) err('moet 50 algemeen en 50 actueel zijn');
-  if (count(q => q.level === 1) < 10 || count(q => q.level === 1) > 25) err('tussen 10 en 25 vragen van niveau 1 nodig');
-  if (count(q => q.level >= 3) < 40) err('minstens 40 vragen van niveau 3 en 4 nodig');
-  if (count(q => q.level === 4) < 10) err('minstens 10 vragen van niveau 4 nodig');
-  if (count(q => q.vorm) < 45) err('minstens 45 vragen met een vorm nodig, anders wordt het saai');
-  for (const v of VORMEN) if (count(q => q.vorm === v) > 25) err(`te veel keer "${v}"`);
-  if (new Set(qs.map(q => q.vorm).filter(Boolean)).size < 5) err('minstens 5 verschillende vormen nodig');
+  if (week >= '2026-W52') {   // week 51 is van voor deze regels
+    if (count(q => q.level === 1) < 5 || count(q => q.level === 1) > 20) err('tussen 5 en 20 vragen van niveau 1 nodig');
+    if (count(q => q.level >= 3) < 50) err('minstens 50 vragen van niveau 3 en 4 nodig');
+    if (count(q => q.level === 4) < 20) err('minstens 20 vragen van niveau 4 nodig');
+    if (count(q => q.vorm) < 65) err('minstens 65 vragen met een vorm nodig, anders wordt het saai');
+    for (const v of VORMEN) if (count(q => q.vorm === v) > (v === 'Bizar maar waar' ? 30 : 15)) err(`te veel keer "${v}"`);
+    if (new Set(qs.map(q => q.vorm).filter(Boolean)).size < 10) err('minstens 10 verschillende vormen nodig');
+  }
   const tf = count(q => q.vorm === TF), yes = count(q => q.vorm === TF && q.a === 0);
   if (tf > 5 && (yes < tf * .3 || yes > tf * .7)) err('bij waar of niet waar moet het antwoord ongeveer even vaak waar als niet waar zijn');
   for (let i = 0; i < 4; i++) if (count(q => q.a === i) > 40) err(`antwoord ${'ABCD'[i]} is te vaak het goede`);

@@ -7,6 +7,8 @@ const CATS = {
   'Sport': ['⚽', '#ffa285'], 'Muziek, film & games': ['🎧', '#ffd23f'], 'Actualiteit & trends': ['📱', '#9fe3f2'],
 };
 const cats = Object.keys(CATS);
+// Soorten vragen die je los kunt kiezen; de naam is gelijk aan `vorm` in de vraag.
+const SOORTEN = [['Showbizz', '⭐ Showbizz'], ['TikTok & internet', '📱 TikTok'], ['Straattaal', '🧢 Straattaal'], ['Spreekwoord', '🐒 Spreekwoorden'], ['Afkorting', '🔤 Afkortingen'], ['Quote of songtekst', '🎤 Quotes'], ['Bizar maar waar', '🤯 Bizar']];
 const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [], skill: 2, seen: [], groupSeen: [] });
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
@@ -138,7 +140,7 @@ function setup(mode) {
   $('#playerList').replaceChildren();
   (state.players.length > 1 ? state.players : ['', '']).forEach(n => addPlayer(n));
   $('#countLabel').textContent = group ? 'Vragen per speler' : 'Hoeveel vragen?';
-  chips('#topics', [['week', '🔥 Nieuwste vragen'], ['all', '🎲 Alles door elkaar'], ['actueel', '🗞️ Alleen actueel'], ['algemeen', '💡 Alleen algemeen'], ...cats.map(c => [c, `${CATS[c][0]} ${c}`])], setupWhat, v => setupWhat = v);
+  chips('#topics', [['week', '🔥 Nieuwste vragen'], ['all', '🎲 Alles door elkaar'], ['actueel', '🗞️ Alleen actueel'], ['algemeen', '💡 Alleen algemeen'], ...SOORTEN, ...cats.map(c => [c, `${CATS[c][0]} ${c}`])], setupWhat, v => setupWhat = v);
   chips('#counts', (group ? [3, 5, 10] : [5, 10, 20]).map(n => [n, String(n)]), setupCount, v => setupCount = v);
   show('setup');
 }
@@ -154,7 +156,8 @@ function startSetup() {
   const pool = what === 'week' && week.length ? week
     : what === 'week' || what === 'all' ? allQuestions()
     : what === 'algemeen' ? allQuestions().filter(q => q.type !== 'actueel')
-    : what === 'actueel' ? packs.flatMap(p => p.questions).filter(q => q.type === 'actueel')
+    : what === 'actueel' ? allQuestions().filter(q => q.type === 'actueel')
+    : SOORTEN.some(([v]) => v === what) ? allQuestions().filter(q => q.vorm === what)
     : allQuestions().filter(q => q.cat === what);
   // Iedere speler krijgt evenveel vragen.
   const each = Math.min(setupCount, Math.floor(pool.length / players.length));
@@ -193,7 +196,7 @@ function drawQuestion() {
   const cost = q => Math.abs(q.level - target)
     + (seen.has(q.id) ? (week ? 20 : 3) : 0)
     + (week && (q.type || 'algemeen') !== wanted ? 50 : 0)
-    + (week && !q.type ? .5 : 0)                      // liever een vraag uit de week zelf
+    + (week && !q.id.startsWith(game.week) ? .5 : 0)                      // liever een vraag uit de week zelf
     + (last && last.cat === q.cat ? .3 : 0)
     + (last?.vorm && last.vorm === q.vorm ? .4 : 0);   // niet twee keer dezelfde soort vraag achter elkaar
   const options = shuffle(game.pool.filter(q => !used.has(q.id))).map(q => [cost(q), q]);
