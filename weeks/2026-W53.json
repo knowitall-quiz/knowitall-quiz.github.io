@@ -1,0 +1,1912 @@
+{
+ "week": "2026-W53",
+ "published": "2026-12-30",
+ "questions": [
+  {
+   "id": "2026-W53-g01",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 1,
+   "vorm": "Straattaal",
+   "q": "“Die sneakers zijn echt fire.” Wat bedoelt iemand?",
+   "a": 0,
+   "opts": [
+    "Ze zijn heel gaaf",
+    "Ze zijn veel te warm voor de zomer",
+    "Ze zijn kapot",
+    "Ze zijn nep"
+   ],
+   "why": "Het komt uit de Engelse rap: iets is zo goed dat het brandt.",
+   "hint": "Het is een compliment."
+  },
+  {
+   "id": "2026-W53-g02",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "Straattaal",
+   "q": "“Hij rijdt in een dikke waggie.” Waarin rijdt hij?",
+   "a": 1,
+   "opts": [
+    "Een scooter",
+    "Een auto",
+    "Een fiets",
+    "Een boot"
+   ],
+   "why": "Waggie komt van wagen. Hoe dikker de waggie, hoe duurder.",
+   "hint": "Er zitten vier wielen onder."
+  },
+  {
+   "id": "2026-W53-g03",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "Straattaal",
+   "q": "“Die gast is echt een bangalijst.” Wat is hij?",
+   "a": 2,
+   "opts": [
+    "Iemand die veel opschept",
+    "Iemand die altijd te laat is",
+    "Iemand die nergens aan durft",
+    "Iemand die veel geld heeft"
+   ],
+   "why": "Je hoort het woord in de straattaal. Het lijstje komt er voor de grap achter.",
+   "hint": "Het zit al in het woord."
+  },
+  {
+   "id": "2026-W53-g04",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Spreekwoord",
+   "q": "Je steekt iemand een hart onder de riem. Wat doe je?",
+   "a": 3,
+   "opts": [
+    "Je verraadt iemand",
+    "Je geeft iemand een cadeau",
+    "Je zegt iemand flink de waarheid",
+    "Je geeft iemand moed"
+   ],
+   "why": "Je zegt bijvoorbeeld: je kunt het, ik geloof in je.",
+   "hint": "Het helpt iemand die het zwaar heeft."
+  },
+  {
+   "id": "2026-W53-g05",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 2,
+   "vorm": "Spreekwoord",
+   "q": "Iemand valt door de mand. Wat gebeurt er?",
+   "a": 0,
+   "opts": [
+    "Hij wordt betrapt",
+    "Hij valt flauw",
+    "Hij zakt voor een examen",
+    "Hij raakt zijn baan kwijt"
+   ],
+   "why": "Vroeger hesen meisjes een vrijer in een mand naar hun raam. Een man die ze niet wilden, kreeg een mand met een slappe bodem.",
+   "hint": "Iedereen ziet nu hoe het echt zit."
+  },
+  {
+   "id": "2026-W53-g06",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Spreekwoord",
+   "q": "Iemand kiest het hazenpad. Wat doet hij?",
+   "a": 1,
+   "opts": [
+    "Hij neemt een kortere weg",
+    "Hij gaat er snel vandoor",
+    "Hij doet heel voorzichtig",
+    "Hij staat vroeg op"
+   ],
+   "why": "Een haas rent hard weg als hij gevaar ziet.",
+   "hint": "Denk aan een dier dat schrikt."
+  },
+  {
+   "id": "2026-W53-g07",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Spreekwoord",
+   "q": "Iemand is goed bij de pinken. Hoe is die persoon?",
+   "a": 2,
+   "opts": [
+    "Moe en een beetje sloom van slaap",
+    "Erg verliefd",
+    "Slim en snel van begrip",
+    "Een beetje ziek"
+   ],
+   "why": "Jou hoef je niets twee keer uit te leggen.",
+   "hint": "Je hebt alles snel door."
+  },
+  {
+   "id": "2026-W53-g08",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 4,
+   "vorm": "Spreekwoord",
+   "q": "Iemand valt tussen wal en schip. Wat gebeurt er?",
+   "a": 3,
+   "opts": [
+    "Hij valt in het water",
+    "Hij krijgt van twee kanten hulp",
+    "Hij verliest in één keer al zijn spaargeld en zijn huis",
+    "Niemand helpt hem, omdat hij nergens precies bij hoort"
+   ],
+   "why": "Het gebeurt bijvoorbeeld als je net niet onder de ene en net niet onder de andere regeling valt.",
+   "hint": "Hij past in geen enkel hokje."
+  },
+  {
+   "id": "2026-W53-g09",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 2,
+   "vorm": "Spreekwoord",
+   "q": "Je vat de koe bij de horens. Wat doe je?",
+   "a": 0,
+   "opts": [
+    "Je pakt een probleem meteen aan",
+    "Je steelt iets",
+    "Je zoekt ruzie met iedereen om je heen",
+    "Je eet te veel"
+   ],
+   "why": "Je loopt niet weg voor het probleem, je pakt het stevig vast.",
+   "hint": "Niet afwachten."
+  },
+  {
+   "id": "2026-W53-g10",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 1,
+   "vorm": "Afkorting",
+   "q": "Je baas zet MVG onder een mail. Wat betekent dat?",
+   "a": 1,
+   "opts": [
+    "Mijn vaste gewoonte",
+    "Met vriendelijke groet",
+    "Met veel genoegen",
+    "Moet vandaag gebeuren"
+   ],
+   "why": "Netjes, maar wel een beetje lui.",
+   "hint": "Het staat altijd onderaan."
+  },
+  {
+   "id": "2026-W53-g11",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 4,
+   "vorm": "Afkorting",
+   "q": "Waar staat UWV voor?",
+   "a": 2,
+   "opts": [
+    "Uitkeringsdienst Werk en Vakantie",
+    "Unie van Werkgevers en Vakbonden",
+    "Uitvoeringsinstituut Werknemersverzekeringen",
+    "Uitvoering Wonen en Verzekeren"
+   ],
+   "why": "Daar kom je terecht als je bijvoorbeeld werkloos wordt en een uitkering nodig hebt.",
+   "hint": "Het gaat over mensen die werken."
+  },
+  {
+   "id": "2026-W53-g12",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Afkorting",
+   "q": "Je haalt prikken voor een verre reis bij de GGD. Waar staat dat voor?",
+   "a": 3,
+   "opts": [
+    "Grote Gezondheidsdienst",
+    "Geneeskundige en Gezinsdienst",
+    "Groep Gezonde Dingen",
+    "Gemeentelijke Gezondheidsdienst"
+   ],
+   "why": "Elke regio heeft er een. Ze doen ook de vaccinaties voor kinderen.",
+   "hint": "De eerste G heeft met je woonplaats te maken."
+  },
+  {
+   "id": "2026-W53-g13",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Afkorting",
+   "q": "Voor een bijbaan moet je soms een VOG aanvragen. Wat laat die zien?",
+   "a": 0,
+   "opts": [
+    "Dat je geen strafblad hebt dat een probleem is voor die baan",
+    "Dat je genoeg geld op de bank hebt",
+    "Dat je gezond bent",
+    "Dat je een diploma en genoeg werkervaring hebt voor de baan"
+   ],
+   "why": "VOG staat voor Verklaring Omtrent het Gedrag. Je hebt hem vaak nodig voor werk met kinderen of geld.",
+   "hint": "Het gaat over je gedrag."
+  },
+  {
+   "id": "2026-W53-g14",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "vorm": "Emoji-raadsel",
+   "q": "Welke film is dit? 🦖 🏝️ 🧬",
+   "a": 1,
+   "opts": [
+    "Ice Age",
+    "Jurassic Park",
+    "Godzilla",
+    "King Kong"
+   ],
+   "why": "Wetenschappers maken dinosaurussen na met oud DNA. Dat loopt natuurlijk uit de hand.",
+   "hint": "Een park dat je niet wilt bezoeken."
+  },
+  {
+   "id": "2026-W53-g15",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Emoji-raadsel",
+   "q": "Welk spreekwoord is dit? 🐦 ✋ ➡️ 🔟 🐦 ☁️",
+   "a": 2,
+   "opts": [
+    "De vroege vogel vangt de worm",
+    "Vogels van een veer vliegen bijeen",
+    "Beter één vogel in de hand dan tien in de lucht",
+    "Hoge bomen vangen veel wind"
+   ],
+   "why": "Liever iets kleins dat zeker is, dan iets groots dat misschien niet komt.",
+   "hint": "Het gaat om zekerheid."
+  },
+  {
+   "id": "2026-W53-g16",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Emoji-raadsel",
+   "q": "Welke stad is dit? 🛶 🎭 💧 🏛️",
+   "a": 3,
+   "opts": [
+    "Amsterdam",
+    "Brugge",
+    "Sevilla",
+    "Venetië"
+   ],
+   "why": "De stad ligt op meer dan honderd eilandjes. Je gaat er met de boot en met carnaval draagt iedereen een masker.",
+   "hint": "Je ziet er gondels."
+  },
+  {
+   "id": "2026-W53-g17",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Waar of niet waar?",
+   "q": "In Japan ligt een eiland dat vol wilde konijnen zit.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Het eiland heet Ōkunoshima. Er huppelen honderden konijnen rond, die naar toeristen toe rennen voor eten."
+  },
+  {
+   "id": "2026-W53-g18",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Waar of niet waar?",
+   "q": "Eekhoorns vergeten waar ze veel nootjes begraven, en zo planten ze nieuwe bomen.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Uit de vergeten nootjes groeien bomen. Zo helpen eekhoorns het bos zonder dat ze het weten."
+  },
+  {
+   "id": "2026-W53-g19",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 2,
+   "vorm": "Waar of niet waar?",
+   "q": "Als je veel wortels eet, kun je beter zien in het donker.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Dat verhaal verspreidden de Britten in de Tweede Wereldoorlog. Zo verborgen ze dat hun piloten radar hadden."
+  },
+  {
+   "id": "2026-W53-g20",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 1,
+   "vorm": "Waar of niet waar?",
+   "q": "Bliksem slaat nooit twee keer op dezelfde plek in.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Hoge gebouwen worden juist vaak geraakt. Het Empire State Building krijgt zo'n twintig keer per jaar een klap."
+  },
+  {
+   "id": "2026-W53-g21",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Waar of niet waar?",
+   "q": "Struisvogels steken hun kop in het zand als ze bang zijn.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Ze leggen hun kop plat op de grond om zich te verstoppen, of draaien hun eieren in een kuil om. Van ver lijkt dat op een kop in het zand."
+  },
+  {
+   "id": "2026-W53-g22",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Hoe vaak knipper je ongeveer per dag met je ogen?",
+   "a": 0,
+   "opts": [
+    "15.000 keer",
+    "150 keer",
+    "1.500 keer",
+    "150.000 keer"
+   ],
+   "why": "Zo'n 15 tot 20 keer per minuut. Achter een scherm knipper je minder, en daar krijg je droge ogen van.",
+   "hint": "Duizenden keren."
+  },
+  {
+   "id": "2026-W53-g23",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Hoeveel landen zijn er lid van de Verenigde Naties?",
+   "a": 1,
+   "opts": [
+    "93",
+    "193",
+    "150",
+    "250"
+   ],
+   "why": "Bijna elk land ter wereld doet mee. Vaticaanstad en Palestina zijn alleen waarnemer.",
+   "hint": "Bijna tweehonderd."
+  },
+  {
+   "id": "2026-W53-g24",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Wat is bijzonder aan de tong van een giraf?",
+   "a": 2,
+   "opts": [
+    "Hij is gespleten, net als bij een slang",
+    "Hij proeft niets",
+    "Hij is donkerpaars tot zwart",
+    "Hij is felrood"
+   ],
+   "why": "Hij is ook zo'n 45 centimeter lang. Waarschijnlijk beschermt de donkere kleur tegen de zon.",
+   "hint": "Een kleur die je niet verwacht."
+  },
+  {
+   "id": "2026-W53-g25",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Waarom is een flamingo roze?",
+   "a": 3,
+   "opts": [
+    "Door de zon",
+    "Hij is zo geboren",
+    "Door zijn bloed",
+    "Door wat hij eet"
+   ],
+   "why": "In de garnaaltjes en algen die hij eet zit kleurstof. Een flamingokuiken is grijs.",
+   "hint": "Je bent wat je eet."
+  },
+  {
+   "id": "2026-W53-g26",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "Wat doet een zeekomkommer als hij wordt aangevallen?",
+   "a": 0,
+   "opts": [
+    "Hij schiet zijn ingewanden naar buiten",
+    "Hij blaast zichzelf op",
+    "Hij geeft fel licht om de aanvaller te verblinden",
+    "Hij gilt heel hard"
+   ],
+   "why": "Daar schrikt de aanvaller van. Zijn ingewanden groeien daarna gewoon weer aan.",
+   "hint": "Het is nogal vies."
+  },
+  {
+   "id": "2026-W53-g27",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 1,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Welk van deze landen ligt niet aan zee?",
+   "a": 1,
+   "opts": [
+    "Spanje",
+    "Zwitserland",
+    "Kroatië",
+    "Portugal"
+   ],
+   "why": "Zwitserland ligt midden tussen de bergen. Toch heeft het land eigen vrachtschepen die over de zee varen.",
+   "hint": "Het land van de Alpen."
+  },
+  {
+   "id": "2026-W53-g28",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Drie van deze vogels kunnen niet vliegen. Welke wel?",
+   "a": 2,
+   "opts": [
+    "De kiwi",
+    "De struisvogel",
+    "De kievit",
+    "De pinguïn"
+   ],
+   "why": "De kievit zie je in Nederland vaak boven weilanden. De pinguïn 'vliegt' alleen onder water.",
+   "hint": "Hij woont gewoon in Nederland."
+  },
+  {
+   "id": "2026-W53-g29",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Drie van deze steden zijn een hoofdstad. Welke niet?",
+   "a": 3,
+   "opts": [
+    "Canberra",
+    "Ottawa",
+    "Bern",
+    "Sydney"
+   ],
+   "why": "De hoofdstad van Australië is Canberra. Die is gebouwd omdat Sydney en Melbourne er ruzie over hadden.",
+   "hint": "Het is de bekendste stad van zijn land."
+  },
+  {
+   "id": "2026-W53-g30",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Welke hoort er niet bij?",
+   "q": "Drie van deze films zijn van Pixar. Welke niet?",
+   "a": 0,
+   "opts": [
+    "Shrek",
+    "Toy Story",
+    "Cars",
+    "Up"
+   ],
+   "why": "Shrek is van DreamWorks. Dat bedrijf maakte ook Madagascar en Kung Fu Panda.",
+   "hint": "De film met een groene reus."
+  },
+  {
+   "id": "2026-W53-g31",
+   "type": "algemeen",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik ben het enige zoogdier dat echt kan vliegen. Wie ben ik?",
+   "a": 1,
+   "opts": [
+    "De vliegende eekhoorn",
+    "De vleermuis",
+    "De kolibrie",
+    "De vliegende vis"
+   ],
+   "why": "Een vliegende eekhoorn zweeft alleen. Een kolibrie is een vogel en een vliegende vis is een vis.",
+   "hint": "Ik slaap ondersteboven."
+  },
+  {
+   "id": "2026-W53-g32",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Wie of wat ben ik?",
+   "q": "Ik ben een stad die op twee werelddelen ligt, in Europa en in Azië. Wie ben ik?",
+   "a": 2,
+   "opts": [
+    "Moskou",
+    "Caïro",
+    "Istanbul",
+    "Athene"
+   ],
+   "why": "De Bosporus loopt door de stad heen. Aan de ene kant is het Europa, aan de andere kant Azië.",
+   "hint": "Ik lig in Turkije, maar ben niet de hoofdstad."
+  },
+  {
+   "id": "2026-W53-g33",
+   "type": "algemeen",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Welke is verzonnen?",
+   "q": "Drie van deze Nederlandse dorpen bestaan echt. Welke dorpsnaam is verzonnen?",
+   "a": 3,
+   "opts": [
+    "Lutjebroek",
+    "Sexbierum",
+    "Ezumazijl",
+    "Snotterdam"
+   ],
+   "why": "Lutjebroek ligt in Noord-Holland. Sexbierum en Ezumazijl liggen in Friesland.",
+   "hint": "Het lijkt op een grote stad, maar dan vies."
+  },
+  {
+   "id": "2026-W53-g34",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 4,
+   "vorm": "Welke is verzonnen?",
+   "q": "Drie van deze sporten bestaan echt. Welke is verzonnen?",
+   "a": 0,
+   "opts": [
+    "Wolkenhockey",
+    "Moerassnorkelen",
+    "Kaasrollen",
+    "Teenworstelen"
+   ],
+   "why": "In Wales snorkelen mensen door een sloot vol modder. In Engeland rennen ze een heuvel af achter een kaas aan.",
+   "hint": "Kijk naar wat onmogelijk is."
+  },
+  {
+   "id": "2026-W53-g35",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 1,
+   "vorm": "Taalraadsel",
+   "q": "Welk woord is hetzelfde als je het achterstevoren leest?",
+   "a": 1,
+   "opts": [
+    "Vork",
+    "Lepel",
+    "Mes",
+    "Bord"
+   ],
+   "why": "Zo'n woord heet een palindroom. Een lang voorbeeld is ‘parterretrap’.",
+   "hint": "Je eet er soep mee."
+  },
+  {
+   "id": "2026-W53-g36",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "Merkverhaal",
+   "q": "Hoe heette Instagram in het allereerste begin?",
+   "a": 2,
+   "opts": [
+    "Instapic",
+    "Snapgram",
+    "Burbn",
+    "Photobook"
+   ],
+   "why": "Het was eerst een app om ergens in te checken, vernoemd naar bourbon-whisky. De makers hielden alleen het fotogedeelte over.",
+   "hint": "Het klinkt als een sterk drankje."
+  },
+  {
+   "id": "2026-W53-g37",
+   "type": "algemeen",
+   "cat": "Geld & maatschappij",
+   "level": 4,
+   "vorm": "Merkverhaal",
+   "q": "Waar komt de naam van het ijsmerk Häagen-Dazs vandaan?",
+   "a": 3,
+   "opts": [
+    "Van een Zweedse familie",
+    "Van een dorp in Nederland waar de eerste fabriek stond",
+    "Van een Noorse berg",
+    "Hij is verzonnen en moest Deens klinken"
+   ],
+   "why": "De makers kwamen uit New York. Een naam uit Scandinavië klonk volgens hen chic en betrouwbaar.",
+   "hint": "Het merk is Amerikaans."
+  },
+  {
+   "id": "2026-W53-g38",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "Dialect",
+   "q": "Een Groninger zegt “moi”. Wanneer doet hij dat?",
+   "a": 0,
+   "opts": [
+    "Bij gedag zeggen én bij afscheid nemen",
+    "Alleen 's ochtends",
+    "Als hij boos is",
+    "Als hij iets heel erg lekker vindt om te eten"
+   ],
+   "why": "Je zegt het als je iemand ziet en als je weggaat. Het is dus hoi en doei tegelijk.",
+   "hint": "Het is een begroeting."
+  },
+  {
+   "id": "2026-W53-g39",
+   "type": "algemeen",
+   "cat": "Mens & gedrag",
+   "level": 4,
+   "vorm": "Dialect",
+   "q": "In Twente zijn ‘noabers’ heel belangrijk. Wie zijn dat?",
+   "a": 1,
+   "opts": [
+    "Je neven",
+    "Je buren",
+    "De boeren",
+    "Je vrienden van school"
+   ],
+   "why": "Noaberschap betekent dat buren elkaar helpen, bijvoorbeeld bij een geboorte of een verhuizing.",
+   "hint": "Ze wonen naast je."
+  },
+  {
+   "id": "2026-W53-g40",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 3,
+   "vorm": "Raar gezegde",
+   "q": "Een Duitser zegt: “Du hast Tomaten auf den Augen!” Wat bedoelt hij?",
+   "a": 2,
+   "opts": [
+    "Je hebt gehuild",
+    "Je bent zo verliefd dat je alles rood ziet",
+    "Je ziet iets niet dat vlak voor je neus ligt",
+    "Je bent moe"
+   ],
+   "why": "Je ogen zitten letterlijk dicht met tomaten, dus je mist het.",
+   "hint": "Het gaat om goed kijken."
+  },
+  {
+   "id": "2026-W53-g41",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "Raar gezegde",
+   "q": "In Spanje is iets ‘pan comido’, opgegeten brood. Wat bedoelen ze?",
+   "a": 3,
+   "opts": [
+    "Het is over de datum",
+    "Het is te laat",
+    "Het is mislukt",
+    "Het is heel makkelijk"
+   ],
+   "why": "Wij zeggen: een fluitje van een cent.",
+   "hint": "Wat al op is, kost geen moeite meer."
+  },
+  {
+   "id": "2026-W53-g42",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 4,
+   "vorm": "Raar gezegde",
+   "q": "Een Fransman zegt: “J'ai le cafard.” Hij heeft de kakkerlak. Hoe voelt hij zich?",
+   "a": 0,
+   "opts": [
+    "Somber",
+    "Verliefd",
+    "Hongerig",
+    "Boos"
+   ],
+   "why": "De dichter Baudelaire maakte de uitdrukking bekend. Wij zouden zeggen: ik zit in een dip.",
+   "hint": "Niet zo lekker."
+  },
+  {
+   "id": "2026-W53-g43",
+   "type": "algemeen",
+   "cat": "Wetenschap",
+   "level": 3,
+   "vorm": "Wat was er eerder?",
+   "q": "Welke van deze vier uitvindingen bestond het eerst?",
+   "a": 1,
+   "opts": [
+    "De telefoon",
+    "De fiets",
+    "De gloeilamp",
+    "De auto"
+   ],
+   "why": "De eerste loopfiets is van 1817. De telefoon kwam in 1876, de gloeilamp in 1879 en de auto in 1886.",
+   "hint": "Hij had eerst nog geen trappers."
+  },
+  {
+   "id": "2026-W53-g44",
+   "type": "algemeen",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "vorm": "Wat was er eerder?",
+   "q": "Welk van deze landen is het eerst ontstaan?",
+   "a": 2,
+   "opts": [
+    "België",
+    "Duitsland",
+    "Het Koninkrijk der Nederlanden",
+    "Italië"
+   ],
+   "why": "Het koninkrijk is van 1815. België volgde in 1830, Italië in 1861 en Duitsland in 1871.",
+   "hint": "Het is van vlak na Napoleon."
+  },
+  {
+   "id": "2026-W53-g45",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 1,
+   "vorm": "Quote of songtekst",
+   "q": "“May the Force be with you.” Uit welke filmreeks komt dat?",
+   "a": 3,
+   "opts": [
+    "Star Trek",
+    "The Matrix",
+    "Avatar",
+    "Star Wars"
+   ],
+   "why": "De Jedi zeggen het tegen elkaar. Op 4 mei vieren fans Star Wars Day: May the fourth be with you.",
+   "hint": "Er zitten lichtzwaarden in."
+  },
+  {
+   "id": "2026-W53-g46",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Quote of songtekst",
+   "q": "“Just keep swimming!” Welk filmfiguur zingt dat?",
+   "a": 0,
+   "opts": [
+    "Dory",
+    "Nemo",
+    "Ariel",
+    "Olaf"
+   ],
+   "why": "Dory vergeet alles meteen, maar blijft vrolijk doorzwemmen.",
+   "hint": "Een blauwe vis."
+  },
+  {
+   "id": "2026-W53-g47",
+   "type": "algemeen",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Quote of songtekst",
+   "q": "“Zij gelooft in mij” is een grote hit uit 1981. Van wie?",
+   "a": 1,
+   "opts": [
+    "Frans Bauer",
+    "André Hazes",
+    "Jan Smit",
+    "Marco Borsato"
+   ],
+   "why": "Het werd een van de bekendste Nederlandse liedjes ooit. Bij feesten zingt iedereen het mee.",
+   "hint": "Zijn zoon is ook zanger."
+  },
+  {
+   "id": "2026-W53-g48",
+   "type": "algemeen",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "TikTok & internet",
+   "q": "Iemand zegt tegen je: “Go touch grass.” Wat bedoelt hij?",
+   "a": 2,
+   "opts": [
+    "Ga in het gras liggen",
+    "Ga eens sporten in het park, dat is gezond",
+    "Ga eens naar buiten, je zit te veel online",
+    "Ga de tuin doen"
+   ],
+   "why": "Het is een grappige manier om te zeggen dat iemand te veel op internet hangt.",
+   "hint": "Het gaat over je telefoon."
+  },
+  {
+   "id": "2026-W53-g49",
+   "type": "algemeen",
+   "cat": "Sport",
+   "level": 2,
+   "q": "Waar worden de Olympische Zomerspelen van 2028 gehouden?",
+   "a": 3,
+   "opts": [
+    "Brisbane",
+    "Parijs",
+    "Madrid",
+    "Los Angeles"
+   ],
+   "why": "De stad hield de Spelen al in 1932 en 1984. Brisbane is in 2032 aan de beurt.",
+   "hint": "In Amerika."
+  },
+  {
+   "id": "2026-W53-g50",
+   "type": "algemeen",
+   "cat": "Kunst & cultuur",
+   "level": 1,
+   "q": "Wie schilderde Het meisje met de parel?",
+   "a": 0,
+   "opts": [
+    "Johannes Vermeer",
+    "Rembrandt",
+    "Vincent van Gogh",
+    "Frans Hals"
+   ],
+   "why": "Het hangt in het Mauritshuis in Den Haag. Niemand weet wie het meisje was.",
+   "hint": "Hij kwam uit Delft."
+  },
+  {
+   "id": "2026-W53-n01",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "De nieuwe Harry Potter-serie brak eind december 2026 een kijkrecord van HBO. Welke serie had dat record eerst?",
+   "a": 1,
+   "opts": [
+    "Game of Thrones",
+    "House of the Dragon",
+    "The Last of Us",
+    "Stranger Things"
+   ],
+   "why": "In drie dagen keken 46,8 miljoen mensen naar Harry Potter. House of the Dragon haalde in 2022 'maar' 28,8 miljoen.",
+   "hint": "Het is een spin-off van een andere grote HBO-serie.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"
+   }
+  },
+  {
+   "id": "2026-W53-n02",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 4,
+   "q": "Wie speelt Harry in de nieuwe Harry Potter-serie van HBO?",
+   "a": 2,
+   "opts": [
+    "Alastair Stout",
+    "Noah Jupe",
+    "Dominic McLaughlin",
+    "Louis Partridge"
+   ],
+   "why": "Alastair Stout speelt Ron en Arabella Stanton speelt Hermelien. HBO wil alle zeven boeken verfilmen.",
+   "hint": "Zijn achternaam begint met Mc.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"
+   }
+  },
+  {
+   "id": "2026-W53-n03",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "Voor welke combinatie van game en film maakte Jee Choong in 2026 muziek, gewoon op zijn slaapkamer?",
+   "a": 3,
+   "opts": [
+    "Fortnite en Frozen",
+    "Roblox en de Minions",
+    "Mario en Toy Story",
+    "Minecraft en Shrek"
+   ],
+   "why": "Hij werkte eerst in een callcenter. Voor de trailer had hij maar twee weken.",
+   "hint": "Denk aan blokjes en een groene reus.",
+   "date": "2026-12-26",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo"
+   }
+  },
+  {
+   "id": "2026-W53-n04",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "TikTok & internet",
+   "q": "Zoella kwam in december 2026 terug op YouTube, na een jaar weg. Hoe voelde ze zich, zei ze?",
+   "a": 0,
+   "opts": [
+    "Als een alien",
+    "Als een beginner",
+    "Als een oma",
+    "Als een robot"
+   ],
+   "why": "Ze was vergeten hoe je tegen een camera praat. Haar vlog van 90 minuten had binnen een paar uur 1,5 miljoen views.",
+   "hint": "Het komt voor in sciencefictionfilms.",
+   "date": "2026-12-24",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo"
+   }
+  },
+  {
+   "id": "2026-W53-n05",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "In GTA 6 speel je met Lucia. Met welke rapper maakte haar actrice in december 2026 een muziekvideo?",
+   "a": 1,
+   "opts": [
+    "Drake",
+    "Travis Scott",
+    "Kendrick Lamar",
+    "Snoop Dogg"
+   ],
+   "why": "Manni L. Perez speelt Lucia. Travis Scott heeft twee nummers op de soundtrack van de game.",
+   "hint": "Hij bracht het nummer Fe!n uit.",
+   "date": "2026-12-23",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo"
+   }
+  },
+  {
+   "id": "2026-W53-n06",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "De film The Legend of Zelda komt in april 2027 uit. In welk land is hij gefilmd?",
+   "a": 2,
+   "opts": [
+    "Japan",
+    "IJsland",
+    "Nieuw-Zeeland",
+    "Schotland"
+   ],
+   "why": "Fans vonden dat het daardoor op The Lord of the Rings leek, die daar ook is gemaakt.",
+   "hint": "Daar werd ook een beroemde film met hobbits gemaakt.",
+   "date": "2026-12-22",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo"
+   }
+  },
+  {
+   "id": "2026-W53-n07",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 2,
+   "q": "Darter Charlie Manby (21) heeft een bijnaam met een drankje erin. Welke?",
+   "a": 3,
+   "opts": [
+    "Cola Charlie",
+    "Whisky Charlie",
+    "Bier Charlie",
+    "Champagne Charlie"
+   ],
+   "why": "Hij is een van zeven spelers van 21 jaar of jonger op het WK. Dat komt door het Luke Littler-effect.",
+   "hint": "Je drinkt het met oud en nieuw.",
+   "date": "2026-12-21",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw62ppn1kg5go"
+   }
+  },
+  {
+   "id": "2026-W53-n08",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "Welke plant pakte in december 2026 het record voor het grootste DNA dat ooit in kaart is gebracht?",
+   "a": 0,
+   "opts": [
+    "Maretak",
+    "Kerstster",
+    "Hulst",
+    "Spar"
+   ],
+   "why": "Zijn DNA is 94 miljard letters lang, 30 keer zoveel als dat van een mens. De vorige recordhouder was een longvis.",
+   "hint": "Je zoent eronder met kerst.",
+   "date": "2026-12-23",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
+   }
+  },
+  {
+   "id": "2026-W53-n09",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "q": "Welk album stond eind 2026 in Engeland op 1, en hield zo het kerstalbum van Michael Bublé tegen?",
+   "a": 1,
+   "opts": [
+    "Een album van Taylor Swift",
+    "Een album van Olivia Rodrigo",
+    "Een album van Ed Sheeran",
+    "Een album van Adele"
+   ],
+   "why": "Het heet You Seem Pretty Sad for a Girl So in Love. Bublé stond in vijf van de zes jaren daarvoor op 1 met kerst.",
+   "hint": "Ze zong drivers license.",
+   "date": "2026-12-28",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record"
+   }
+  },
+  {
+   "id": "2026-W53-n10",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Bing Crosby stond eind 2026 weer op 1 in de Amerikaanse albumlijst. Wanneer was hij daar voor het laatst?",
+   "a": 2,
+   "opts": [
+    "In 1977",
+    "In 1994",
+    "In 1958",
+    "In 2008"
+   ],
+   "why": "Bijna 69 jaar ertussen is een record. Zijn album vol kerstliedjes, met White Christmas, deed het.",
+   "hint": "Je opa was toen waarschijnlijk nog een kind.",
+   "date": "2026-12-28",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record"
+   }
+  },
+  {
+   "id": "2026-W53-n11",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Bizar maar waar",
+   "q": "Een man sprong in december 2026 met een parachute van een beroemd gebouw in Italië. Van welk gebouw?",
+   "a": 3,
+   "opts": [
+    "Het Colosseum",
+    "De dom van Milaan",
+    "De Rialtobrug",
+    "De toren van Pisa"
+   ],
+   "why": "Dat is verboden, dus hij kan een boete krijgen van wel 10.000 euro.",
+   "hint": "Het is een klokkentoren.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/l/2645850"
+   }
+  },
+  {
+   "id": "2026-W53-n12",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "vorm": "Eten & drinken",
+   "q": "Hoeveel oliebollen worden er in Nederland elk jaar ongeveer verkocht?",
+   "a": 0,
+   "opts": [
+    "100 miljoen",
+    "10 miljoen",
+    "30 miljoen",
+    "500 miljoen"
+   ],
+   "why": "Er komen steeds meer smaken bij, ook hartige, zoals frikandel en eierbal.",
+   "hint": "Ruim vijf per Nederlander.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/l/2645839"
+   }
+  },
+  {
+   "id": "2026-W53-n13",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 2,
+   "q": "De paus kreeg eind 2026 een puppy. Wat voor hond is Max?",
+   "a": 1,
+   "opts": [
+    "Een labrador",
+    "Een chowchow",
+    "Een sint-bernard",
+    "Een teckel"
+   ],
+   "why": "Max werd voor het eerst gezien in een auto van de paus. Het is niet het eerste dier dat paus Leo cadeau kreeg.",
+   "hint": "Een pluizig ras met een blauwe tong.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/l/2645830"
+   }
+  },
+  {
+   "id": "2026-W53-n14",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "In het Roemeense dorp Moinesti dansen eind december meer dan 100 'beren' op straat. Waarom?",
+   "a": 2,
+   "opts": [
+    "Om de lente te roepen",
+    "Om geld op te halen voor het dierenasiel",
+    "Om boze geesten te verjagen",
+    "Om een wedstrijd te winnen"
+   ],
+   "why": "Het zijn mensen die verkleed zijn als beer. Het is een eeuwenoude traditie.",
+   "hint": "Het heeft met bijgeloof te maken.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/l/2645826"
+   }
+  },
+  {
+   "id": "2026-W53-n15",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 2,
+   "vorm": "Gok het maar",
+   "q": "Hoeveel Tikkies werden er in 2026 in Nederland verstuurd?",
+   "a": 3,
+   "opts": [
+    "Ruim 17 miljoen",
+    "Ruim 1 miljard",
+    "Ruim 50 miljoen",
+    "Ruim 173 miljoen"
+   ],
+   "why": "Een record. De meeste waren voor eten, zoals pizza. Bij ruim een miljoen ging het om minder dan een euro.",
+   "hint": "Ongeveer tien per Nederlander.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/l/2645750"
+   }
+  },
+  {
+   "id": "2026-W53-n16",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "q": "Dertig jaar geleden veranderde één nummer de Nederlandse hiphop. Wie maakte Spraakwater?",
+   "a": 0,
+   "opts": [
+    "Extince",
+    "Osdorp Posse",
+    "Def Rhymz",
+    "Ali B"
+   ],
+   "why": "Het kwam eind 1995 uit. Zo goed had rap in het Nederlands nog nooit geklonken, vonden dj's.",
+   "hint": "Zijn naam lijkt op het Engelse woord voor uitgestorven.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645854"
+   }
+  },
+  {
+   "id": "2026-W53-n17",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "In Vreeland kwam in 2020 een nieuwe brug. Waarom mogen auto's er al zes jaar niet over?",
+   "a": 1,
+   "opts": [
+    "Hij is te smal",
+    "Hij is te steil",
+    "Hij is te zwak",
+    "Hij staat scheef"
+   ],
+   "why": "Automobilisten zien tegenliggers niet aankomen. De gemeente en de bouwer zijn het niet eens over wie de kosten betaalt.",
+   "hint": "Je ziet niet wat er aan de andere kant komt.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645849"
+   }
+  },
+  {
+   "id": "2026-W53-n18",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Almelo vroeg een AI-programma hoeveel bestek iemand in de bijstand nodig heeft. Wat vond het genoeg?",
+   "a": 2,
+   "opts": [
+    "Twee van elk",
+    "Een complete set bestek voor vier personen",
+    "Eén mes, één vork en één lepel",
+    "Alleen een lepel"
+   ],
+   "why": "Ook één bord per soort. De rechter floot de gemeente terug.",
+   "hint": "Alleen voor jezelf, niet voor gasten.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645813"
+   }
+  },
+  {
+   "id": "2026-W53-n19",
+   "type": "actueel",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "q": "Een Nederlandse radiozender bracht 24 uur per dag nieuws met AI-stemmen. Wat gebeurt er begin 2027?",
+   "a": 3,
+   "opts": [
+    "Er komen echte nieuwslezers",
+    "Hij komt ook op tv",
+    "Hij wint een prijs",
+    "De zender stopt"
+   ],
+   "why": "TalkRadio was er pas een half jaar. Er was meer geld nodig voor reclame dan gedacht.",
+   "hint": "Het ging niet zo goed.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645694"
+   }
+  },
+  {
+   "id": "2026-W53-n20",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Hoe lang deed Mariah Carey over het schrijven van All I Want for Christmas Is You?",
+   "a": 0,
+   "opts": [
+    "15 minuten",
+    "Een dag",
+    "Een week",
+    "Drie maanden"
+   ],
+   "why": "Tekst én melodie. Toen het in 1994 uitkwam, was het maar een kleine hit.",
+   "hint": "Korter dan een aflevering van een serie.",
+   "date": "2026-12-25",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645298"
+   }
+  },
+  {
+   "id": "2026-W53-n21",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 2,
+   "vorm": "Waar of niet waar?",
+   "q": "De Malediven verboden in december 2026 kerstversiering, ook in hotels. Dat verbod bleef gewoon gelden.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 1,
+   "why": "Het bleek een foutje. Toeristen mochten gewoon kerst en oud en nieuw vieren.",
+   "date": "2026-12-27",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645450"
+   }
+  },
+  {
+   "id": "2026-W53-n22",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Een Duitse tiener reisde in december 2026 150 kilometer mee op een rare plek. Waar?",
+   "a": 1,
+   "opts": [
+    "In de bagageruimte van een bus",
+    "Buiten op de trein",
+    "Op het dak van een vrachtwagen",
+    "In het wiel van een vliegtuig"
+   ],
+   "why": "Hij zat op de koppeling tussen twee wagons van een ICE, van Hamburg naar Hannover. Levensgevaarlijk.",
+   "hint": "Hij zat tussen twee delen in.",
+   "date": "2026-12-24",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645193"
+   }
+  },
+  {
+   "id": "2026-W53-n23",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 4,
+   "q": "Draymond Green vertrok eind 2026 na veertien seizoenen bij Golden State. Hoeveel NBA-titels won hij daar?",
+   "a": 2,
+   "opts": [
+    "Eén",
+    "Twee",
+    "Vier",
+    "Zes"
+   ],
+   "why": "Hij speelde al die jaren naast Stephen Curry. Die is nu als enige van het grote trio over.",
+   "hint": "Meer dan drie.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645804"
+   }
+  },
+  {
+   "id": "2026-W53-n24",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 3,
+   "q": "Beau Greaves schreef eind 2026 geschiedenis op het WK darts. Wat deed ze?",
+   "a": 3,
+   "opts": [
+    "Ze won het WK",
+    "Ze gooide als eerste vrouw ooit een 9-darter op het WK",
+    "Ze versloeg Luke Littler",
+    "Ze haalde als eerste vrouw de achtste finale"
+   ],
+   "why": "Daar verloor ze van oud-wereldkampioen Rob Cross. Het publiek behandelde haar met veel respect.",
+   "hint": "Ze kwam verder dan elke vrouw voor haar.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645699"
+   }
+  },
+  {
+   "id": "2026-W53-n25",
+   "type": "actueel",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "Waar of niet waar?",
+   "q": "Een rechter verbood in december 2026 de verkoop van de camerabril van Meta in Nederland.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Je kunt er te makkelijk stiekem mensen mee filmen, vond de rechter. Houdt Meta zich er niet aan, dan betaalt het 100.000 euro per dag.",
+   "date": "2026-12-24",
+   "source": {
+    "name": "NOS",
+    "url": "https://nos.nl/l/2645225"
+   }
+  },
+  {
+   "id": "2026-W53-n26",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Showbizz",
+   "q": "André Hazes vroeg eind 2026 zijn vriendin Noá ten huwelijk. Op welk eiland?",
+   "a": 0,
+   "opts": [
+    "Bonaire",
+    "Curaçao",
+    "Ibiza",
+    "Texel"
+   ],
+   "why": "Noá Braaf schreef op Instagram dat ze zo dankbaar is.",
+   "hint": "Het eiland van de flamingo's en het duiken.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/achterklap/6421248/andre-hazes-en-vriendin-noa-zijn-verloofd-dankbaar-toekomst-te-delen.html"
+   }
+  },
+  {
+   "id": "2026-W53-n27",
+   "type": "actueel",
+   "cat": "Kunst & cultuur",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Waarom zette Hans Teeuwen eind 2026 zijn nieuwe show zelf op YouTube?",
+   "a": 1,
+   "opts": [
+    "NPO wilde hem niet uitzenden",
+    "Het geluid op NPO Start was slecht",
+    "Hij wilde er veel meer geld voor hebben",
+    "De show was te lang voor tv"
+   ],
+   "why": "In een video noemde hij het geluid bij NPO Start \"kut\". De show heet De Laffe Verlosser.",
+   "hint": "Er was iets mis met de techniek.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/entertainment/6421303/hans-teeuwen-zet-show-op-youtube-vanwege-kutgeluid-bij-npo-start.html"
+   }
+  },
+  {
+   "id": "2026-W53-n28",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Welke rapper krijgt op 14 januari 2027 als eerste dat jaar een ster op de Walk of Fame?",
+   "a": 2,
+   "opts": [
+    "Drake",
+    "Eminem",
+    "Lil Wayne",
+    "Snoop Dogg"
+   ],
+   "why": "Billboard meldde het. Hij is de eerste beroemdheid die in 2027 een tegel krijgt.",
+   "hint": "Hij bracht Nicki Minaj en Drake groot.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/muziek/6421320/lil-wayne-krijgt-volgend-jaar-als-eerste-een-ster-op-walk-of-fame.html"
+   }
+  },
+  {
+   "id": "2026-W53-n29",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Wie verzorgt de halftimeshow van de Super Bowl in februari 2027?",
+   "a": 3,
+   "opts": [
+    "Bad Bunny",
+    "Beyoncé",
+    "Kendrick Lamar",
+    "JAY-Z"
+   ],
+   "why": "Hij stelt in een castingoproep bijzondere eisen aan artiesten die met hem willen optreden.",
+   "hint": "Hij is getrouwd met een van de andere namen hier.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/muziek/6421230/jay-z-stelt-bijzondere-eisen-aan-artiesten-voor-zijn-super-bowl-halftimeshow.html"
+   }
+  },
+  {
+   "id": "2026-W53-n30",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Avengers: Doomsday kwam in december 2026 uit. Hoe snel bracht de film een miljard dollar op?",
+   "a": 0,
+   "opts": [
+    "In zes dagen",
+    "In zes uur",
+    "In zes weken",
+    "In zes maanden"
+   ],
+   "why": "Net zo snel als Spider-Man: Brand New Day eerder dat jaar, ondanks slechte recensies.",
+   "hint": "Binnen een week.",
+   "date": "2026-12-23",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/film/6420766/avengers-doomsday-passeert-snel-grens-van-miljard-dollar-ondanks-kritiek.html"
+   }
+  },
+  {
+   "id": "2026-W53-n31",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "q": "Na bijna dertig jaar moet Ferri Somogyi stoppen met een bekende rol. In welke serie?",
+   "a": 1,
+   "opts": [
+    "Flikken Maastricht",
+    "Goede Tijden, Slechte Tijden",
+    "Baantjer",
+    "Gooische Vrouwen"
+   ],
+   "why": "Hij speelde Rik de Jong. Hij zei dat het niet zijn eigen keuze was.",
+   "hint": "De bekendste soap van Nederland.",
+   "date": "2026-12-23",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/film/6420783/ferri-somogyi-moet-na-dertig-jaar-vertrekken-uit-gtst-was-niet-mijn-keuze.html"
+   }
+  },
+  {
+   "id": "2026-W53-n32",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 2,
+   "vorm": "Waar of niet waar?",
+   "q": "Gooische Vrouwen krijgt een negende seizoen, en dat wordt het laatste.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Regisseur Will Koopman zei het eind 2026. Linda de Mol speelt weer mee.",
+   "date": "2026-12-28",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/entertainment/6421186/gooische-vrouwen-krijgt-negende-en-laatste-seizoen-het-is-goed.html"
+   }
+  },
+  {
+   "id": "2026-W53-n33",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "De dierenclub PETA wil dat de online Kerstman-tracker van NORAD iets verandert. Wat?",
+   "a": 2,
+   "opts": [
+    "Geen rendier meer met een rode neus, want dat is pesten",
+    "Een Kerstman die minder snoep eet",
+    "Een elektrische slee in plaats van rendieren",
+    "Minder vluchten in de nacht"
+   ],
+   "why": "NORAD volgt de Kerstman al 71 jaar op kerstavond.",
+   "hint": "Het heeft met de trekdieren te maken.",
+   "date": "2026-12-25",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/dieren/6420967/dierenrechtenorganisatie-wil-dat-online-kerstman-tracker-stopt-met-rendieren.html"
+   }
+  },
+  {
+   "id": "2026-W53-n34",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Eten & drinken",
+   "q": "Champagne raakt uit de gratie in Nederland. Welke bubbels worden nu het meest ingevoerd?",
+   "a": 3,
+   "opts": [
+    "Prosecco",
+    "Crémant",
+    "Sekt",
+    "Cava"
+   ],
+   "why": "Prosecco wordt ook populairder, champagne juist minder.",
+   "hint": "De wijn komt uit het land van paella.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/economie/6421175/champagne-verliest-terrein-nederlanders-kiezen-steeds-vaker-voor-cava.html"
+   }
+  },
+  {
+   "id": "2026-W53-n35",
+   "type": "actueel",
+   "cat": "Geld & maatschappij",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Een Mexicaanse tandarts accepteert eind 2026 een bijzondere betaling. Wat?",
+   "a": 0,
+   "opts": [
+    "Pokémon-kaarten",
+    "Bitcoin",
+    "Kippen",
+    "Zelfgebakken taart"
+   ],
+   "why": "Zo wil hij verzamelaars aanmoedigen om beter voor hun gebit te zorgen. Ook voor tanden trekken en vullingen.",
+   "hint": "Je verzamelt en ruilt ze.",
+   "date": "2026-12-27",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/buitenland/6421085/mexicaanse-tandarts-accepteert-pokemon-kaarten-als-betaling.html"
+   }
+  },
+  {
+   "id": "2026-W53-n36",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Waarom kreeg een Oostenrijker in december 2026 een boete van 150 euro?",
+   "a": 1,
+   "opts": [
+    "Hij snurkte te hard",
+    "Zijn wekker was te luid",
+    "Zijn haan kraaide te vroeg",
+    "Hij zong onder de douche"
+   ],
+   "why": "De buren hadden last van het harde geluid. Hij snapte er zelf niets van.",
+   "hint": "Het ging elke ochtend af.",
+   "date": "2026-12-23",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/opmerkelijk/6420824/oostenrijker-met-te-luide-wekker-krijgt-boete-waar-gaat-dit-in-hemelsnaam-over.html"
+   }
+  },
+  {
+   "id": "2026-W53-n37",
+   "type": "actueel",
+   "cat": "Geschiedenis",
+   "level": 4,
+   "q": "In Griekenland vonden archeologen in december 2026 een groot mozaïek. Wie gaf daar vermoedelijk les?",
+   "a": 2,
+   "opts": [
+    "Plato",
+    "Socrates",
+    "Aristoteles",
+    "Pythagoras"
+   ],
+   "why": "Het lag in een oude school uit de vierde eeuw voor Christus. Misschien zat Alexander de Grote daar in de klas.",
+   "hint": "Hij was de leerling van Plato.",
+   "date": "2026-12-21",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/buitenland/6420646/archeologen-ontdekken-mozaiek-in-griekenland-op-plek-waar-aristoteles-lesgaf.html"
+   }
+  },
+  {
+   "id": "2026-W53-n38",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Max Verstappen werd eind 2026 door de teambazen gekozen tot beste coureur. Voor de hoeveelste keer op rij?",
+   "a": 3,
+   "opts": [
+    "De tweede",
+    "De vierde",
+    "De tiende",
+    "De zesde"
+   ],
+   "why": "En dat terwijl hij dit jaar tweede werd in het kampioenschap, achter Kimi Antonelli.",
+   "hint": "Meer dan vijf.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/formule-1/6421252/max-verstappen-door-teambazen-voor-zesde-jaar-op-rij-verkozen-tot-beste-coureur.html"
+   }
+  },
+  {
+   "id": "2026-W53-n39",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "Waarom moest de Chinese trailrunner Chen Lin haar zege op 100 kilometer inleveren?",
+   "a": 0,
+   "opts": [
+    "Ze had het kabeltje van haar powerbank niet bij zich",
+    "Ze nam een stuk de bus",
+    "Ze liep zonder schoenen",
+    "Ze had het rugnummer van een andere loopster op haar shirt"
+   ],
+   "why": "Ze werd gediskwalificeerd, na 100 kilometer rennen.",
+   "hint": "Het gaat om iets voor je telefoon.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/sport-overig/6421249/chinese-trailrunner-vergeet-oplaadkabel-en-moet-zege-op-100-kilometer-inleveren.html"
+   }
+  },
+  {
+   "id": "2026-W53-n40",
+   "type": "actueel",
+   "cat": "Sport",
+   "level": 4,
+   "vorm": "Bizar maar waar",
+   "q": "De afgezette teen van oud-darter Bobby George werd geveild. Wat bracht hij op?",
+   "a": 1,
+   "opts": [
+    "Bijna 60 euro",
+    "Bijna 6.000 euro",
+    "Bijna 600 euro",
+    "Bijna 60.000 euro"
+   ],
+   "why": "Het geld gaat naar een goed doel in Engeland.",
+   "hint": "Een getal met drie nullen.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/darts/6421256/geamputeerde-teen-van-oud-darter-bobby-george-levert-6000-euro-op-bij-veiling.html"
+   }
+  },
+  {
+   "id": "2026-W53-n41",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 3,
+   "q": "Wat lukte SpaceX in december 2026 voor het eerst met Starship?",
+   "a": 2,
+   "opts": [
+    "Een mens op Mars zetten",
+    "Een heel hotel in de ruimte bouwen voor toeristen",
+    "Beide delen van de raket weer landen",
+    "Een raket van hout lanceren"
+   ],
+   "why": "Het tweede deel landde op een lanceerinstallatie in Texas. Zo kun je een raket opnieuw gebruiken.",
+   "hint": "Er ging niets verloren.",
+   "date": "2026-12-22",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/tech/6420745/spacex-slaagt-er-voor-het-eerst-in-om-twee-delen-van-dezelfde-raket-te-landen.html"
+   }
+  },
+  {
+   "id": "2026-W53-n42",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 3,
+   "q": "Waarom wordt 2027 waarschijnlijk nog warmer dan 2026?",
+   "a": 3,
+   "opts": [
+    "Door een vulkaanuitbarsting",
+    "Doordat de zon dichterbij komt",
+    "Door minder wolken boven Europa",
+    "Door een 'super-El Niño'"
+   ],
+   "why": "Die komt nog bovenop de opwarming van de aarde. 2026 was al een van de warmste jaren ooit.",
+   "hint": "Een Spaanse naam voor iets in de oceaan.",
+   "date": "2026-12-25",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/klimaat/6420605/na-extreem-warm-jaar-wordt-2027-met-super-el-nino-waarschijnlijk-nog-warmer.html"
+   }
+  },
+  {
+   "id": "2026-W53-n43",
+   "type": "actueel",
+   "cat": "Natuur & dieren",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Een olifant raakte in december 2026 in Sri Lanka in de problemen. Hoe?",
+   "a": 0,
+   "opts": [
+    "Hij zwom te ver de zee in",
+    "Hij zat vast in een lift",
+    "Hij liep een winkel binnen",
+    "Hij viel in een zwembad"
+   ],
+   "why": "De marine van Sri Lanka kwam hem redden.",
+   "hint": "Er was veel water.",
+   "date": "2026-12-28",
+   "source": {
+    "name": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/28/srilanka-elephant-rescue-sri-lanka-navy/4301798465616/"
+   }
+  },
+  {
+   "id": "2026-W53-n44",
+   "type": "actueel",
+   "cat": "Mens & gedrag",
+   "level": 3,
+   "vorm": "Gok het maar",
+   "q": "Een Amerikaan pakte in december 2026 een record terug: zoveel mogelijk ballonnen kapotslaan in één minuut, met bokshandschoenen. Hoeveel?",
+   "a": 1,
+   "opts": [
+    "74",
+    "747",
+    "247",
+    "1747"
+   ],
+   "why": "Hij sloeg ze allemaal met zijn vuisten kapot.",
+   "hint": "Net zoveel als het nummer van een bekend groot vliegtuig.",
+   "date": "2026-12-28",
+   "source": {
+    "name": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/28/guinness-world-records-david-rush-balloons-boxing-gloves/2471798464444/"
+   }
+  },
+  {
+   "id": "2026-W53-n45",
+   "type": "actueel",
+   "cat": "Wetenschap",
+   "level": 4,
+   "vorm": "Gok het maar",
+   "q": "Een Japanse robot loste in december 2026 een Rubiks kubus op. Hoe snel?",
+   "a": 2,
+   "opts": [
+    "In 0,8 seconde",
+    "In 3 seconden",
+    "In 0,081 seconde",
+    "In 8 seconden"
+   ],
+   "why": "De robot is van Mitsubishi Electric, dat zo het Guinness-record terugpakte.",
+   "hint": "Sneller dan je met je ogen knippert.",
+   "date": "2026-12-24",
+   "source": {
+    "name": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/"
+   }
+  },
+  {
+   "id": "2026-W53-n46",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Een baby werd in december 2026 geboren in een vliegtuig. Wat krijgt hij van de luchtvaartmaatschappij?",
+   "a": 3,
+   "opts": [
+    "Een stoel met zijn naam erop",
+    "Later een baan als piloot",
+    "Levenslang gratis eten en drinken aan boord van elk toestel",
+    "18 jaar lang elk jaar een gratis verre vlucht"
+   ],
+   "why": "Het was een maatschappij uit de Franse Caraïben.",
+   "hint": "Tot hij volwassen is.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/29/france-air-caraibes-baby-born-on-plane-free-flights/4121798559241/"
+   }
+  },
+  {
+   "id": "2026-W53-n47",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Na zes jaar komt Emily in Paris met het laatste seizoen. Wie speelt Emily?",
+   "a": 0,
+   "opts": [
+    "Lily Collins",
+    "Lily James",
+    "Emma Stone",
+    "Florence Pugh"
+   ],
+   "why": "Ze liet doorschemeren dat de serie misschien toch nog terugkomt.",
+   "hint": "Haar vader is zanger Phil Collins.",
+   "date": "2026-12-23",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o"
+   }
+  },
+  {
+   "id": "2026-W53-n48",
+   "type": "actueel",
+   "cat": "Muziek, film & games",
+   "level": 3,
+   "vorm": "Showbizz",
+   "q": "Welke BLACKPINK-zangeres brengt op 2 april 2027 haar eerste soloalbum uit?",
+   "a": 1,
+   "opts": [
+    "Lisa",
+    "Jisoo",
+    "Jennie",
+    "Rosé"
+   ],
+   "why": "Ze maakte het bekend op Instagram.",
+   "hint": "Ze is de oudste van de groep.",
+   "date": "2026-12-25",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/muziek/6420984/blackpink-zangeres-jisoo-komt-in-april-met-eerste-soloalbum.html"
+   }
+  },
+  {
+   "id": "2026-W53-n49",
+   "type": "actueel",
+   "cat": "Actualiteit & trends",
+   "level": 2,
+   "vorm": "Waar of niet waar?",
+   "q": "Gemeenten kregen eind 2026 veel minder klachten over vuurwerkoverlast. Dat komt waarschijnlijk door het vuurwerkverbod.",
+   "opts": [
+    "Waar",
+    "Niet waar"
+   ],
+   "a": 0,
+   "why": "Toch kregen sommige plaatsen, zoals Haarlem en Assen, juist meer klachten.",
+   "date": "2026-12-30",
+   "source": {
+    "name": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/l/2645829"
+   }
+  },
+  {
+   "id": "2026-W53-n50",
+   "type": "actueel",
+   "cat": "Wereld",
+   "level": 3,
+   "vorm": "Bizar maar waar",
+   "q": "Toeristen reisden in 2026 naar een \"adembenemende\" waterval in Manchester. Wat bleek?",
+   "a": 2,
+   "opts": [
+    "Hij staat droog",
+    "Hij is nep en gemaakt van plastic",
+    "Het is een klein stroompje",
+    "Hij ligt in Schotland"
+   ],
+   "why": "In Google Maps-reviews werd hij voor de grap \"majestueus\" en \"ongelofelijk\" genoemd.",
+   "hint": "Je moest de recensies niet geloven.",
+   "date": "2026-12-29",
+   "source": {
+    "name": "NU.nl",
+    "url": "https://www.nu.nl/buitenland/6421278/watertje-in-manchester-wordt-toeristische-hotspot-door-lovende-neprecensies.html"
+   }
+  }
+ ]
+}
