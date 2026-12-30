@@ -8,7 +8,7 @@ const read = p => fs.readFileSync(new URL(p, root), 'utf8');
 const CATS = ['Wereld', 'Wetenschap', 'Geschiedenis', 'Kunst & cultuur', 'Geld & maatschappij', 'Natuur & dieren', 'Mens & gedrag', 'Sport', 'Muziek, film & games', 'Actualiteit & trends'];
 const TF = 'Waar of niet waar?';
 const VORMEN = [TF, 'Emoji-raadsel', 'Gok het maar', 'Bizar maar waar', 'Welke hoort er niet bij?', 'Wie of wat ben ik?', 'Taalraadsel', 'Welke is verzonnen?',
-  'Afkorting', 'Spreekwoord', 'Straattaal', 'TikTok & internet', 'Showbizz', 'Quote of songtekst', 'Merkverhaal', 'Dialect', 'Raar gezegde', 'Wat was er eerder?', 'Eten & drinken'];
+  'Afkorting', 'Spreekwoord', 'Straattaal', 'TikTok & internet', 'Showbizz', 'Quote of songtekst', 'Merkverhaal', 'Dialect', 'Raar gezegde', 'Wat was er eerder?', 'Eten & drinken', 'Emoji & emoticons'];
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim();
 const errors = [];
 const { weeks } = JSON.parse(read('weeks/index.json'));

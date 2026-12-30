@@ -8,7 +8,7 @@ const CATS = {
 };
 const cats = Object.keys(CATS);
 // Soorten vragen die je los kunt kiezen; de naam is gelijk aan `vorm` in de vraag.
-const SOORTEN = [['Showbizz', '⭐ Showbizz'], ['TikTok & internet', '📱 TikTok'], ['Straattaal', '🧢 Straattaal'], ['Spreekwoord', '🐒 Spreekwoorden'], ['Afkorting', '🔤 Afkortingen'], ['Quote of songtekst', '🎤 Quotes'], ['Bizar maar waar', '🤯 Bizar']];
+const SOORTEN = [['Showbizz', '⭐ Showbizz'], ['TikTok & internet', '📱 TikTok'], ['Straattaal', '🧢 Straattaal'], ['Spreekwoord', '🐒 Spreekwoorden'], ['Afkorting', '🔤 Afkortingen'], ['Quote of songtekst', '🎤 Quotes'], ['Bizar maar waar', '🤯 Bizar'], ['Emoji & emoticons', '😀 Emoji']];
 const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [], skill: 2, seen: [], groupSeen: [] });
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
@@ -142,15 +142,15 @@ function addPlayer(name = '') {
   $('#addPlayer').classList.toggle('hidden', list.children.length >= 8);
   return input;
 }
-function setup(mode) {
-  setupMode = mode; setupWhat = 'week'; setupCount = 5;
+function setup(mode, what = 'week') {
+  setupMode = mode; setupWhat = what; setupCount = 5;
   const group = mode === 'group';
   $('#setupTitle').textContent = group ? 'Met vrienden' : 'Kies een onderwerp';
   $('#playersWrap').classList.toggle('hidden', !group);
   $('#playerList').replaceChildren();
   (state.players.length > 1 ? state.players : ['', '']).forEach(n => addPlayer(n));
   $('#countLabel').textContent = group ? 'Vragen per speler' : 'Hoeveel vragen?';
-  chips('#topics', [['week', '🔥 Nieuwste vragen'], ['all', '🎲 Alles door elkaar'], ['actueel', '🗞️ Alleen actueel'], ['algemeen', '💡 Alleen algemeen'], ...SOORTEN, ...cats.map(c => [c, `${CATS[c][0]} ${c}`])], setupWhat, v => setupWhat = v);
+  chips('#topics', [['week', '🔥 Nieuwste vragen'], ['all', '🎲 Alles door elkaar'], ['actueel', '🗞️ Alleen actueel'], ['algemeen', '💡 Alleen algemeen'], ['jong', '⚡ Gen Z (19-23)'], ...SOORTEN, ...cats.map(c => [c, `${CATS[c][0]} ${c}`])], setupWhat, v => setupWhat = v);
   chips('#counts', (group ? [3, 5, 10] : [5, 10, 20]).map(n => [n, String(n)]), setupCount, v => setupCount = v);
   show('setup');
 }
@@ -167,6 +167,7 @@ function startSetup() {
     : what === 'week' || what === 'all' ? allQuestions()
     : what === 'algemeen' ? allQuestions().filter(q => q.type !== 'actueel')
     : what === 'actueel' ? allQuestions().filter(q => q.type === 'actueel')
+    : what === 'jong' ? allQuestions().filter(q => q.jong)
     : SOORTEN.some(([v]) => v === what) ? allQuestions().filter(q => q.vorm === what)
     : allQuestions().filter(q => q.cat === what);
   // Iedere speler krijgt evenveel vragen.
@@ -268,11 +269,11 @@ function choose(btn) {
   if (ok) {
     const pts = game.helped ? Math.ceil(POINTS[q.level] / 2) : POINTS[q.level];
     p.score += pts; p.correct++; game.streak++; game.bestStreak = Math.max(game.bestStreak, game.streak);
-    $('#feedback').textContent = !isGroup() && game.streak >= 3 ? `${game.streak} op rij! 🔥 +${pts}` : `${pick(['Goed!', 'Lekker!', 'Klopt!', 'Yes!'])} +${pts}`;
+    $('#feedback').textContent = !isGroup() && game.streak >= 3 ? `${game.streak} op rij! 🔥 +${pts}` : `${pick(['Goed! ✨', 'Slay! 💅', 'Sheesh! 🔥', 'W! 🙌', 'Yes! 😎', 'Big brain! 🧠'])} +${pts}`;
     confetti(24);
   } else {
     btn.classList.add('wrong'); btn.querySelector('.mark').textContent = '✕'; game.streak = 0;
-    $('#feedback').textContent = pick(['Net niet.', 'Deze was het niet.', 'Weer iets geleerd.']);
+    $('#feedback').textContent = pick(['Net niet 🫣', 'Oeps 💀', 'Bijna! 😅', 'Weer iets geleerd 🤓']);
   }
   // Goed: lastiger. Fout: een stap terug. Met hulp blijft het niveau gelijk.
   if (game.mode !== 'review' && !(ok && game.helped)) {
@@ -326,7 +327,7 @@ function finish() {
     state.best = Math.max(state.best, me.score);
     if (game.mode === 'week') state.rounds[game.week] = (state.rounds[game.week] || 0) + 1;
     save();
-    $('#resultTitle').textContent = me.correct === total ? 'Alles goed!' : me.correct >= total * .7 ? 'Sterk gespeeld!' : 'Lekker bezig!';
+    $('#resultTitle').textContent = me.correct === total ? 'Alles goed! 🐐' : me.correct >= total * .7 ? 'Sterk gespeeld! 🔥' : 'Lekker bezig! ✨';
     $('#resultCopy').textContent = record ? 'Een nieuw persoonlijk record.' : me.correct === total ? 'Geen enkele fout. Knap gedaan.' : 'De vragen die je miste, kun je straks nog eens proberen.';
     $('#finalScore').textContent = me.score;
     $('#resultCorrect').textContent = `${me.correct}/${total}`;
@@ -350,7 +351,7 @@ async function share() {
 }
 
 /* ---------- knoppen ---------- */
-$$('[data-mode]').forEach(b => b.onclick = () => setup(b.dataset.mode));
+$$('[data-mode]').forEach(b => b.onclick = () => setup(b.dataset.mode, b.dataset.what));
 $$('[data-back]').forEach(b => b.onclick = goHome);
 $$('[data-home]').forEach(b => b.onclick = e => { e.preventDefault(); goHome(); });
 $('#weekStart').onclick = startWeek;
