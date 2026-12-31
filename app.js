@@ -5,6 +5,9 @@ const CATS = {
   'Wereld': ['🌍', '#7cc8ff'], 'Wetenschap': ['🚀', '#8ce0c4'], 'Geschiedenis': ['🏛️', '#f9bb78'], 'Kunst & cultuur': ['🎨', '#ff9ec4'],
   'Geld & maatschappij': ['💸', '#c3e66e'], 'Natuur & dieren': ['🦊', '#86dd8a'], 'Mens & gedrag': ['🧠', '#c9b3ff'],
   'Sport': ['⚽', '#ffa285'], 'Muziek, film & games': ['🎧', '#ffd23f'], 'Actualiteit & trends': ['📱', '#9fe3f2'],
+  'Oranje & koningshuis': ['👑', '#ffb35c'], "Tv & BN'ers": ['📺', '#ff9ec4'], 'Topografie': ['🗺️', '#8ce0c4'], 'Politiek': ['🗳️', '#c9b3ff'], 'Ruimte & sterren': ['🪐', '#9fb8ff'],
+  'Lichaam & gezondheid': ['🫀', '#ff9b8a'], 'Uitvindingen': ['💡', '#ffd23f'], 'Records': ['🏆', '#f9bb78'], 'Eten & drinken': ['🍕', '#ffa285'], 'Mode & beauty': ['👗', '#ffb3de'],
+  'Jaren 90 & 2000': ['📼', '#9fe3f2'], 'Misdaad & mysterie': ['🕵️', '#c4cfdf'], 'Mythen & legendes': ['🐉', '#86dd8a'],
 };
 const cats = Object.keys(CATS);
 // Soorten vragen die je los kunt kiezen; de naam is gelijk aan `vorm` in de vraag.

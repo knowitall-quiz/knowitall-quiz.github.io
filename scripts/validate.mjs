@@ -5,7 +5,8 @@ import vm from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const read = p => fs.readFileSync(new URL(p, root), 'utf8');
-const CATS = ['Wereld', 'Wetenschap', 'Geschiedenis', 'Kunst & cultuur', 'Geld & maatschappij', 'Natuur & dieren', 'Mens & gedrag', 'Sport', 'Muziek, film & games', 'Actualiteit & trends'];
+const CATS = ['Wereld', 'Wetenschap', 'Geschiedenis', 'Kunst & cultuur', 'Geld & maatschappij', 'Natuur & dieren', 'Mens & gedrag', 'Sport', 'Muziek, film & games', 'Actualiteit & trends',
+  'Oranje & koningshuis', "Tv & BN'ers", 'Topografie', 'Politiek', 'Ruimte & sterren', 'Lichaam & gezondheid', 'Uitvindingen', 'Records', 'Eten & drinken', 'Mode & beauty', 'Jaren 90 & 2000', 'Misdaad & mysterie', 'Mythen & legendes'];
 const TF = 'Waar of niet waar?';
 const VORMEN = [TF, 'Emoji-raadsel', 'Gok het maar', 'Bizar maar waar', 'Welke hoort er niet bij?', 'Wie of wat ben ik?', 'Taalraadsel', 'Welke is verzonnen?',
   'Afkorting', 'Spreekwoord', 'Straattaal', 'TikTok & internet', 'Showbizz', 'Quote of songtekst', 'Merkverhaal', 'Dialect', 'Raar gezegde', 'Wat was er eerder?', 'Eten & drinken', 'Emoji & emoticons'];
