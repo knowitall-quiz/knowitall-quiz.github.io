@@ -110,6 +110,9 @@ function refreshHome() {
   const known = new Set(allQuestions().map(q => q.id)), missed = state.review.filter(id => known.has(id)).length;
   $('#reviewStart').classList.toggle('hidden', !missed);
   $('#reviewCount').textContent = `${missed} ${missed === 1 ? 'vraag' : 'vragen'} die je eerder miste`;
+  const open = unseenQuestions().length;
+  $('#unseenStart').classList.toggle('hidden', !open);
+  $('#unseenCount').textContent = `${open} ${open === 1 ? 'vraag' : 'vragen'} die je nog nooit kreeg`;
 }
 function refreshStats() {
   $('#statPlayed').textContent = state.played;
@@ -186,6 +189,11 @@ function startWeek() {
     state.rounds[pack.week] = 0; state.seen = state.seen.filter(id => !ids.has(id)); save();
   }
   startGame({ mode: 'week', week: pack.week, pool: [...pack.questions, ...window.QUESTIONS], total: PER_ROUND, players: [''] });
+}
+const unseenQuestions = () => { const seen = new Set(state.seen); return allQuestions().filter(q => !seen.has(q.id)); };
+function startUnseen() {
+  const pool = unseenQuestions(); if (!pool.length) return refreshHome();
+  startGame({ mode: 'solo', pool, total: Math.min(PER_ROUND, pool.length), players: [''] });
 }
 function startReview() {
   const ids = new Set(state.review), deck = allQuestions().filter(q => ids.has(q.id));
@@ -301,7 +309,7 @@ function choose(btn) {
     const c = state.byCat[q.cat] ||= { played: 0, correct: 0 };
     c.played++; state.played++; if (ok) { c.correct++; state.correct++; }
     state.review = state.review.filter(id => id !== q.id);
-    if (!state.seen.includes(q.id)) state.seen = [...state.seen, q.id].slice(-2000);
+    if (!state.seen.includes(q.id)) state.seen = [...state.seen, q.id].slice(-5000);
     if (!ok) state.review = [...state.review, q.id].slice(-100);
     save();
   }
@@ -359,6 +367,7 @@ $$('[data-back]').forEach(b => b.onclick = goHome);
 $$('[data-home]').forEach(b => b.onclick = e => { e.preventDefault(); goHome(); });
 $('#weekStart').onclick = startWeek;
 $('#reviewStart').onclick = startReview;
+$('#unseenStart').onclick = startUnseen;
 $('#navPlay').onclick = () => setup('group');
 $('#addPlayer').onclick = () => addPlayer()?.focus();
 $('#passReady').onclick = renderQuestion;
