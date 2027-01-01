@@ -205,11 +205,15 @@ function startUnseen() {
    Wie een battle speelt, stuurt een link met de vragen en zijn score. Wie de link opent, krijgt dezelfde vragen.
    Er gaat niets naar een server: alles staat in de link en op de eigen telefoon. */
 const BATTLE_LEVELS = [...Array(6).fill(1), ...Array(8).fill(2), ...Array(7).fill(3), ...Array(6).fill(4)];   // 27 vragen, voor 2027
+// Snelheid telt mee: binnen 3 seconden 10 bonuspunten, daarna minder, na 20 seconden niets.
+const speedBonus = s => Math.round(10 * Math.min(1, Math.max(0, (20 - s) / 17)));
+const clock = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+const better = (a, b) => b.score - a.score || (a.time ?? 1e9) - (b.time ?? 1e9);   // gelijke punten: de snelste wint
 let invite = null;   // { ids, key, from, score, correct } uit een geopende link
 const battleKey = ids => ids.join(',');
 const cleanName = s => String(s || '').replace(/\s+/g, ' ').trim().slice(0, 20);
-function battleLink(ids, score, correct) {
-  const p = new URLSearchParams({ battle: battleKey(ids), van: state.name, p: score, g: correct });
+function battleLink(ids, score, correct, time) {
+  const p = new URLSearchParams({ battle: battleKey(ids), van: state.name, p: score, g: correct, t: Math.round(time) });
   return `${location.origin}${location.pathname}#${p}`;
 }
 function readLink() {
@@ -217,19 +221,19 @@ function readLink() {
   const p = new URLSearchParams(location.hash.slice(1));
   history.replaceState(null, '', location.pathname);
   const ids = (p.get('battle') || '').split(',').filter(Boolean).slice(0, 40), from = cleanName(p.get('van'));
-  const score = Math.max(0, parseInt(p.get('p'), 10) || 0), correct = Math.max(0, parseInt(p.get('g'), 10) || 0);
+  const score = Math.max(0, parseInt(p.get('p'), 10) || 0), correct = Math.max(0, parseInt(p.get('g'), 10) || 0), t = parseInt(p.get('t'), 10), time = t >= 0 ? t : undefined;
   if (!ids.length) return;
   const key = battleKey(ids), b = state.battles[key] ||= { at: Date.now(), others: {} };
-  if (from && from !== state.name) { b.others[from] = { score, correct }; save(); }
-  invite = { ids, key, from, score, correct };
+  if (from && from !== state.name) { b.others[from] = { score, correct, time }; save(); }
+  invite = { ids, key, from, score, correct, time };
   openBattle();
 }
 function board(b) {
-  const rows = [...(b.me ? [['Jij', b.me]] : []), ...Object.entries(b.others)].sort((x, y) => y[1].score - x[1].score);
-  return rows.map(([name, r], i) => {
-    const row = el('div', 'rank' + (r.score === rows[0][1].score ? ' first' : ''));
-    const who = el('b', '', name); who.append(el('small', '', `${r.correct} van de ${b.total || 27} goed`));
-    row.append(el('span', 'rank-pos', String(rows.findIndex(x => x[1].score === r.score) + 1)), who, el('strong', '', String(r.score)));
+  const rows = [...(b.me ? [['Jij', b.me]] : []), ...Object.entries(b.others)].sort((x, y) => better(x[1], y[1]));
+  return rows.map(([name, r]) => {
+    const row = el('div', 'rank' + (!better(r, rows[0][1]) ? ' first' : ''));
+    const who = el('b', '', name); who.append(el('small', '', `${r.correct} van de ${b.total || 27} goed${r.time !== undefined ? ` · ⏱️ ${clock(r.time)}` : ''}`));
+    row.append(el('span', 'rank-pos', String(rows.findIndex(x => !better(x[1], r)) + 1)), who, el('strong', '', String(r.score)));
     return row;
   });
 }
@@ -241,8 +245,8 @@ function openBattle() {
   if (done) $('#battleBoard').replaceChildren(...board(b));
   $('#battleTitle').textContent = done ? 'De stand' : invite?.from ? `${invite.from} daagt je uit!` : 'Battle 2027';
   $('#battleCopy').textContent = done ? 'Wie de link nog opent, komt er ook bij te staan.'
-    : invite ? `${invite.from || 'Je vriend'} haalde ${invite.score} punten. Jij krijgt precies dezelfde ${invite.ids.length} vragen. Lukt het je om dat te verslaan?`
-    : 'Je speelt 27 vragen, voor 2027. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
+    : invite ? `${invite.from || 'Je vriend'} haalde ${invite.score} punten${invite.time !== undefined ? ` in ${clock(invite.time)}` : ''}. Snel antwoorden geeft bonuspunten! Jij krijgt precies dezelfde ${invite.ids.length} vragen. Lukt het je om dat te verslaan?`
+    : 'Je speelt 27 vragen, voor 2027. Hoe sneller je antwoordt, hoe meer bonuspunten. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
   $('#battleStart').textContent = done ? 'Nieuwe battle' : invite ? 'Accepteer de uitdaging' : 'Start de battle';
   if (done) invite = null;
   show('battle');
@@ -271,7 +275,7 @@ function startBattle() {
 }
 function finishBattle(me) {
   const b = state.battles[game.battle] ||= { others: {} };
-  b.at = Date.now(); b.total = game.total; b.me = { score: me.score, correct: me.correct };
+  b.at = Date.now(); b.total = game.total; b.me = { score: me.score, correct: me.correct, time: Math.round(game.time) };
   // Bewaar alleen de laatste 20 battles.
   const keys = Object.keys(state.battles).sort((x, y) => state.battles[y].at - state.battles[x].at);
   keys.slice(20).forEach(k => delete state.battles[k]);
@@ -280,12 +284,12 @@ function finishBattle(me) {
   $('#ranking').classList.toggle('hidden', !rivals.length);
   if (rivals.length) {
     $('#ranking').replaceChildren(...board(b));
-    const top = Math.max(...rivals.map(([, r]) => r.score));
-    $('#resultTitle').textContent = me.score > top ? 'Jij wint! 🏆' : me.score === top ? 'Gelijkspel! 🤝' : 'Net verloren 😅';
-    $('#resultCopy').textContent = 'Stuur je uitslag terug, dan ziet de ander het ook.';
+    const top = rivals.map(([, r]) => r).sort(better)[0], d = better(b.me, top);
+    $('#resultTitle').textContent = d < 0 ? 'Jij wint! 🏆' : d === 0 ? 'Gelijkspel! 🤝' : 'Net verloren 😅';
+    $('#resultCopy').textContent = `Je tijd: ${clock(game.time)}. Stuur je uitslag terug, dan ziet de ander het ook.`;
   } else {
     $('#resultTitle').textContent = 'Nu de uitdaging sturen! ⚔️';
-    $('#resultCopy').textContent = 'Stuur de link naar je vrienden. Zij krijgen precies dezelfde vragen.';
+    $('#resultCopy').textContent = `Je tijd: ${clock(game.time)}. Stuur de link naar je vrienden. Zij krijgen precies dezelfde vragen.`;
   }
   $('#shareBtn').textContent = rivals.length ? '📤 Stuur je uitslag' : '📤 Daag iemand uit';
   $('#playAgain').textContent = 'Nieuwe battle';
@@ -355,6 +359,10 @@ function renderQuestion() {
   $('#hintBtn').classList.toggle('hidden', !q.hint); $('#hintBtn').disabled = false;
   $('#fiftyBtn').disabled = !p.fifty; $('#fiftyBtn').textContent = p.fifty ? '✂️ 50/50' : '50/50 is op';
   $('#explanation').classList.add('hidden');
+  const speed = game.mode === 'battle', bar = $('#speedBar');
+  $('#speed').classList.toggle('hidden', !speed);
+  bar.classList.remove('run'); void bar.offsetWidth; if (speed) bar.classList.add('run');
+  game.t0 = performance.now();
 }
 function useHint() {
   if (game.answered) return;
@@ -370,13 +378,16 @@ function useFifty() {
 function choose(btn) {
   if (game.answered) return;
   game.answered = true;
-  const q = game.deck[game.pos], p = current(), ok = !!btn.dataset.ok;
+  const q = game.deck[game.pos], p = current(), ok = !!btn.dataset.ok, secs = (performance.now() - game.t0) / 1000;
+  game.time = (game.time || 0) + Math.min(secs, 120);   // een vergeten telefoon telt niet eindeloos door
   $$('.answer').forEach(b => { b.disabled = true; if (b.dataset.ok) { b.classList.add('correct'); b.querySelector('.mark').textContent = '✓'; } });
   $('#game').classList.add('answered');
   if (ok) {
     const pts = game.helped ? Math.ceil(POINTS[q.level] / 2) : POINTS[q.level];
-    p.score += pts; p.correct++; game.streak++; game.bestStreak = Math.max(game.bestStreak, game.streak);
+    const fast = game.mode === 'battle' ? speedBonus(secs) : 0;
+    p.score += pts + fast; p.correct++; game.streak++; game.bestStreak = Math.max(game.bestStreak, game.streak);
     $('#feedback').textContent = !isGroup() && game.streak >= 3 ? `${game.streak} op rij! 🔥 +${pts}` : `${pick(['Goed! ✨', 'Slay! 💅', 'Sheesh! 🔥', 'W! 🙌', 'Yes! 😎', 'Big brain! 🧠'])} +${pts}`;
+    if (fast) $('#feedback').textContent += ` · ⚡ +${fast} snel`;
     confetti(24);
   } else {
     btn.classList.add('wrong'); btn.querySelector('.mark').textContent = '✕'; game.streak = 0;
@@ -456,8 +467,8 @@ function finish() {
 }
 async function share() {
   const me = game.players[0], battle = game.mode === 'battle';
-  const url = battle ? battleLink(game.deck.map(q => q.id), me.score, me.correct) : location.origin + location.pathname;
-  const text = battle ? `⚔️ KNOW IT ALL-battle! ${state.name} haalde ${me.score} punten (${me.correct} van de ${game.total} goed). Kun jij dat verslaan? Je krijgt precies dezelfde vragen:` : isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
+  const url = battle ? battleLink(game.deck.map(q => q.id), me.score, me.correct, game.time) : location.origin + location.pathname;
+  const text = battle ? `⚔️ KNOW IT ALL-battle! ${state.name} haalde ${me.score} punten (${me.correct} van de ${game.total} goed, in ${clock(game.time)}). Kun jij dat verslaan? Je krijgt precies dezelfde vragen:` : isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
   if (navigator.share) { try { await navigator.share({ text, url }); } catch { /* delen geannuleerd */ } return; }
   try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Gekopieerd. Plak het in een appje.'); } catch { toast(url); }
 }
