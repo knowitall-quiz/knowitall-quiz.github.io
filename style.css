@@ -58,6 +58,10 @@ h2 { font-size: 22px; line-height: 1.15; letter-spacing: -.02em; font-weight: 80
 .tile.review { background: var(--green); }
 .tile.jong { background: var(--lilac); }
 .tile.emoji { background: var(--orange); }
+.tile.battle { background: var(--red); }
+#battle.active { text-align: center; }
+#battle > p { margin: 0 0 20px; font-size: 18px; }
+#battle h2 { text-align: left; }
 .tile.unseen { background: var(--pink); }
 .tile-pair { display: flex; gap: 12px; }
 .tile-pair .tile { flex: 1 1 0; min-width: 0; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px; }

@@ -12,7 +12,7 @@ const CATS = {
 const cats = Object.keys(CATS);
 // Soorten vragen die je los kunt kiezen; de naam is gelijk aan `vorm` in de vraag.
 const SOORTEN = [['Showbizz', '⭐ Showbizz'], ['TikTok & internet', '📱 TikTok'], ['Straattaal', '🧢 Straattaal'], ['Spreekwoord', '🐒 Spreekwoorden'], ['Afkorting', '🔤 Afkortingen'], ['Quote of songtekst', '🎤 Quotes'], ['Bizar maar waar', '🤯 Bizar'], ['Emoji & emoticons', '😀 Emoji']];
-const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [], skill: 2, seen: [], groupSeen: [] });
+const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [], skill: 2, seen: [], groupSeen: [], name: '', battles: {} });
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
 let state = load();
@@ -63,6 +63,7 @@ async function loadPacks() {
     loadedAt = Date.now();
   } catch { /* geen verbinding: houd wat er al is */ }
   refreshHome();
+  readLink();   // een battle-link kan vragen uit een weekpakket bevatten, dus pas na het laden
 }
 const LAST_PACK = new Date(2027, 0, 18);   // op deze maandag komt de laatste set nieuwe vragen
 const moreComing = () => new Date() < LAST_PACK;
@@ -199,6 +200,95 @@ const unseenQuestions = () => { const seen = new Set(state.seen); return allQues
 function startUnseen() {
   const pool = unseenQuestions(); if (!pool.length) return refreshHome();
   startGame({ mode: 'solo', pool, total: Math.min(PER_ROUND, pool.length), players: [''] });
+}
+/* ---------- battle op afstand ----------
+   Wie een battle speelt, stuurt een link met de vragen en zijn score. Wie de link opent, krijgt dezelfde vragen.
+   Er gaat niets naar een server: alles staat in de link en op de eigen telefoon. */
+let invite = null;   // { ids, key, from, score, correct } uit een geopende link
+const battleKey = ids => ids.join(',');
+const cleanName = s => String(s || '').replace(/\s+/g, ' ').trim().slice(0, 20);
+function battleLink(ids, score, correct) {
+  const p = new URLSearchParams({ battle: battleKey(ids), van: state.name, p: score, g: correct });
+  return `${location.origin}${location.pathname}#${p}`;
+}
+function readLink() {
+  if (!location.hash.startsWith('#battle=')) return;
+  const p = new URLSearchParams(location.hash.slice(1));
+  history.replaceState(null, '', location.pathname);
+  const ids = (p.get('battle') || '').split(',').filter(Boolean).slice(0, 20), from = cleanName(p.get('van'));
+  const score = Math.max(0, parseInt(p.get('p'), 10) || 0), correct = Math.max(0, parseInt(p.get('g'), 10) || 0);
+  if (!ids.length) return;
+  const key = battleKey(ids), b = state.battles[key] ||= { at: Date.now(), others: {} };
+  if (from && from !== state.name) { b.others[from] = { score, correct }; save(); }
+  invite = { ids, key, from, score, correct };
+  openBattle();
+}
+function board(b) {
+  const rows = [...(b.me ? [['Jij', b.me]] : []), ...Object.entries(b.others)].sort((x, y) => y[1].score - x[1].score);
+  return rows.map(([name, r], i) => {
+    const row = el('div', 'rank' + (r.score === rows[0][1].score ? ' first' : ''));
+    const who = el('b', '', name); who.append(el('small', '', `${r.correct} van de ${b.total || 10} goed`));
+    row.append(el('span', 'rank-pos', String(rows.findIndex(x => x[1].score === r.score) + 1)), who, el('strong', '', String(r.score)));
+    return row;
+  });
+}
+function openBattle() {
+  const b = invite && state.battles[invite.key], done = !!b?.me;
+  $('#battleName').value = state.name;
+  $('#battleNameWrap').classList.toggle('hidden', done);
+  $('#battleBoard').classList.toggle('hidden', !done);
+  if (done) $('#battleBoard').replaceChildren(...board(b));
+  $('#battleTitle').textContent = done ? 'De stand' : invite?.from ? `${invite.from} daagt je uit!` : 'Battle';
+  $('#battleCopy').textContent = done ? 'Wie de link nog opent, komt er ook bij te staan.'
+    : invite ? `${invite.from || 'Je vriend'} haalde ${invite.score} punten. Jij krijgt precies dezelfde ${invite.ids.length} vragen. Lukt het je om dat te verslaan?`
+    : 'Je speelt 10 vragen. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
+  $('#battleStart').textContent = done ? 'Nieuwe battle' : invite ? 'Accepteer de uitdaging' : 'Start de battle';
+  if (done) invite = null;
+  show('battle');
+}
+function startBattle() {
+  const name = cleanName($('#battleName').value);
+  if (!$('#battleNameWrap').classList.contains('hidden')) {
+    if (!name) { $('#battleName').focus(); return toast('Vul eerst je naam in.'); }
+    state.name = name; save();
+  } else if (!invite) return (invite = null, openBattle());
+  let deck;
+  if (invite) {
+    const byId = new Map(allQuestions().map(q => [q.id, q]));
+    deck = invite.ids.map(id => byId.get(id)).filter(Boolean);
+    if (deck.length < invite.ids.length) toast('Een paar vragen ontbreken. Ververs de app en probeer het nog eens.');
+    if (!deck.length) return;
+  } else {
+    // Van makkelijk naar pittig, met liefst vragen die je zelf nog niet kreeg.
+    const seen = new Set(state.seen), pool = shuffle(allQuestions()).sort((a, b) => seen.has(a.id) - seen.has(b.id)), used = new Set(), cats = new Set();
+    const fits = [(q, l) => q.level === l && !cats.has(q.cat), (q, l) => q.level === l, () => true];
+    deck = [1, 1, 2, 2, 2, 3, 3, 3, 4, 4].map(l => { let q; for (const f of fits) if ((q = pool.find(x => !used.has(x.id) && f(x, l)))) break; used.add(q.id); cats.add(q.cat); return q; });
+  }
+  startGame({ mode: 'battle', deck, players: [''] });
+  game.battle = invite ? invite.key : battleKey(deck.map(q => q.id));
+  invite = null;
+}
+function finishBattle(me) {
+  const b = state.battles[game.battle] ||= { others: {} };
+  b.at = Date.now(); b.total = game.total; b.me = { score: me.score, correct: me.correct };
+  // Bewaar alleen de laatste 20 battles.
+  const keys = Object.keys(state.battles).sort((x, y) => state.battles[y].at - state.battles[x].at);
+  keys.slice(20).forEach(k => delete state.battles[k]);
+  save();
+  const rivals = Object.entries(b.others);
+  $('#ranking').classList.toggle('hidden', !rivals.length);
+  if (rivals.length) {
+    $('#ranking').replaceChildren(...board(b));
+    const top = Math.max(...rivals.map(([, r]) => r.score));
+    $('#resultTitle').textContent = me.score > top ? 'Jij wint! 🏆' : me.score === top ? 'Gelijkspel! 🤝' : 'Net verloren 😅';
+    $('#resultCopy').textContent = 'Stuur je uitslag terug, dan ziet de ander het ook.';
+  } else {
+    $('#resultTitle').textContent = 'Nu de uitdaging sturen! ⚔️';
+    $('#resultCopy').textContent = 'Stuur de link naar je vrienden. Zij krijgen precies dezelfde vragen.';
+  }
+  $('#shareBtn').textContent = rivals.length ? '📤 Stuur je uitslag' : '📤 Daag iemand uit';
+  $('#playAgain').textContent = 'Nieuwe battle';
+  $('#playAgain').onclick = () => { invite = null; openBattle(); };
 }
 function startReview() {
   const ids = new Set(state.review), deck = allQuestions().filter(q => ids.has(q.id));
@@ -350,18 +440,23 @@ function finish() {
     $('#resultStreak').textContent = game.bestStreak;
     $('#resultBest').textContent = state.best;
   }
-  $('#resultIcon').textContent = group ? '🏆' : me.correct === total ? '🤩' : me.correct >= total * .7 ? '🔥' : '🙌';
+  $('#shareBtn').textContent = 'Deel met vrienden';
+  if (game.mode === 'battle') finishBattle(me);
+  $('#resultIcon').textContent = game.mode === 'battle' ? '⚔️' : group ? '🏆' : me.correct === total ? '🤩' : me.correct >= total * .7 ? '🔥' : '🙌';
   refreshHome();
   const weekPack = game.mode === 'week' && packs.find(p => p.week === game.week);
   const weekLeft = weekPack && roundsDone(weekPack) < roundCount(weekPack);
-  $('#playAgain').textContent = weekLeft ? 'Volgende ronde' : group ? 'Revanche!' : 'Nog een keer';
-  $('#playAgain').onclick = weekLeft ? startWeek : () => setup(group ? 'group' : 'solo');
+  if (game.mode !== 'battle') {
+    $('#playAgain').textContent = weekLeft ? 'Volgende ronde' : group ? 'Revanche!' : 'Nog een keer';
+    $('#playAgain').onclick = weekLeft ? startWeek : () => setup(group ? 'group' : 'solo');
+  }
   show('result');
   if (group || me.correct >= total * .7) confetti(90);
 }
 async function share() {
-  const url = location.origin + location.pathname;
-  const text = isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
+  const me = game.players[0], battle = game.mode === 'battle';
+  const url = battle ? battleLink(game.deck.map(q => q.id), me.score, me.correct) : location.origin + location.pathname;
+  const text = battle ? `⚔️ KNOW IT ALL-battle! ${state.name} haalde ${me.score} punten (${me.correct} van de ${game.total} goed). Kun jij dat verslaan? Je krijgt precies dezelfde vragen:` : isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
   if (navigator.share) { try { await navigator.share({ text, url }); } catch { /* delen geannuleerd */ } return; }
   try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Gekopieerd. Plak het in een appje.'); } catch { toast(url); }
 }
@@ -373,6 +468,9 @@ $$('[data-home]').forEach(b => b.onclick = e => { e.preventDefault(); goHome(); 
 $('#weekStart').onclick = startWeek;
 $('#reviewStart').onclick = startReview;
 $('#unseenStart').onclick = startUnseen;
+$('#battleTile').onclick = () => { invite = null; openBattle(); };
+$('#battleStart').onclick = startBattle;
+$('#battleName').onkeydown = e => { if (e.key === 'Enter') startBattle(); };
 $('#navPlay').onclick = () => setup('group');
 $('#addPlayer').onclick = () => addPlayer()?.focus();
 $('#passReady').onclick = renderQuestion;
@@ -387,6 +485,7 @@ $('#quitGame').onclick = quit;
 $('#resetStats').onclick = () => { if (confirm('Weet je zeker dat je al je voortgang wilt wissen?')) { state = fresh(); save(); refreshStats(); refreshHome(); toast('Voortgang gewist.'); } };
 
 // Blijft de app open staan, haal dan bij terugkomst de nieuwe week op.
+window.addEventListener('hashchange', readLink);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - loadedAt > 30 * 60e3) loadPacks(); });
 refreshHome();
 loadPacks();
