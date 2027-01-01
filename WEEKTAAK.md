@@ -50,6 +50,7 @@ Jongvolwassenen die met vrienden spelen en hun algemene kennis willen verbeteren
 
 - Ongeveer 2 vragen van niveau 1, 13 van niveau 2, 40 van niveau 3 en 45 van niveau 4 (de controle eist: hooguit 8 van niveau 1, minstens 75 van niveau 3 en 4, waarvan minstens 35 van niveau 4), bij algemeen en actueel ongeveer gelijk verdeeld. De app kiest zelf: wie veel goed heeft, krijgt moeilijkere vragen.
 - **Niveau 1:** bijna iedereen heeft er weleens van gehoord. **Niveau 2:** je kunt het beredeneren. **Niveau 3:** pittig: je moet het echt weten of goed nadenken. **Niveau 4:** tv-quizniveau: lastig, ook voor iemand die veel weet of het nieuws volgt, maar wel een feit dat de moeite waard is. Voorbeelden: "Welk land ligt niet aan de Kaspische Zee?" (Georgië), "Welke stad was de eerste hoofdstad van de VS?" (New York), "Welke stof maakt chilipepers scherp?" (capsaïcine).
+- Elk weetje maar één keer. Een vraag over een weetje dat al in de app staat, ook in andere woorden, is een herhaling. De controle keurt vragen af die te veel lijken op een bestaande vraag ("lijkt te veel op ..."). Kies dan een ander weetje.
 - Vermijd voor de hand liggende vragen. Als bijna iedereen het antwoord meteen weet, maak de vraag dan scherper: vraag naar het waarom, een uitzondering of een minder bekend detail.
 - Korte zinnen en gewone woorden. Leg een moeilijk woord meteen uit.
 - Geen strikvragen. Vraag niet naar percentages of namen die niemand hoeft te kennen. Een jaartal mag alleen bij een beroemde gebeurtenis.

@@ -25,6 +25,19 @@ if (only && !weeks.includes(only)) errors.push(`${only} staat niet in weeks/inde
 if (new Set(weeks).size !== weeks.length) errors.push('weeks/index.json bevat dubbele weken');
 if ([...weeks].sort().reverse().join() !== weeks.join()) errors.push('weeks/index.json: nieuwste week moet bovenaan staan');
 
+// Zelfde weetje in andere woorden: veel dezelfde woorden in de vraag, of hetzelfde antwoord met een vergelijkbare vraag.
+const STOP = new Set('de het een en van in op is dat die wat welk welke wie hoe heet je jij we er met voor naar bij als aan uit om te zijn was werd wordt heeft hebben of ook niet nog maar door over dan zo meest eerste waar waarom hoeveel ooit echt ter wereld deze drie bestaan verzonnen film serie dit ben land landen komt kwam stad steden hoort hierbij iemand stuurt bedoelt meestal jaar bedacht gemaakt'.split(' '));
+const words = s => new Set(norm(s).split(' ').filter(w => w.length > 2 && !STOP.has(w)));
+const facts = [];
+const fact = q => ({ id: q.id, w: /emoji/i.test(q.vorm || '') ? new Set() : words(q.q), a: q.opts?.length === 4 ? norm(q.opts[q.a]) : '' });
+function twinOf(q) {
+  const f = fact(q);
+  for (const o of facts) {
+    let s = 0; for (const w of f.w) if (o.w.has(w)) s++;
+    const sim = f.w.size && o.w.size ? s / Math.min(f.w.size, o.w.size) : 0;
+    if ((f.a.length > 3 && f.a === o.a && sim >= .5 && s >= 2) || (sim >= .8 && s >= 3)) return o.id;
+  }
+}
 const key = q => q.vorm === 'Emoji-raadsel' ? q.q : /hoort er/.test(q.vorm || '') ? norm(q.q + q.opts.join()) : norm(q.q || '');
 function checkForm(q, bad) {
   if (!CATS.includes(q.cat)) bad(`onbekende categorie ${q.cat}`);
@@ -52,6 +65,7 @@ for (const q of box.window.QUESTIONS) {
   // Raadsels als "Welke film is dit?" verschillen alleen in emoji of antwoorden.
   if (seen.has(key(q))) bad('vraag is dubbel');
   seen.set(key(q), 'questions.js');
+  facts.push(fact(q));
   if (ids.has(q.id)) bad('id is dubbel'); ids.add(q.id);
   checkForm(q, bad);
   if (q.type === 'actueel' && (!/^\d{4}-\d{2}(-\d{2})?$/.test(q.date || '') || !q.source?.name || !/^https:\/\/\S+\.\S+/.test(q.source?.url || ''))) bad('datum of bron ontbreekt');
@@ -92,6 +106,9 @@ for (const week of [...weeks].reverse()) {
     if (q.vorm !== TF && !q.hint) bad('hint ontbreekt');
     if (seen.has(key(q))) bad(`vraag bestaat al (${seen.get(key(q))})`);
     seen.set(key(q), q.id);
+    const twin = week >= '2027-W01' && twinOf(q);
+    if (twin) bad(`lijkt te veel op ${twin}: vraag naar een ander weetje`);
+    facts.push(fact(q));
     if (q.type === 'actueel') {
       const m = /^(\d{4})-(\d{2})(-\d{2})?$/.exec(q.date || '');
       if (!m) bad('date moet JJJJ-MM-DD of JJJJ-MM zijn');

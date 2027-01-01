@@ -267,7 +267,7 @@ function openBattle() {
   $('#battleInvite').classList.toggle('hidden', !done);
   $('#battleTitle').textContent = done ? 'De stand' : invite?.from ? `${invite.from} daagt je uit!` : 'Battle 2027';
   $('#battleCopy').textContent = played ? 'Wie de link nog opent, komt er ook bij te staan.'
-    : done ? `Speel je zelf ook mee? Dan krijg je dezelfde ${invite.ids.length} vragen.`
+    : done ? `Doe mee! Je krijgt dezelfde ${invite.ids.length} vragen en komt erbij in de stand. Snel antwoorden geeft bonuspunten.`
     : invite ? `${invite.from || 'Je vriend'} haalde ${invite.score} punten${invite.time !== undefined ? ` in ${clock(invite.time)}` : ''}. Snel antwoorden geeft bonuspunten! Jij krijgt precies dezelfde ${invite.ids.length} vragen. Lukt het je om dat te verslaan?`
     : 'Je speelt 27 vragen, voor 2027. Hoe sneller je antwoordt, hoe meer bonuspunten. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
   $('#battleStart').textContent = played ? 'Nieuwe battle' : done ? 'Speel ook mee' : invite ? 'Accepteer de uitdaging' : 'Start de battle';
@@ -288,7 +288,7 @@ function startBattle() {
     if (!deck.length) return;
   } else {
     // Van makkelijk naar pittig, alleen met vragen die je zelf nog nooit kreeg. Pas als die op zijn, komen oude terug.
-    const seen = new Set(state.seen), fresh = shuffle(allQuestions().filter(q => !seen.has(q.id)));
+    const seen = new Set([...state.seen, ...state.groupSeen]), fresh = shuffle(allQuestions().filter(q => !seen.has(q.id)));
     const pool = fresh.length >= BATTLE_LEVELS.length ? fresh : [...fresh, ...shuffle(allQuestions().filter(q => seen.has(q.id)))], used = new Set(), cats = new Set();
     const fits = [(q, l) => q.level === l && !cats.has(q.cat), (q, l) => q.level === l, () => true];
     deck = BATTLE_LEVELS.map(l => { let q; for (const f of fits) if ((q = pool.find(x => !used.has(x.id) && f(x, l)))) break; used.add(q.id); cats.add(q.cat); return q; });
@@ -310,12 +310,12 @@ function finishBattle(me) {
     $('#ranking').replaceChildren(...board(b));
     const top = rivals.map(([, r]) => r).sort(better)[0], d = better(b.me, top);
     $('#resultTitle').textContent = d < 0 ? 'Jij wint! 🏆' : d === 0 ? 'Gelijkspel! 🤝' : 'Net verloren 😅';
-    $('#resultCopy').textContent = `Je tijd: ${clock(game.time)}. Stuur je uitslag terug, dan ziet de ander het ook.`;
+    $('#resultCopy').textContent = `Je tijd: ${clock(game.time)}. Deel de stand met de groep of daag iemand nieuw uit. Wie nog niet speelde, krijgt dezelfde vragen.`;
   } else {
     $('#resultTitle').textContent = 'Nu de uitdaging sturen! ⚔️';
     $('#resultCopy').textContent = `Je tijd: ${clock(game.time)}. Stuur de link naar je vrienden. Zij krijgen precies dezelfde vragen.`;
   }
-  $('#shareBtn').textContent = rivals.length ? '📤 Stuur je uitslag' : '📤 Daag iemand uit';
+  $('#shareBtn').textContent = rivals.length ? '📤 Deel de stand en daag anderen uit' : '📤 Daag iemand uit';
   $('#playAgain').textContent = 'Nieuwe battle';
   $('#playAgain').onclick = () => { invite = null; openBattle(); };
 }
@@ -493,7 +493,8 @@ async function share() {
   const me = game.players[0], battle = game.mode === 'battle';
   const others = battle && state.battles[game.battle]?.others, reply = others && Object.keys(others).length > 0;
   const url = battle ? battleLink(game.deck.map(q => q.id), me.score, me.correct, game.time, reply ? others : null) : location.origin + location.pathname;
-  const text = reply ? `⚔️ Mijn uitslag in de KNOW IT ALL-battle: ${me.score} punten (${me.correct} van de ${game.total} goed, in ${clock(game.time)}). Tik op de link voor de stand:` : battle ? `⚔️ KNOW IT ALL-battle! ${state.name} haalde ${me.score} punten (${me.correct} van de ${game.total} goed, in ${clock(game.time)}). Kun jij dat verslaan? Je krijgt precies dezelfde vragen:` : isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
+  const stand = reply && [[state.name, { score: me.score, time: game.time }], ...Object.entries(others)].sort((x, y) => better(x[1], y[1])).slice(0, 4).map(([n, r]) => `${n} ${r.score}`).join(', ');
+  const text = reply ? `⚔️ Ik haalde ${me.score} punten in de KNOW IT ALL-battle (${me.correct} van de ${game.total} goed, in ${clock(game.time)}). De stand: ${stand}. Doe mee, je krijgt dezelfde vragen:` : battle ? `⚔️ KNOW IT ALL-battle! ${state.name} haalde ${me.score} punten (${me.correct} van de ${game.total} goed, in ${clock(game.time)}). Kun jij dat verslaan? Je krijgt precies dezelfde vragen:` : isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
   if (navigator.share) { try { await navigator.share({ text, url }); } catch { /* delen geannuleerd */ } return; }
   try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Gekopieerd. Plak het in een appje.'); } catch { toast(url); }
 }
