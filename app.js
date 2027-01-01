@@ -268,10 +268,11 @@ function openBattle() {
   standKey = done ? invite.key : '';
   $('#battleInvite').classList.toggle('hidden', !done);
   $('#battleTitle').textContent = done ? 'De stand' : invite?.from ? `${invite.from} daagt je uit!` : 'Battle 2027';
+  $('#battleRules').classList.toggle('hidden', played);
   $('#battleCopy').textContent = played ? 'Wie de link nog opent, komt er ook bij te staan.'
-    : done ? `Doe mee! Je krijgt dezelfde ${invite.ids.length} vragen en komt erbij in de stand. Snel antwoorden geeft bonuspunten.`
-    : invite ? `${invite.from || 'Je vriend'} haalde ${invite.score} punten${invite.time !== undefined ? ` in ${clock(invite.time)}` : ''}. Snel antwoorden geeft bonuspunten! Jij krijgt precies dezelfde ${invite.ids.length} vragen. Lukt het je om dat te verslaan?`
-    : 'Je speelt 27 vragen, voor 2027. Hoe sneller je antwoordt, hoe meer bonuspunten. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
+    : done ? `Doe mee! Je krijgt dezelfde ${invite.ids.length} vragen en komt erbij in de stand.`
+    : invite ? `${invite.from || 'Je vriend'} haalde ${invite.score} punten${invite.time !== undefined ? ` in ${clock(invite.time)}` : ''}. Jij krijgt precies dezelfde ${invite.ids.length} vragen. Lukt het je om dat te verslaan?`
+    : 'Je speelt 27 vragen, voor 2027. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
   $('#battleStart').textContent = played ? 'Nieuwe battle' : done ? 'Speel ook mee' : invite ? 'Accepteer de uitdaging' : 'Start de battle';
   if (played) invite = null;
   show('battle');

@@ -66,6 +66,11 @@ h2 { font-size: 22px; line-height: 1.15; letter-spacing: -.02em; font-weight: 80
 #battle.active { text-align: center; }
 #battle > p { margin: 0 0 20px; font-size: 18px; }
 #battle h2 { text-align: left; }
+.rules { margin: 0 0 22px; padding: 16px 18px 6px; border: var(--line); border-radius: 20px; background: var(--white); box-shadow: var(--pop); text-align: left; }
+.rules h2 { margin: 0 0 8px; }
+.rules ul { margin: 0; padding: 0; list-style: none; }
+.rules li { display: flex; gap: 10px; margin-bottom: 10px; font-size: 16px; line-height: 1.35; }
+.rules li > span:first-child { font-size: 20px; line-height: 1.1; }
 .tile.unseen { background: var(--pink); }
 .tile-pair { display: flex; gap: 12px; }
 .tile-pair .tile { flex: 1 1 0; min-width: 0; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px; }
