@@ -75,19 +75,24 @@ const roundCount = pack => Math.ceil(pack.questions.length / PER_ROUND);
 
 /* ---------- home en statistieken ---------- */
 const percent = (c, p) => p ? Math.round(c / p * 100) + '%' : '—';
-// Feestelijke homepage: aftellen naar 2027, tot en met 10 januari. De boom maakt na kerst plaats voor champagne.
-function refreshSeason() {
-  const now = new Date(), party = now < new Date(2027, 0, 11);
-  const days = Math.round((new Date(2027, 0, 1) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
-  document.body.classList.toggle('newyear', party);
-  $$('.fireworks, #tree, #countdown').forEach(x => x.classList.toggle('hidden', !party));
-  $('#tree').textContent = now < new Date(2026, 11, 27) ? '🎄' : '🥂';
-  $('#countdown').textContent = days <= 0 ? '🎆 Gelukkig 2027!' : days === 1 ? '🎆 Vanavond is het 2027!' : `🎆 Nog ${days} dagen tot 2027`;
-  $('meta[name=theme-color]').content = getComputedStyle(document.body).getPropertyValue('--bg').trim();
+// Elke dag een andere quote op de homepage.
+const QUOTES = [
+  ['Kennis is macht.', 'Francis Bacon, filosoof'],
+  ['Elk nadeel heb z’n voordeel.', 'Johan Cruijff, voetballer'],
+  ['Verbeelding is belangrijker dan kennis.', 'Albert Einstein, natuurkundige'],
+  ['Het leven is als fietsen. Om je evenwicht te bewaren, moet je blijven bewegen.', 'Albert Einstein, natuurkundige'],
+  ['Onderwijs is het krachtigste wapen dat je kunt gebruiken om de wereld te veranderen.', 'Nelson Mandela, president van Zuid-Afrika'],
+  ['Ik weet dat ik niets weet.', 'Socrates, filosoof'],
+  ['Je gaat het pas zien als je het doorhebt.', 'Johan Cruijff, voetballer'],
+];
+function refreshQuote() {
+  const now = new Date(), day = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(2027, 0, 1)) / 864e5);
+  const [text, who] = QUOTES[((day % QUOTES.length) + QUOTES.length) % QUOTES.length];
+  $('#quoteText').textContent = `“${text}”`; $('#quoteWho').textContent = who;
 }
 function refreshHome() {
   const pack = activePack(), btn = $('#weekStart');
-  refreshSeason();
+  refreshQuote();
   if (pack) {
     const total = roundCount(pack), done = roundsDone(pack);
     $('#weekPill').textContent = weekLabel(pack);
