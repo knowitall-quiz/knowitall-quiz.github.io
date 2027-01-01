@@ -51,7 +51,9 @@ function confetti(n) {
   }
   setTimeout(() => box.replaceChildren(), 3500);
 }
-function goHome() { if (updateReady) return location.reload(); refreshHome(); show('home'); }
+// Na een automatische update laat de app even weten dat hij bijgewerkt is.
+function reloadNew() { try { sessionStorage.setItem('kia-nieuw', '1'); } catch { /* geen opslag */ } location.reload(); }
+function goHome() { if (updateReady) return reloadNew(); refreshHome(); show('home'); }
 function goStats() { refreshStats(); show('stats'); }
 
 /* ---------- vragen laden ---------- */
@@ -528,6 +530,7 @@ window.addEventListener('hashchange', readLink);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - loadedAt > 30 * 60e3) loadPacks(); });
 refreshHome();
 loadPacks();
+try { if (sessionStorage.getItem('kia-nieuw')) { sessionStorage.removeItem('kia-nieuw'); setTimeout(() => toast('✨ Bijgewerkt naar de nieuwste versie'), 400); } } catch { /* geen opslag */ }
 if ('serviceWorker' in navigator) {
   const sw = navigator.serviceWorker, hadVersion = !!sw.controller;
   window.addEventListener('load', () => sw.register('./sw.js').catch(() => {}));
@@ -536,6 +539,6 @@ if ('serviceWorker' in navigator) {
   sw.addEventListener('controllerchange', () => {
     if (!hadVersion || updateReady) return;
     updateReady = true;
-    if (['home', 'stats'].includes(document.body.dataset.screen || 'home')) location.reload();
+    if (['home', 'stats'].includes(document.body.dataset.screen || 'home')) reloadNew();
   });
 }
