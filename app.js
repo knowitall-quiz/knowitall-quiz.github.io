@@ -207,8 +207,9 @@ function startUnseen() {
    Wie een battle speelt, stuurt een link met de vragen en zijn score. Wie de link opent, krijgt dezelfde vragen.
    Er gaat niets naar een server: alles staat in de link en op de eigen telefoon. */
 const BATTLE_LEVELS = [...Array(3).fill(1), ...Array(6).fill(2), ...Array(9).fill(3), ...Array(9).fill(4)];   // 27 vragen, voor 2027
-// Snelheid telt mee: binnen 3 seconden 10 bonuspunten, daarna minder, na 20 seconden niets.
-const speedBonus = s => Math.round(10 * Math.min(1, Math.max(0, (20 - s) / 17)));
+// Snelheid telt zwaar mee: binnen 3 seconden 25 bonuspunten (evenveel als de moeilijkste vraag), daarna minder, na 20 seconden niets.
+const SPEED_MAX = 25;
+const speedBonus = s => Math.round(SPEED_MAX * Math.min(1, Math.max(0, (20 - s) / 17)));
 const clock = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
 const better = (a, b) => b.score - a.score || (a.time ?? 1e9) - (b.time ?? 1e9);   // gelijke punten: de snelste wint
 let invite = null;   // { ids, key, from, score, correct } uit een geopende link
