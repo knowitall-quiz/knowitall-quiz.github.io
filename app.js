@@ -374,7 +374,6 @@ function renderQuestion() {
   $('#questionIcon').textContent = CATS[q.cat][0];
   $('#questionCat').textContent = q.vorm || q.cat;
   $('#questionType').classList.toggle('hidden', q.type !== 'actueel');
-  $('#questionPoints').textContent = `${POINTS[q.level]} punten`;
   $('#questionText').textContent = q.q;
   const two = q.opts.length === 2, opts = q.opts.map((text, i) => ({ text, ok: i === q.a }));   // twee: waar of niet waar
   $('#answerList').replaceChildren(...(two ? opts : shuffle(opts)).map(o => {
@@ -391,15 +390,26 @@ function renderQuestion() {
   $('#speed').classList.toggle('hidden', !speed);
   bar.classList.remove('run'); void bar.offsetWidth; if (speed) bar.classList.add('run');
   game.t0 = performance.now();
+  // Wat de vraag nu nog oplevert. In de battle telt de snelheidsbonus zichtbaar af.
+  clearInterval(game.tick);
+  game.showPoints = () => {
+    const base = game.helped ? Math.ceil(POINTS[q.level] / 2) : POINTS[q.level];
+    if (!speed) { $('#questionPoints').textContent = `${base} punten`; return; }
+    const bonus = speedBonus((performance.now() - game.t0) / 1000);
+    $('#questionPoints').textContent = `${base} + ⚡${bonus} punten`;
+    $('#questionPoints').setAttribute('aria-label', `${base} punten plus ${bonus} snelheidspunten`);
+  };
+  game.showPoints();
+  if (speed) game.tick = setInterval(() => game.answered || document.body.dataset.screen !== 'game' ? clearInterval(game.tick) : game.showPoints(), 200);
 }
 function useHint() {
   if (game.answered) return;
-  game.helped = true; $('#hintBtn').disabled = true;
+  game.helped = true; $('#hintBtn').disabled = true; game.showPoints();
   $('#hintText').textContent = game.deck[game.pos].hint; $('#hintText').classList.remove('hidden');
 }
 function useFifty() {
   const p = current(); if (game.answered || !p.fifty || $$('.answer').length < 4) return;
-  p.fifty = false; game.helped = true;
+  p.fifty = false; game.helped = true; game.showPoints();
   shuffle($$('.answer').filter(b => !b.dataset.ok)).slice(0, 2).forEach(b => { b.disabled = true; b.classList.add('gone'); });
   $('#fiftyBtn').disabled = true; $('#fiftyBtn').textContent = '50/50 is op';
 }
