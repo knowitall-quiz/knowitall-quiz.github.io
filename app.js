@@ -211,9 +211,11 @@ const clock = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(
 const better = (a, b) => b.score - a.score || (a.time ?? 1e9) - (b.time ?? 1e9);   // gelijke punten: de snelste wint
 let invite = null;   // { ids, key, from, score, correct } uit een geopende link
 const battleKey = ids => ids.join(',');
-const cleanName = s => String(s || '').replace(/\s+/g, ' ').trim().slice(0, 20);
-function battleLink(ids, score, correct, time) {
+const cleanName = s => String(s || '').replace(/[~|]/g, '').replace(/\s+/g, ' ').trim().slice(0, 20);
+// Een uitslag-link (terugsturen) neemt de hele stand mee, zodat die ook klopt op een telefoon of browser waar je nog niet speelde.
+function battleLink(ids, score, correct, time, others) {
   const p = new URLSearchParams({ battle: battleKey(ids), van: state.name, p: score, g: correct, t: Math.round(time) });
+  if (others) { p.set('uitslag', '1'); p.set('r', Object.entries(others).map(([n, r]) => [n, r.score, r.correct, r.time ?? ''].join('~')).join('|')); }
   return `${location.origin}${location.pathname}#${p}`;
 }
 function readLink() {
@@ -224,8 +226,14 @@ function readLink() {
   const score = Math.max(0, parseInt(p.get('p'), 10) || 0), correct = Math.max(0, parseInt(p.get('g'), 10) || 0), t = parseInt(p.get('t'), 10), time = t >= 0 ? t : undefined;
   if (!ids.length) return;
   const key = battleKey(ids), b = state.battles[key] ||= { at: Date.now(), others: {} };
-  if (from && from !== state.name) { b.others[from] = { score, correct, time }; save(); }
-  invite = { ids, key, from, score, correct, time };
+  const num = v => { const n = parseInt(v, 10); return n >= 0 ? n : undefined; };
+  for (const part of (p.get('r') || '').split('|').slice(0, 30)) {
+    const [n, s, g, tt] = part.split('~'), name = cleanName(n);
+    if (name && name !== state.name && !b.others[name]) b.others[name] = { score: num(s) || 0, correct: num(g) || 0, time: num(tt) };
+  }
+  if (from && from !== state.name) b.others[from] = { score, correct, time };
+  save();
+  invite = { ids, key, from, score, correct, time, result: p.get('uitslag') === '1' };
   openBattle();
 }
 function board(b) {
@@ -238,17 +246,18 @@ function board(b) {
   });
 }
 function openBattle() {
-  const b = invite && state.battles[invite.key], done = !!b?.me;
+  const b = invite && state.battles[invite.key], played = !!b?.me, done = played || !!invite?.result;
   $('#battleName').value = state.name;
-  $('#battleNameWrap').classList.toggle('hidden', done);
+  $('#battleNameWrap').classList.toggle('hidden', played);
   $('#battleBoard').classList.toggle('hidden', !done);
   if (done) $('#battleBoard').replaceChildren(...board(b));
   $('#battleTitle').textContent = done ? 'De stand' : invite?.from ? `${invite.from} daagt je uit!` : 'Battle 2027';
-  $('#battleCopy').textContent = done ? 'Wie de link nog opent, komt er ook bij te staan.'
+  $('#battleCopy').textContent = played ? 'Wie de link nog opent, komt er ook bij te staan.'
+    : done ? `Speel je zelf ook mee? Dan krijg je dezelfde ${invite.ids.length} vragen.`
     : invite ? `${invite.from || 'Je vriend'} haalde ${invite.score} punten${invite.time !== undefined ? ` in ${clock(invite.time)}` : ''}. Snel antwoorden geeft bonuspunten! Jij krijgt precies dezelfde ${invite.ids.length} vragen. Lukt het je om dat te verslaan?`
     : 'Je speelt 27 vragen, voor 2027. Hoe sneller je antwoordt, hoe meer bonuspunten. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
-  $('#battleStart').textContent = done ? 'Nieuwe battle' : invite ? 'Accepteer de uitdaging' : 'Start de battle';
-  if (done) invite = null;
+  $('#battleStart').textContent = played ? 'Nieuwe battle' : done ? 'Speel ook mee' : invite ? 'Accepteer de uitdaging' : 'Start de battle';
+  if (played) invite = null;
   show('battle');
 }
 function startBattle() {
@@ -467,8 +476,9 @@ function finish() {
 }
 async function share() {
   const me = game.players[0], battle = game.mode === 'battle';
-  const url = battle ? battleLink(game.deck.map(q => q.id), me.score, me.correct, game.time) : location.origin + location.pathname;
-  const text = battle ? `⚔️ KNOW IT ALL-battle! ${state.name} haalde ${me.score} punten (${me.correct} van de ${game.total} goed, in ${clock(game.time)}). Kun jij dat verslaan? Je krijgt precies dezelfde vragen:` : isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
+  const others = battle && state.battles[game.battle]?.others, reply = others && Object.keys(others).length > 0;
+  const url = battle ? battleLink(game.deck.map(q => q.id), me.score, me.correct, game.time, reply ? others : null) : location.origin + location.pathname;
+  const text = reply ? `⚔️ Mijn uitslag in de KNOW IT ALL-battle: ${me.score} punten (${me.correct} van de ${game.total} goed, in ${clock(game.time)}). Tik op de link voor de stand:` : battle ? `⚔️ KNOW IT ALL-battle! ${state.name} haalde ${me.score} punten (${me.correct} van de ${game.total} goed, in ${clock(game.time)}). Kun jij dat verslaan? Je krijgt precies dezelfde vragen:` : isGroup() ? `${$('#resultTitle').textContent} Doe jij de volgende keer mee met KNOW IT ALL?` : `Ik had ${game.players[0].correct} van de ${game.total} goed bij KNOW IT ALL. Kun jij dat beter?`;
   if (navigator.share) { try { await navigator.share({ text, url }); } catch { /* delen geannuleerd */ } return; }
   try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Gekopieerd. Plak het in een appje.'); } catch { toast(url); }
 }
