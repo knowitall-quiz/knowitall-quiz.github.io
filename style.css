@@ -58,7 +58,11 @@ h2 { font-size: 22px; line-height: 1.15; letter-spacing: -.02em; font-weight: 80
 .tile.review { background: var(--green); }
 .tile.jong { background: var(--lilac); }
 .tile.emoji { background: var(--orange); }
-.tile.battle { background: var(--red); }
+.tile.battle { position: relative; margin: 0 0 18px; background: var(--red); }
+.battle-logo { flex: none; display: grid; place-items: center; width: 68px; height: 68px; border: var(--line); border-radius: 50%; background: var(--ink); color: var(--yellow); transform: rotate(-8deg); box-shadow: 3px 3px 0 var(--edge); }
+.battle-logo span { font-size: 30px; line-height: 1; margin-top: 4px; }
+.battle-logo b { font-size: 14px; font-weight: 800; letter-spacing: .02em; margin-top: -6px; }
+.new-badge { position: absolute; top: -12px; right: 14px; padding: 3px 11px; border: var(--line); border-radius: 99px; background: var(--lime); font-size: 13px; font-weight: 800; text-transform: uppercase; transform: rotate(4deg); }
 #battle.active { text-align: center; }
 #battle > p { margin: 0 0 20px; font-size: 18px; }
 #battle h2 { text-align: left; }

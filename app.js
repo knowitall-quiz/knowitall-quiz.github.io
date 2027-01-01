@@ -204,6 +204,7 @@ function startUnseen() {
 /* ---------- battle op afstand ----------
    Wie een battle speelt, stuurt een link met de vragen en zijn score. Wie de link opent, krijgt dezelfde vragen.
    Er gaat niets naar een server: alles staat in de link en op de eigen telefoon. */
+const BATTLE_LEVELS = [...Array(6).fill(1), ...Array(8).fill(2), ...Array(7).fill(3), ...Array(6).fill(4)];   // 27 vragen, voor 2027
 let invite = null;   // { ids, key, from, score, correct } uit een geopende link
 const battleKey = ids => ids.join(',');
 const cleanName = s => String(s || '').replace(/\s+/g, ' ').trim().slice(0, 20);
@@ -215,7 +216,7 @@ function readLink() {
   if (!location.hash.startsWith('#battle=')) return;
   const p = new URLSearchParams(location.hash.slice(1));
   history.replaceState(null, '', location.pathname);
-  const ids = (p.get('battle') || '').split(',').filter(Boolean).slice(0, 20), from = cleanName(p.get('van'));
+  const ids = (p.get('battle') || '').split(',').filter(Boolean).slice(0, 40), from = cleanName(p.get('van'));
   const score = Math.max(0, parseInt(p.get('p'), 10) || 0), correct = Math.max(0, parseInt(p.get('g'), 10) || 0);
   if (!ids.length) return;
   const key = battleKey(ids), b = state.battles[key] ||= { at: Date.now(), others: {} };
@@ -227,7 +228,7 @@ function board(b) {
   const rows = [...(b.me ? [['Jij', b.me]] : []), ...Object.entries(b.others)].sort((x, y) => y[1].score - x[1].score);
   return rows.map(([name, r], i) => {
     const row = el('div', 'rank' + (r.score === rows[0][1].score ? ' first' : ''));
-    const who = el('b', '', name); who.append(el('small', '', `${r.correct} van de ${b.total || 10} goed`));
+    const who = el('b', '', name); who.append(el('small', '', `${r.correct} van de ${b.total || 27} goed`));
     row.append(el('span', 'rank-pos', String(rows.findIndex(x => x[1].score === r.score) + 1)), who, el('strong', '', String(r.score)));
     return row;
   });
@@ -238,10 +239,10 @@ function openBattle() {
   $('#battleNameWrap').classList.toggle('hidden', done);
   $('#battleBoard').classList.toggle('hidden', !done);
   if (done) $('#battleBoard').replaceChildren(...board(b));
-  $('#battleTitle').textContent = done ? 'De stand' : invite?.from ? `${invite.from} daagt je uit!` : 'Battle';
+  $('#battleTitle').textContent = done ? 'De stand' : invite?.from ? `${invite.from} daagt je uit!` : 'Battle 2027';
   $('#battleCopy').textContent = done ? 'Wie de link nog opent, komt er ook bij te staan.'
     : invite ? `${invite.from || 'Je vriend'} haalde ${invite.score} punten. Jij krijgt precies dezelfde ${invite.ids.length} vragen. Lukt het je om dat te verslaan?`
-    : 'Je speelt 10 vragen. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
+    : 'Je speelt 27 vragen, voor 2027. Daarna stuur je een link. Wie hem opent, krijgt precies dezelfde vragen en ziet wie er wint.';
   $('#battleStart').textContent = done ? 'Nieuwe battle' : invite ? 'Accepteer de uitdaging' : 'Start de battle';
   if (done) invite = null;
   show('battle');
@@ -262,7 +263,7 @@ function startBattle() {
     // Van makkelijk naar pittig, met liefst vragen die je zelf nog niet kreeg.
     const seen = new Set(state.seen), pool = shuffle(allQuestions()).sort((a, b) => seen.has(a.id) - seen.has(b.id)), used = new Set(), cats = new Set();
     const fits = [(q, l) => q.level === l && !cats.has(q.cat), (q, l) => q.level === l, () => true];
-    deck = [1, 1, 2, 2, 2, 3, 3, 3, 4, 4].map(l => { let q; for (const f of fits) if ((q = pool.find(x => !used.has(x.id) && f(x, l)))) break; used.add(q.id); cats.add(q.cat); return q; });
+    deck = BATTLE_LEVELS.map(l => { let q; for (const f of fits) if ((q = pool.find(x => !used.has(x.id) && f(x, l)))) break; used.add(q.id); cats.add(q.cat); return q; });
   }
   startGame({ mode: 'battle', deck, players: [''] });
   game.battle = invite ? invite.key : battleKey(deck.map(q => q.id));
