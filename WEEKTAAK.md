@@ -46,12 +46,13 @@ De vragen moeten avontuurlijk, afwisselend en soms lekker nutteloos zijn. Een vr
 
 ## Voor wie
 
-Jongvolwassenen die met vrienden spelen en niet veel algemene kennis hebben. Ze moeten het leuk blijven vinden.
+Jongvolwassenen die met vrienden spelen en hun algemene kennis willen verbeteren. Ze willen uitgedaagd worden: de vragen mogen pittig zijn, zoals bij een quiz op tv (denk aan het niveau van Met het Mes op Tafel), maar moeten wel eerlijk en leuk blijven.
 
-- Ongeveer 8 vragen van niveau 1, 24 van niveau 2, 38 van niveau 3 en 30 van niveau 4, bij algemeen en actueel ongeveer gelijk verdeeld. De app kiest zelf: wie veel goed heeft, krijgt moeilijkere vragen.
-- **Niveau 1:** bijna iedereen heeft er weleens van gehoord. **Niveau 2:** je kunt het beredeneren. **Niveau 3:** pittig: je moet het echt weten of goed nadenken. **Niveau 4:** lastig, ook voor iemand die het nieuws volgt, maar wel een feit dat de moeite waard is.
+- Ongeveer 2 vragen van niveau 1, 13 van niveau 2, 40 van niveau 3 en 45 van niveau 4 (de controle eist: hooguit 8 van niveau 1, minstens 75 van niveau 3 en 4, waarvan minstens 35 van niveau 4), bij algemeen en actueel ongeveer gelijk verdeeld. De app kiest zelf: wie veel goed heeft, krijgt moeilijkere vragen.
+- **Niveau 1:** bijna iedereen heeft er weleens van gehoord. **Niveau 2:** je kunt het beredeneren. **Niveau 3:** pittig: je moet het echt weten of goed nadenken. **Niveau 4:** tv-quizniveau: lastig, ook voor iemand die veel weet of het nieuws volgt, maar wel een feit dat de moeite waard is. Voorbeelden: "Welk land ligt niet aan de Kaspische Zee?" (Georgië), "Welke stad was de eerste hoofdstad van de VS?" (New York), "Welke stof maakt chilipepers scherp?" (capsaïcine).
+- Vermijd voor de hand liggende vragen. Als bijna iedereen het antwoord meteen weet, maak de vraag dan scherper: vraag naar het waarom, een uitzondering of een minder bekend detail.
 - Korte zinnen en gewone woorden. Leg een moeilijk woord meteen uit.
-- Geen strikvragen. Vraag niet naar losse jaartallen, percentages of namen die niemand hoeft te kennen.
+- Geen strikvragen. Vraag niet naar percentages of namen die niemand hoeft te kennen. Een jaartal mag alleen bij een beroemde gebeurtenis.
 - De foute antwoorden zijn geloofwaardig, maar echt fout. Ze zijn ongeveer even lang als het goede antwoord, zodat de lengte niets verraadt.
 - De uitleg (`why`) geeft in één of twee zinnen iets leuks of nuttigs extra.
 - De hint helpt echt, zonder het antwoord te noemen.

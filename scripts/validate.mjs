@@ -72,9 +72,10 @@ for (const week of [...weeks].reverse()) {
   if (qs.length !== 100) err(`${qs.length} vragen in plaats van 100`);
   if (count(q => q.type === 'algemeen') !== 50 || count(q => q.type === 'actueel') !== 50) err('moet 50 algemeen en 50 actueel zijn');
   if (week >= '2026-W52') {   // week 51 is van voor deze regels
-    if (count(q => q.level === 1) < 5 || count(q => q.level === 1) > 20) err('tussen 5 en 20 vragen van niveau 1 nodig');
-    if (count(q => q.level >= 3) < 50) err('minstens 50 vragen van niveau 3 en 4 nodig');
-    if (count(q => q.level === 4) < 20) err('minstens 20 vragen van niveau 4 nodig');
+    const hard = week >= '2027-W01';   // vanaf 2027 op tv-quizniveau
+    if (count(q => q.level === 1) < (hard ? 0 : 5) || count(q => q.level === 1) > (hard ? 8 : 20)) err(hard ? 'hooguit 8 vragen van niveau 1' : 'tussen 5 en 20 vragen van niveau 1 nodig');
+    if (count(q => q.level >= 3) < (hard ? 75 : 50)) err(`minstens ${hard ? 75 : 50} vragen van niveau 3 en 4 nodig`);
+    if (count(q => q.level === 4) < (hard ? 35 : 20)) err(`minstens ${hard ? 35 : 20} vragen van niveau 4 nodig`);
     if (count(q => q.vorm) < 65) err('minstens 65 vragen met een vorm nodig, anders wordt het saai');
     for (const v of VORMEN) if (count(q => q.vorm === v) > (v === 'Bizar maar waar' ? 30 : 15)) err(`te veel keer "${v}"`);
     if (new Set(qs.map(q => q.vorm).filter(Boolean)).size < 10) err('minstens 10 verschillende vormen nodig');

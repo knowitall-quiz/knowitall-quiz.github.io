@@ -12,7 +12,7 @@ const CATS = {
 const cats = Object.keys(CATS);
 // Soorten vragen die je los kunt kiezen; de naam is gelijk aan `vorm` in de vraag.
 const SOORTEN = [['Showbizz', '⭐ Showbizz'], ['TikTok & internet', '📱 TikTok'], ['Straattaal', '🧢 Straattaal'], ['Spreekwoord', '🐒 Spreekwoorden'], ['Afkorting', '🔤 Afkortingen'], ['Quote of songtekst', '🎤 Quotes'], ['Bizar maar waar', '🤯 Bizar'], ['Emoji & emoticons', '😀 Emoji']];
-const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [], skill: 2, seen: [], groupSeen: [], name: '', battles: {} });
+const fresh = () => ({ played: 0, correct: 0, best: 0, byCat: {}, rounds: {}, review: [], players: [], skill: 2.5, seen: [], groupSeen: [], name: '', battles: {} });
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
 let state = load();
@@ -204,7 +204,7 @@ function startUnseen() {
 /* ---------- battle op afstand ----------
    Wie een battle speelt, stuurt een link met de vragen en zijn score. Wie de link opent, krijgt dezelfde vragen.
    Er gaat niets naar een server: alles staat in de link en op de eigen telefoon. */
-const BATTLE_LEVELS = [...Array(6).fill(1), ...Array(8).fill(2), ...Array(7).fill(3), ...Array(6).fill(4)];   // 27 vragen, voor 2027
+const BATTLE_LEVELS = [...Array(3).fill(1), ...Array(6).fill(2), ...Array(9).fill(3), ...Array(9).fill(4)];   // 27 vragen, voor 2027
 // Snelheid telt mee: binnen 3 seconden 10 bonuspunten, daarna minder, na 20 seconden niets.
 const speedBonus = s => Math.round(10 * Math.min(1, Math.max(0, (20 - s) / 17)));
 const clock = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
@@ -215,8 +215,20 @@ const cleanName = s => String(s || '').replace(/[~|]/g, '').replace(/\s+/g, ' ')
 // Een uitslag-link (terugsturen) neemt de hele stand mee, zodat die ook klopt op een telefoon of browser waar je nog niet speelde.
 function battleLink(ids, score, correct, time, others) {
   const p = new URLSearchParams({ battle: battleKey(ids), van: state.name, p: score, g: correct, t: Math.round(time) });
-  if (others) { p.set('uitslag', '1'); p.set('r', Object.entries(others).map(([n, r]) => [n, r.score, r.correct, r.time ?? ''].join('~')).join('|')); }
+  if (others) { p.set('uitslag', '1'); p.set('r', standText(others)); }
   return `${location.origin}${location.pathname}#${p}`;
+}
+const standText = rows => Object.entries(rows).map(([n, r]) => [n, r.score, r.correct, r.time ?? ''].join('~')).join('|');
+// Vanaf de stand nodig je nog iemand uit: de link bevat de hele stand, iedereen kan er nog bij.
+let standKey = '';
+async function inviteMore() {
+  const b = state.battles[standKey]; if (!b) return;
+  const rows = { ...b.others, ...(b.me && state.name ? { [state.name]: b.me } : {}) };
+  const url = `${location.origin}${location.pathname}#${new URLSearchParams({ battle: standKey, uitslag: '1', r: standText(rows) })}`;
+  const top = Object.entries(rows).sort((x, y) => better(x[1], y[1])).slice(0, 3).map(([n, r]) => `${n} ${r.score}`).join(', ');
+  const text = `⚔️ Doe mee met onze KNOW IT ALL-battle! De stand: ${top}. Je krijgt dezelfde ${standKey.split(',').length} vragen:`;
+  if (navigator.share) { try { await navigator.share({ text, url }); } catch { /* geannuleerd */ } return; }
+  try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Gekopieerd. Plak het in een appje.'); } catch { toast(url); }
 }
 function readLink() {
   if (!location.hash.startsWith('#battle=')) return;
@@ -251,6 +263,8 @@ function openBattle() {
   $('#battleNameWrap').classList.toggle('hidden', played);
   $('#battleBoard').classList.toggle('hidden', !done);
   if (done) $('#battleBoard').replaceChildren(...board(b));
+  standKey = done ? invite.key : '';
+  $('#battleInvite').classList.toggle('hidden', !done);
   $('#battleTitle').textContent = done ? 'De stand' : invite?.from ? `${invite.from} daagt je uit!` : 'Battle 2027';
   $('#battleCopy').textContent = played ? 'Wie de link nog opent, komt er ook bij te staan.'
     : done ? `Speel je zelf ook mee? Dan krijg je dezelfde ${invite.ids.length} vragen.`
@@ -273,8 +287,9 @@ function startBattle() {
     if (deck.length < invite.ids.length) toast('Een paar vragen ontbreken. Ververs de app en probeer het nog eens.');
     if (!deck.length) return;
   } else {
-    // Van makkelijk naar pittig, met liefst vragen die je zelf nog niet kreeg.
-    const seen = new Set(state.seen), pool = shuffle(allQuestions()).sort((a, b) => seen.has(a.id) - seen.has(b.id)), used = new Set(), cats = new Set();
+    // Van makkelijk naar pittig, alleen met vragen die je zelf nog nooit kreeg. Pas als die op zijn, komen oude terug.
+    const seen = new Set(state.seen), fresh = shuffle(allQuestions().filter(q => !seen.has(q.id)));
+    const pool = fresh.length >= BATTLE_LEVELS.length ? fresh : [...fresh, ...shuffle(allQuestions().filter(q => seen.has(q.id)))], used = new Set(), cats = new Set();
     const fits = [(q, l) => q.level === l && !cats.has(q.cat), (q, l) => q.level === l, () => true];
     deck = BATTLE_LEVELS.map(l => { let q; for (const f of fits) if ((q = pool.find(x => !used.has(x.id) && f(x, l)))) break; used.add(q.id); cats.add(q.cat); return q; });
   }
@@ -313,7 +328,7 @@ function startReview() {
 /* ---------- spelen ---------- */
 // Met een vaste deck (nog eens proberen) of met een pool waaruit per beurt een passende vraag komt.
 function startGame({ mode, week, deck = [], pool = [], total = deck.length, players }) {
-  const level = mode === 'group' ? 2 : Math.max(1, state.skill - .5);
+  const level = mode === 'group' ? 2.5 : Math.max(1.5, state.skill - .25);
   game = { mode, week, deck, pool, total, pos: 0, streak: 0, bestStreak: 0, answered: false, players: players.map(name => ({ name, score: 0, correct: 0, fifty: true, level })) };
   nextTurn();
 }
@@ -402,10 +417,10 @@ function choose(btn) {
     btn.classList.add('wrong'); btn.querySelector('.mark').textContent = '✕'; game.streak = 0;
     $('#feedback').textContent = pick(['Net niet 🫣', 'Oeps 💀', 'Bijna! 😅', 'Weer iets geleerd 🤓']);
   }
-  // Goed: lastiger. Fout: een stap terug. Met hulp blijft het niveau gelijk.
+  // Goed: flink lastiger. Fout: een kleine stap terug. Met hulp blijft het niveau gelijk.
   if (game.mode !== 'review' && !(ok && game.helped)) {
     const before = Math.round(p.level);
-    p.level = Math.min(4, Math.max(1, p.level + (ok ? .5 : -.75)));
+    p.level = Math.min(4, Math.max(1, p.level + (ok ? .75 : -.5)));
     if (Math.round(p.level) > before && game.pos + game.players.length < game.total) $('#feedback').textContent += ' · Nu wat pittiger 🌶️';
     if (!isGroup()) state.skill = p.level;
   }
@@ -492,6 +507,7 @@ $('#reviewStart').onclick = startReview;
 $('#unseenStart').onclick = startUnseen;
 $('#battleTile').onclick = () => { invite = null; openBattle(); };
 $('#battleStart').onclick = startBattle;
+$('#battleInvite').onclick = inviteMore;
 $('#battleName').onkeydown = e => { if (e.key === 'Enter') startBattle(); };
 $('#navPlay').onclick = () => setup('group');
 $('#addPlayer').onclick = () => addPlayer()?.focus();
